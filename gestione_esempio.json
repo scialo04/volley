@@ -1,0 +1,52 @@
+{
+  "versione": 1,
+  "squadre": [],
+  "persone": [],
+  "voci": [],
+  "versamenti": [],
+  "articoli": [],
+  "ordini": [],
+  "progetti": [
+    {
+      "id": "pr-austria",
+      "nome": "Viaggio Austria – Sparkassencup",
+      "luogo": "Feldkirch",
+      "data_inizio": "2027-01-22",
+      "data_fine": "2027-01-24",
+      "note": "Hotel tramite Hans-Peter (in attesa di conferma tariffa).",
+      "partecipanti": []
+    }
+  ],
+  "todo": [
+    {
+      "id": "td-1",
+      "testo": "Confermare i numeri esatti di atlete e accompagnatori per squadra",
+      "progetto": "pr-austria",
+      "fatto": false
+    },
+    {
+      "id": "td-2",
+      "testo": "Mandare a Hans-Peter le iscrizioni compilate con i 200 €",
+      "progetto": "pr-austria",
+      "fatto": false
+    },
+    {
+      "id": "td-3",
+      "testo": "Ricevere da Hans-Peter la conferma della tariffa dell'hotel",
+      "progetto": "pr-austria",
+      "fatto": false
+    },
+    {
+      "id": "td-4",
+      "testo": "Organizzare la cena del sabato",
+      "progetto": "pr-austria",
+      "fatto": false
+    },
+    {
+      "id": "td-5",
+      "testo": "Invitare la società di Hans-Peter al torneo internazionale di Solaro",
+      "progetto": "pr-austria",
+      "fatto": false
+    }
+  ]
+}

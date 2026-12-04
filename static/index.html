@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Statistiche pallavolo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="aree">
+    <a href="#/partite" data-area="s" class="area">Squadra U17</a>
+    <a href="#/g" data-area="g" class="area">Gestione società</a>
+  </div>
+  <nav class="nav-s">
+    <a href="#/partite" data-nav="partite">Partite</a>
+    <a href="#/stagione" data-nav="stagione">Stagione</a>
+    <a href="#/allenamenti" data-nav="allenamenti">Allenamenti</a>
+    <a href="#/atlete" data-nav="atlete">Atlete</a>
+    <a href="#/report" data-nav="report">Report squadra</a>
+    <a href="#/importa" data-nav="importa">Importa</a>
+  </nav>
+  <nav class="nav-g">
+    <a href="#/g" data-gnav="">Riepilogo</a>
+    <a href="#/g/todo" data-gnav="todo">To do</a>
+    <a href="#/g/progetti" data-gnav="progett">Trasferte e progetti</a>
+    <a href="#/g/squadre" data-gnav="squadr">Squadre</a>
+    <a href="#/g/persone" data-gnav="person">Persone</a>
+    <a href="#/g/certificati" data-gnav="certificati">Certificati</a>
+    <a href="#/g/pagamenti" data-gnav="pagamenti">Pagamenti</a>
+    <a href="#/g/ordini" data-gnav="ordini">Abbigliamento</a>
+  </nav>
+  <label class="season">Stagione
+    <select id="stagione"></select>
+  </label>
+</header>
+<main id="app"><p class="muted">Caricamento…</p></main>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+<script src="gestione.js"></script>
+<script src="riepilogo.js"></script>
+</body>
+</html>

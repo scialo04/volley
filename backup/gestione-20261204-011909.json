@@ -1,0 +1,2741 @@
+{
+  "versione": 1,
+  "squadre": [
+    {
+      "id": "sqmwtklmkq060z",
+      "nome": "U17 Bianca",
+      "stagione": "2026/27"
+    },
+    {
+      "id": "sqmwtklsh7m8uy",
+      "nome": "U17 Verde",
+      "stagione": "2026/27"
+    },
+    {
+      "id": "sqmwtklxdnykr1",
+      "nome": "U15 Bianca",
+      "stagione": "2026/27"
+    },
+    {
+      "id": "sqmwtkm7mmxawd",
+      "nome": "Minivolley",
+      "stagione": "2026/27",
+      "campi": [
+        {
+          "id": "cpmx86lhdryw8u",
+          "nome": "Tesseramento",
+          "tipo": "sino",
+          "opzioni": ""
+        }
+      ]
+    },
+    {
+      "id": "sqmwtkmbuythq9",
+      "nome": "Mista Genitori",
+      "stagione": "2026/27",
+      "campi": [
+        {
+          "id": "cpmwtm6ckr1lak",
+          "nome": "Maglia",
+          "tipo": "scelta",
+          "opzioni": "XS, S, M, L, XL, XXL"
+        }
+      ]
+    }
+  ],
+  "persone": [
+    {
+      "id": "pemwtkpt2sunit",
+      "nome": "Stella",
+      "cognome": "Basa",
+      "data_nascita": null,
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtklmkq060z"
+      ],
+      "documenti": [],
+      "certificato_scadenza": "2027-09-17",
+      "iscrizioni": {
+        "sqmwtklmkq060z": "2026-11-23"
+      }
+    },
+    {
+      "id": "pemwtkq08oru8k",
+      "nome": "Canturio",
+      "cognome": "Marika",
+      "data_nascita": null,
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtklmkq060z"
+      ],
+      "documenti": [],
+      "iscrizioni": {
+        "sqmwtklmkq060z": "2026-11-23"
+      },
+      "certificato_scadenza": "2027-10-21"
+    },
+    {
+      "id": "pemwtkq599jgb6",
+      "nome": "Mantegazza",
+      "cognome": "Giorgia",
+      "data_nascita": null,
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtklmkq060z"
+      ],
+      "documenti": [],
+      "iscrizioni": {
+        "sqmwtklmkq060z": "2026-11-23"
+      }
+    },
+    {
+      "id": "pemwtkq9dfhamm",
+      "nome": "Massari",
+      "cognome": "Sofia",
+      "data_nascita": null,
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtklmkq060z"
+      ],
+      "documenti": [],
+      "iscrizioni": {
+        "sqmwtklmkq060z": "2026-11-23"
+      },
+      "certificato_scadenza": "2027-09-29"
+    },
+    {
+      "id": "pemwtkqbydm30o",
+      "nome": "Molino",
+      "cognome": "Sara",
+      "data_nascita": null,
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtklmkq060z"
+      ],
+      "documenti": [],
+      "iscrizioni": {
+        "sqmwtklmkq060z": "2026-11-23"
+      },
+      "certificato_scadenza": "2027-09-25"
+    },
+    {
+      "id": "pemwtkqgxkazqc",
+      "nome": "Mollo",
+      "cognome": "Giada",
+      "data_nascita": null,
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtklmkq060z"
+      ],
+      "documenti": [],
+      "iscrizioni": {
+        "sqmwtklmkq060z": "2026-11-23"
+      },
+      "certificato_scadenza": "2027-09-17"
+    },
+    {
+      "id": "pemwtkqp259uoy",
+      "nome": "Mungiardi",
+      "cognome": "Chiara",
+      "data_nascita": null,
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtklmkq060z"
+      ],
+      "documenti": [],
+      "certificato_scadenza": "2027-10-02",
+      "iscrizioni": {
+        "sqmwtklmkq060z": "2026-11-23"
+      }
+    },
+    {
+      "id": "pemwtkqujup4gx",
+      "nome": "Ravizza",
+      "cognome": "Gaia",
+      "data_nascita": null,
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtklmkq060z"
+      ],
+      "documenti": [],
+      "iscrizioni": {
+        "sqmwtklmkq060z": "2026-11-23"
+      },
+      "certificato_scadenza": "2027-10-02"
+    },
+    {
+      "id": "pemwtkqxvsyxuh",
+      "nome": "Tonelli",
+      "cognome": "Sara",
+      "data_nascita": null,
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtklmkq060z"
+      ],
+      "documenti": [],
+      "iscrizioni": {
+        "sqmwtklmkq060z": "2026-11-23"
+      },
+      "certificato_scadenza": "2027-10-16"
+    },
+    {
+      "id": "pemwtkr2882bye",
+      "nome": "Pavesi",
+      "cognome": "Giulia",
+      "data_nascita": null,
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtklmkq060z"
+      ],
+      "documenti": [],
+      "iscrizioni": {
+        "sqmwtklmkq060z": "2026-11-23"
+      }
+    },
+    {
+      "id": "pemwtky86v377m",
+      "nome": "Giorgia",
+      "cognome": "Ferro",
+      "data_nascita": null,
+      "ruolo": "allenatore",
+      "squadre": [
+        "sqmwtklmkq060z"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwtkyjwlpqp4",
+      "nome": "Alessandro",
+      "cognome": "Scialoia",
+      "data_nascita": "1997-04-04",
+      "ruolo": "dirigente",
+      "squadre": [
+        "sqmwtklmkq060z"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwtkzv2qc9ju",
+      "nome": "Gen1",
+      "cognome": "Ravizza",
+      "ruolo": "accompagnatore",
+      "squadre": [
+        "sqmwtklmkq060z"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwtl04aaex70",
+      "nome": "Gen2",
+      "cognome": "Ravizza",
+      "ruolo": "accompagnatore",
+      "squadre": [
+        "sqmwtklmkq060z"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwtl0auraqli",
+      "nome": "Gen1",
+      "cognome": "Basa",
+      "ruolo": "accompagnatore",
+      "squadre": [
+        "sqmwtklmkq060z"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwtl0g446kqp",
+      "nome": "Gen2",
+      "cognome": "Basa",
+      "ruolo": "accompagnatore",
+      "squadre": [
+        "sqmwtklmkq060z"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwtl0mbp80wp",
+      "nome": "Gen1",
+      "cognome": "Tonelli",
+      "ruolo": "accompagnatore",
+      "squadre": [
+        "sqmwtklmkq060z"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwtl0xch60ld",
+      "nome": "Gen2",
+      "cognome": "Tonelli",
+      "ruolo": "accompagnatore",
+      "squadre": [
+        "sqmwtklmkq060z"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwtl14hw885f",
+      "nome": "Gen",
+      "cognome": "Pavesi",
+      "ruolo": "accompagnatore",
+      "squadre": [
+        "sqmwtklmkq060z"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwtlyhiio0h4",
+      "nome": "Ginevra",
+      "cognome": "Abdelsayed",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkm7mmxawd"
+      ],
+      "documenti": [],
+      "certificato_scadenza": "2027-11-13",
+      "iscrizioni": {
+        "sqmwtkm7mmxawd": "2026-11-23"
+      }
+    },
+    {
+      "id": "pemwtlyhii4cq6",
+      "nome": "Nicole",
+      "cognome": "Andreano",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkm7mmxawd"
+      ],
+      "documenti": [],
+      "certificato_scadenza": "2027-10-13",
+      "iscrizioni": {
+        "sqmwtkm7mmxawd": "2026-11-23"
+      },
+      "valori": {
+        "cpmx86lhdryw8u": true
+      }
+    },
+    {
+      "id": "pemwtlyhijfehj",
+      "nome": "Caterina",
+      "cognome": "Baiardi",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkm7mmxawd"
+      ],
+      "documenti": [],
+      "certificato_scadenza": "2027-10-08",
+      "iscrizioni": {
+        "sqmwtkm7mmxawd": "2026-11-23"
+      },
+      "valori": {
+        "cpmx86lhdryw8u": true
+      }
+    },
+    {
+      "id": "pemwtlyhijg32g",
+      "nome": "Sveva",
+      "cognome": "Bianchi",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkm7mmxawd"
+      ],
+      "documenti": [],
+      "certificato_scadenza": "2027-09-21",
+      "iscrizioni": {
+        "sqmwtkm7mmxawd": "2026-11-23"
+      },
+      "valori": {
+        "cpmx86lhdryw8u": true
+      }
+    },
+    {
+      "id": "pemwtlyhijeqpb",
+      "nome": "Francesca",
+      "cognome": "Bria",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkm7mmxawd"
+      ],
+      "documenti": [],
+      "iscrizioni": {
+        "sqmwtkm7mmxawd": "2026-11-23"
+      }
+    },
+    {
+      "id": "pemwtlyhij1bbh",
+      "nome": "Marika",
+      "cognome": "Bulso",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkm7mmxawd"
+      ],
+      "documenti": [],
+      "certificato_scadenza": "2027-11-09",
+      "iscrizioni": {
+        "sqmwtkm7mmxawd": "2026-11-23"
+      },
+      "valori": {
+        "cpmx86lhdryw8u": true
+      }
+    },
+    {
+      "id": "pemwtlyhijrk6r",
+      "nome": "Gaia",
+      "cognome": "Burgarella",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkm7mmxawd"
+      ],
+      "documenti": [],
+      "certificato_scadenza": "2027-09-08",
+      "iscrizioni": {
+        "sqmwtkm7mmxawd": "2026-11-23"
+      }
+    },
+    {
+      "id": "pemwtlyhij5oxd",
+      "nome": "Nicole",
+      "cognome": "Campi",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkm7mmxawd"
+      ],
+      "documenti": [],
+      "certificato_scadenza": "2027-10-12",
+      "iscrizioni": {
+        "sqmwtkm7mmxawd": "2026-11-23"
+      },
+      "valori": {
+        "cpmx86lhdryw8u": true
+      }
+    },
+    {
+      "id": "pemwtlyhijrnaf",
+      "nome": "Sofia",
+      "cognome": "Cantello",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkm7mmxawd"
+      ],
+      "documenti": [
+        {
+          "file": "sofia-cantello/20261124-190500_CANTELLO_SOFIA.pdf",
+          "nome": "CANTELLO_SOFIA.pdf",
+          "tipo": "certificato",
+          "data": "2026-11-24"
+        }
+      ],
+      "certificato_scadenza": "2027-11-20",
+      "iscrizioni": {
+        "sqmwtkm7mmxawd": "2026-11-23"
+      },
+      "valori": {
+        "cpmx86lhdryw8u": true
+      }
+    },
+    {
+      "id": "pemwtlyhijuqda",
+      "nome": "Sara",
+      "cognome": "Castro Florio",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkm7mmxawd"
+      ],
+      "documenti": [],
+      "certificato_scadenza": "2027-09-30",
+      "iscrizioni": {
+        "sqmwtkm7mmxawd": "2026-11-23"
+      },
+      "valori": {
+        "cpmx86lhdryw8u": true
+      }
+    },
+    {
+      "id": "pemwtlyhijtlpk",
+      "nome": "Alessandra",
+      "cognome": "Codarri",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkm7mmxawd"
+      ],
+      "documenti": [],
+      "certificato_scadenza": "2027-10-16",
+      "iscrizioni": {
+        "sqmwtkm7mmxawd": "2026-11-23"
+      },
+      "valori": {
+        "cpmx86lhdryw8u": true
+      }
+    },
+    {
+      "id": "pemwtlyhijfzkr",
+      "nome": "Noemi",
+      "cognome": "Crivaro",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkm7mmxawd"
+      ],
+      "documenti": [],
+      "certificato_scadenza": "2027-09-06",
+      "iscrizioni": {
+        "sqmwtkm7mmxawd": "2026-11-23"
+      }
+    },
+    {
+      "id": "pemwtlyhijgbwf",
+      "nome": "Saul Antonio",
+      "cognome": "Di Nauta",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkm7mmxawd"
+      ],
+      "documenti": [],
+      "certificato_scadenza": "2027-04-24",
+      "iscrizioni": {
+        "sqmwtkm7mmxawd": "2026-11-23"
+      }
+    },
+    {
+      "id": "pemwtlyhij41x2",
+      "nome": "Zaby",
+      "cognome": "El Hariri",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkm7mmxawd"
+      ],
+      "documenti": [],
+      "iscrizioni": {
+        "sqmwtkm7mmxawd": "2026-11-23"
+      },
+      "certificato_scadenza": "2027-11-05"
+    },
+    {
+      "id": "pemwtlyhijsews",
+      "nome": "Nancy",
+      "cognome": "Flammini",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkm7mmxawd"
+      ],
+      "documenti": [],
+      "iscrizioni": {
+        "sqmwtkm7mmxawd": "2026-11-23"
+      }
+    },
+    {
+      "id": "pemwtlyhij31by",
+      "nome": "Bianca",
+      "cognome": "Garufo",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkm7mmxawd"
+      ],
+      "documenti": [],
+      "certificato_scadenza": "2027-09-04",
+      "iscrizioni": {
+        "sqmwtkm7mmxawd": "2026-11-23"
+      },
+      "valori": {
+        "cpmx86lhdryw8u": true
+      }
+    },
+    {
+      "id": "pemwtlyhij6402",
+      "nome": "Sofia",
+      "cognome": "Grauso",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkm7mmxawd"
+      ],
+      "documenti": [],
+      "certificato_scadenza": "2027-09-26",
+      "iscrizioni": {
+        "sqmwtkm7mmxawd": "2026-11-23"
+      },
+      "valori": {
+        "cpmx86lhdryw8u": true
+      }
+    },
+    {
+      "id": "pemwtlyhikq732",
+      "nome": "Kimberly",
+      "cognome": "Mercante",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkm7mmxawd"
+      ],
+      "documenti": [],
+      "certificato_scadenza": "2027-03-20",
+      "iscrizioni": {
+        "sqmwtkm7mmxawd": "2026-11-23"
+      },
+      "valori": {
+        "cpmx86lhdryw8u": true
+      }
+    },
+    {
+      "id": "pemwtlyhikyfxb",
+      "nome": "Iris",
+      "cognome": "Midaglia",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkm7mmxawd"
+      ],
+      "documenti": [],
+      "certificato_scadenza": "2027-11-18",
+      "iscrizioni": {
+        "sqmwtkm7mmxawd": "2026-11-23"
+      },
+      "valori": {
+        "cpmx86lhdryw8u": true
+      }
+    },
+    {
+      "id": "pemwtlyhikt0fd",
+      "nome": "Ludovica",
+      "cognome": "Nobile",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkm7mmxawd"
+      ],
+      "documenti": [],
+      "certificato_scadenza": "2027-09-14",
+      "iscrizioni": {
+        "sqmwtkm7mmxawd": "2026-11-23"
+      }
+    },
+    {
+      "id": "pemwtlyhik08n2",
+      "nome": "Sophie",
+      "cognome": "Patino Saca",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkm7mmxawd"
+      ],
+      "documenti": [],
+      "certificato_scadenza": "2027-09-28",
+      "iscrizioni": {
+        "sqmwtkm7mmxawd": "2026-11-23"
+      }
+    },
+    {
+      "id": "pemwtlyhik5l53",
+      "nome": "Emma",
+      "cognome": "Praino",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkm7mmxawd"
+      ],
+      "documenti": [],
+      "certificato_scadenza": "2027-09-14",
+      "iscrizioni": {
+        "sqmwtkm7mmxawd": "2026-11-23"
+      },
+      "valori": {
+        "cpmx86lhdryw8u": true
+      }
+    },
+    {
+      "id": "pemwtlyhikkr4a",
+      "nome": "Giada",
+      "cognome": "Ricci",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkm7mmxawd"
+      ],
+      "documenti": [],
+      "certificato_scadenza": "2027-03-22",
+      "iscrizioni": {
+        "sqmwtkm7mmxawd": "2026-11-23"
+      }
+    },
+    {
+      "id": "pemwtlyhik488v",
+      "nome": "Vittoria",
+      "cognome": "Rifici",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkm7mmxawd"
+      ],
+      "documenti": [],
+      "iscrizioni": {
+        "sqmwtkm7mmxawd": "2026-11-23"
+      }
+    },
+    {
+      "id": "pemwtlyhikey46",
+      "nome": "Viola",
+      "cognome": "Romano",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkm7mmxawd"
+      ],
+      "documenti": [],
+      "certificato_scadenza": "2027-10-06",
+      "iscrizioni": {
+        "sqmwtkm7mmxawd": "2026-11-23"
+      }
+    },
+    {
+      "id": "pemwtlyhikblve",
+      "nome": "Serena",
+      "cognome": "Saiolla",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkm7mmxawd"
+      ],
+      "documenti": [],
+      "certificato_scadenza": "2027-11-12",
+      "iscrizioni": {
+        "sqmwtkm7mmxawd": "2026-11-23"
+      },
+      "valori": {
+        "cpmx86lhdryw8u": true
+      }
+    },
+    {
+      "id": "pemwtlyhik594n",
+      "nome": "Gemma",
+      "cognome": "Schiavini",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkm7mmxawd"
+      ],
+      "documenti": [],
+      "certificato_scadenza": "2027-09-25",
+      "iscrizioni": {
+        "sqmwtkm7mmxawd": "2026-11-23"
+      }
+    },
+    {
+      "id": "pemwtlyhiknkn4",
+      "nome": "Alice",
+      "cognome": "Strada",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkm7mmxawd"
+      ],
+      "documenti": [],
+      "certificato_scadenza": "2027-08-31",
+      "iscrizioni": {
+        "sqmwtkm7mmxawd": "2026-11-23"
+      }
+    },
+    {
+      "id": "pemwtlyhik3eur",
+      "nome": "Sofia",
+      "cognome": "Tonioli",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkm7mmxawd"
+      ],
+      "documenti": [],
+      "certificato_scadenza": "2027-10-26",
+      "iscrizioni": {
+        "sqmwtkm7mmxawd": "2026-11-23"
+      },
+      "valori": {
+        "cpmx86lhdryw8u": true
+      }
+    },
+    {
+      "id": "pemwtlyhilf6ai",
+      "nome": "Rebecca",
+      "cognome": "Tutoiu",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkm7mmxawd"
+      ],
+      "documenti": [],
+      "certificato_scadenza": "2027-09-29",
+      "iscrizioni": {
+        "sqmwtkm7mmxawd": "2026-11-23"
+      }
+    },
+    {
+      "id": "pemwtlyhiltcu8",
+      "nome": "Amelia",
+      "cognome": "Tutoiu",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkm7mmxawd"
+      ],
+      "documenti": [],
+      "certificato_scadenza": "2027-09-29",
+      "iscrizioni": {
+        "sqmwtkm7mmxawd": "2026-11-23"
+      }
+    },
+    {
+      "id": "pemwtlyhiljzy2",
+      "nome": "Arianna",
+      "cognome": "Volpi",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkm7mmxawd"
+      ],
+      "documenti": [],
+      "certificato_scadenza": "2027-10-09",
+      "iscrizioni": {
+        "sqmwtkm7mmxawd": "2026-11-23"
+      }
+    },
+    {
+      "id": "pemwtlyhildvbi",
+      "nome": "Rebecca",
+      "cognome": "Volpi",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkm7mmxawd"
+      ],
+      "documenti": [],
+      "certificato_scadenza": "2027-10-09",
+      "iscrizioni": {
+        "sqmwtkm7mmxawd": "2026-11-23"
+      }
+    },
+    {
+      "id": "pemwtm6cksae6r",
+      "nome": "Rosanna",
+      "cognome": "Mori",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkmbuythq9"
+      ],
+      "documenti": [],
+      "iscrizioni": {
+        "sqmwtkmbuythq9": "2026-11-23"
+      },
+      "valori": {
+        "cpmwtm6ckr1lak": "M"
+      }
+    },
+    {
+      "id": "pemwtm6cksie3d",
+      "nome": "Alessia",
+      "cognome": "Campi",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkmbuythq9"
+      ],
+      "documenti": [],
+      "valori": {
+        "cpmwtm6ckr1lak": "XL"
+      },
+      "iscrizioni": {
+        "sqmwtkmbuythq9": "2026-11-23"
+      }
+    },
+    {
+      "id": "pemwtm6cksjyfe",
+      "nome": "Katia",
+      "cognome": "Finotto",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkmbuythq9"
+      ],
+      "documenti": [],
+      "valori": {
+        "cpmwtm6ckr1lak": "S"
+      },
+      "iscrizioni": {
+        "sqmwtkmbuythq9": "2026-11-23"
+      }
+    },
+    {
+      "id": "pemwtm6cktao06",
+      "nome": "Salvatore Andrea",
+      "cognome": "Mercante",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkmbuythq9"
+      ],
+      "documenti": [],
+      "valori": {
+        "cpmwtm6ckr1lak": "XXL"
+      },
+      "iscrizioni": {
+        "sqmwtkmbuythq9": "2026-11-23"
+      }
+    },
+    {
+      "id": "pemwtm6ckt8tgx",
+      "nome": "Erika",
+      "cognome": "Ferrara",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkmbuythq9"
+      ],
+      "documenti": [],
+      "valori": {
+        "cpmwtm6ckr1lak": "S"
+      },
+      "iscrizioni": {
+        "sqmwtkmbuythq9": "2026-11-23"
+      }
+    },
+    {
+      "id": "pemwtm6cktfduj",
+      "nome": "Jessica",
+      "cognome": "Aceti",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkmbuythq9"
+      ],
+      "documenti": [],
+      "iscrizioni": {
+        "sqmwtkmbuythq9": "2026-11-23"
+      },
+      "valori": {
+        "cpmwtm6ckr1lak": "M"
+      }
+    },
+    {
+      "id": "pemwtm6cktwga8",
+      "nome": "Chiara",
+      "cognome": "Fregonese",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkmbuythq9"
+      ],
+      "documenti": [],
+      "iscrizioni": {
+        "sqmwtkmbuythq9": "2026-11-23"
+      },
+      "valori": {
+        "cpmwtm6ckr1lak": "M"
+      }
+    },
+    {
+      "id": "pemwtm6cktpg2k",
+      "nome": "Valeria",
+      "cognome": "Talenti",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkmbuythq9"
+      ],
+      "documenti": [
+        {
+          "file": "valeria-talenti/20261125-153358_TALENTI_VALERIA.jpeg",
+          "nome": "TALENTI_VALERIA.jpeg",
+          "tipo": "certificato",
+          "data": "2026-11-25"
+        }
+      ],
+      "iscrizioni": {
+        "sqmwtkmbuythq9": "2026-11-24"
+      },
+      "certificato_scadenza": "2027-11-24",
+      "valori": {
+        "cpmwtm6ckr1lak": "M"
+      }
+    },
+    {
+      "id": "pemwtm6cktdk12",
+      "nome": "Elizabeth",
+      "cognome": "Lopez",
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtkmbuythq9"
+      ],
+      "documenti": [],
+      "certificato_scadenza": "2027-11-18",
+      "valori": {
+        "cpmwtm6ckr1lak": "XL"
+      },
+      "iscrizioni": {
+        "sqmwtkmbuythq9": "2026-11-23"
+      }
+    },
+    {
+      "id": "pemwtm7ll80f7u",
+      "nome": "Arianna",
+      "cognome": "Volpi",
+      "data_nascita": null,
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtklxdnykr1"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwtm7pbh09c2",
+      "nome": "Matilde",
+      "cognome": "Gallina",
+      "data_nascita": null,
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtklxdnykr1"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwtm7ujv8a1v",
+      "nome": "Giorgia",
+      "cognome": "Dilettoso",
+      "data_nascita": null,
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtklxdnykr1"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwtm7ytkgns5",
+      "nome": "Giorgia",
+      "cognome": "Leuzzi",
+      "data_nascita": null,
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtklxdnykr1"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwtm83t6m830",
+      "nome": "Luana",
+      "cognome": "De Caro",
+      "data_nascita": null,
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtklxdnykr1"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwtm8ah0629x",
+      "nome": "Giulia",
+      "cognome": "Dipietrantonio",
+      "data_nascita": null,
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtklxdnykr1"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwtm8ermqibb",
+      "nome": "Linda",
+      "cognome": "Donadio",
+      "data_nascita": null,
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtklxdnykr1"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwtm8ibwt2zb",
+      "nome": "Asia",
+      "cognome": "Pilla",
+      "data_nascita": null,
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtklxdnykr1"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwtm8o3q51yf",
+      "nome": "Stella",
+      "cognome": "Turchetto",
+      "data_nascita": null,
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtklxdnykr1"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwtm8t7k9j9h",
+      "nome": "Sarah",
+      "cognome": "Fragomeni",
+      "data_nascita": null,
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtklxdnykr1"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwtm8yzfloky",
+      "nome": "Greta",
+      "cognome": "Di Nunno",
+      "data_nascita": null,
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtklxdnykr1"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwtm935wm01k",
+      "nome": "Margherita",
+      "cognome": "Pessina",
+      "data_nascita": null,
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtklxdnykr1"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwtma07kcvua",
+      "nome": "Beatrice",
+      "cognome": "Signo",
+      "data_nascita": null,
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtklxdnykr1"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwtma5mwd3xn",
+      "nome": "Julia",
+      "cognome": "Szuba",
+      "data_nascita": null,
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtklxdnykr1"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwtmaa4h1pls",
+      "nome": "Gaia",
+      "cognome": "Milani",
+      "data_nascita": null,
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtklxdnykr1"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwtmag9bvxzd",
+      "nome": "Greta",
+      "cognome": "Baraldo",
+      "data_nascita": null,
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtklxdnykr1"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwtprfbau6wh",
+      "nome": "Giorgia",
+      "cognome": "Stefanoni",
+      "data_nascita": null,
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtklsh7m8uy"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwtprl6e8cb1",
+      "nome": "Alessia",
+      "cognome": "Maresca",
+      "data_nascita": null,
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtklsh7m8uy"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwtprpsl8kd0",
+      "nome": "Matilda",
+      "cognome": "Lizio",
+      "data_nascita": null,
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtklsh7m8uy"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwtprui1vz11",
+      "nome": "Rebecca",
+      "cognome": "Losco",
+      "data_nascita": null,
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtklsh7m8uy"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwtprzfsx05m",
+      "nome": "Emma",
+      "cognome": "Quinto",
+      "data_nascita": null,
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtklsh7m8uy"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwtps515gbqz",
+      "nome": "Gaia",
+      "cognome": "Potuto",
+      "data_nascita": null,
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtklsh7m8uy"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwtpsae7a78u",
+      "nome": "Arianna",
+      "cognome": "Banfi",
+      "data_nascita": null,
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtklsh7m8uy"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwtpsesl4hym",
+      "nome": "Alessia",
+      "cognome": "Iuliano",
+      "data_nascita": null,
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtklsh7m8uy"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwtpsk8d7wqi",
+      "nome": "Aurora",
+      "cognome": "Gioachin",
+      "data_nascita": null,
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtklsh7m8uy"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwtpsokxd8ma",
+      "nome": "Giorgia",
+      "cognome": "Molena",
+      "data_nascita": null,
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtklsh7m8uy"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwtpst58t8iy",
+      "nome": "Sofia",
+      "cognome": "Iorda",
+      "data_nascita": null,
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtklsh7m8uy"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwtpsx58pefb",
+      "nome": "Alice",
+      "cognome": "Mignosi",
+      "data_nascita": null,
+      "ruolo": "atleta",
+      "squadre": [
+        "sqmwtklsh7m8uy"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwtpt3k7id79",
+      "nome": "Tamara",
+      "cognome": "",
+      "data_nascita": null,
+      "ruolo": "accompagnatore",
+      "squadre": [
+        "sqmwtklsh7m8uy"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwtpu67u3t5c",
+      "nome": "Giorgia",
+      "cognome": "Astone",
+      "data_nascita": null,
+      "ruolo": "allenatore",
+      "squadre": [
+        "sqmwtklsh7m8uy"
+      ],
+      "documenti": []
+    },
+    {
+      "id": "pemwuzrh17avq2",
+      "nome": "Nicola",
+      "cognome": "Leuzzi",
+      "ruolo": "atleta",
+      "telefono": "",
+      "squadre": [
+        "sqmwtkmbuythq9"
+      ],
+      "documenti": [],
+      "iscrizioni": {
+        "sqmwtkmbuythq9": "2026-11-24"
+      }
+    },
+    {
+      "id": "pemwuzsivmlxp8",
+      "nome": "Noemi",
+      "cognome": "Chirco",
+      "ruolo": "atleta",
+      "telefono": "",
+      "squadre": [
+        "sqmwtkmbuythq9"
+      ],
+      "documenti": [],
+      "iscrizioni": {
+        "sqmwtkmbuythq9": "2026-11-24"
+      }
+    },
+    {
+      "id": "pemwuzu5g0hfci",
+      "nome": "Veronica",
+      "cognome": "Lecchi",
+      "ruolo": "atleta",
+      "telefono": "",
+      "squadre": [
+        "sqmwtkmbuythq9"
+      ],
+      "documenti": [],
+      "iscrizioni": {
+        "sqmwtkmbuythq9": "2026-11-24"
+      },
+      "valori": {
+        "cpmwtm6ckr1lak": "M"
+      }
+    }
+  ],
+  "voci": [
+    {
+      "id": "vomwtlyhil4tsm",
+      "nome": "Iscrizione Minivolley 2026/27",
+      "applica": {
+        "tipo": "squadra",
+        "id": "sqmwtkm7mmxawd",
+        "ruolo": "atleta"
+      },
+      "rate": [
+        {
+          "nome": "1ª rata",
+          "importo": 140,
+          "scadenza": "2026-10-15"
+        },
+        {
+          "nome": "2ª rata",
+          "importo": 140,
+          "scadenza": "2026-12-15"
+        }
+      ],
+      "importi": {
+        "pemwtlyhildvbi": 230,
+        "pemwtlyhiltcu8": 230
+      }
+    },
+    {
+      "id": "vomwtlyhilgr4u",
+      "nome": "Quota associativa 2026/27",
+      "applica": {
+        "tipo": "squadra",
+        "id": "sqmwtkm7mmxawd",
+        "ruolo": "atleta"
+      },
+      "rate": [
+        {
+          "nome": "Quota associativa",
+          "importo": 10,
+          "scadenza": null
+        }
+      ],
+      "importi": {}
+    },
+    {
+      "id": "vomwtm6cktgbvo",
+      "nome": "Iscrizione Mista genitori 2026/27",
+      "applica": {
+        "tipo": "squadra",
+        "id": "sqmwtkmbuythq9",
+        "ruolo": "atleta"
+      },
+      "rate": [
+        {
+          "nome": "1ª rata",
+          "importo": 100,
+          "scadenza": "2026-10-15"
+        },
+        {
+          "nome": "2ª rata",
+          "importo": 100,
+          "scadenza": "2026-12-15"
+        }
+      ],
+      "importi": {}
+    },
+    {
+      "id": "vomwtm6ckt5i73",
+      "nome": "Quota associativa 2026/27",
+      "applica": {
+        "tipo": "squadra",
+        "id": "sqmwtkmbuythq9",
+        "ruolo": "atleta"
+      },
+      "rate": [
+        {
+          "nome": "Quota associativa",
+          "importo": 10,
+          "scadenza": null
+        }
+      ],
+      "importi": {}
+    },
+    {
+      "id": "vomwtmwoy89142",
+      "nome": "Viaggio Austria – Sparkassencup",
+      "applica": {
+        "tipo": "progetto",
+        "id": "pr-austria",
+        "ruolo": null
+      },
+      "rate": [
+        {
+          "nome": "Saldo",
+          "importo": 225,
+          "scadenza": "2027-01-15"
+        }
+      ],
+      "importi": {},
+      "piani": {
+        "atleta": [
+          {
+            "nome": "Rata",
+            "importo": 100,
+            "scadenza": "2026-11-20"
+          },
+          {
+            "nome": "Saldo",
+            "importo": 125,
+            "scadenza": "2027-01-15"
+          }
+        ],
+        "accompagnatore": [
+          {
+            "nome": "Rata",
+            "importo": 100,
+            "scadenza": "2026-11-20"
+          },
+          {
+            "nome": "Saldo",
+            "importo": 105,
+            "scadenza": "2027-01-15"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vomwtn2wkrs18k",
+      "nome": "Torneo Beneficienza Lainate",
+      "applica": {
+        "tipo": "progetto",
+        "id": "prmwtn0pn0l9a4",
+        "ruolo": null
+      },
+      "rate": [
+        {
+          "nome": "Saldo",
+          "importo": 15,
+          "scadenza": null
+        }
+      ],
+      "importi": {}
+    }
+  ],
+  "versamenti": [
+    {
+      "id": "vemwtlyhil78qr",
+      "voce": "vomwtlyhilgr4u",
+      "persona": "pemwtlyhiio0h4",
+      "importo": 10,
+      "data": null,
+      "metodo": "altro",
+      "note": "foglio Minivolley"
+    },
+    {
+      "id": "vemwtlyhil4bjl",
+      "voce": "vomwtlyhil4tsm",
+      "persona": "pemwtlyhiio0h4",
+      "importo": 280,
+      "data": null,
+      "metodo": "contanti",
+      "note": "saldo"
+    },
+    {
+      "id": "vemwtlyhil543h",
+      "voce": "vomwtlyhilgr4u",
+      "persona": "pemwtlyhii4cq6",
+      "importo": 10,
+      "data": null,
+      "metodo": "altro",
+      "note": "foglio Minivolley"
+    },
+    {
+      "id": "vemwtlyhilanet",
+      "voce": "vomwtlyhil4tsm",
+      "persona": "pemwtlyhii4cq6",
+      "importo": 140,
+      "data": null,
+      "metodo": "bonifico",
+      "note": "1ª rata"
+    },
+    {
+      "id": "vemwtlyhil5xfo",
+      "voce": "vomwtlyhilgr4u",
+      "persona": "pemwtlyhijfehj",
+      "importo": 10,
+      "data": null,
+      "metodo": "altro",
+      "note": "foglio Minivolley"
+    },
+    {
+      "id": "vemwtlyhilsgde",
+      "voce": "vomwtlyhil4tsm",
+      "persona": "pemwtlyhijfehj",
+      "importo": 140,
+      "data": null,
+      "metodo": "bonifico",
+      "note": "1ª rata"
+    },
+    {
+      "id": "vemwtlyhil0how",
+      "voce": "vomwtlyhilgr4u",
+      "persona": "pemwtlyhijg32g",
+      "importo": 10,
+      "data": null,
+      "metodo": "altro",
+      "note": "foglio Minivolley"
+    },
+    {
+      "id": "vemwtlyhilfurq",
+      "voce": "vomwtlyhil4tsm",
+      "persona": "pemwtlyhijg32g",
+      "importo": 280,
+      "data": null,
+      "metodo": "bonifico",
+      "note": "saldo"
+    },
+    {
+      "id": "vemwtlyhilpr1n",
+      "voce": "vomwtlyhilgr4u",
+      "persona": "pemwtlyhijeqpb",
+      "importo": 10,
+      "data": null,
+      "metodo": "contanti",
+      "note": "foglio Minivolley",
+      "da_consegnare": true
+    },
+    {
+      "id": "vemwtlyhilh1of",
+      "voce": "vomwtlyhil4tsm",
+      "persona": "pemwtlyhijeqpb",
+      "importo": 140,
+      "data": null,
+      "metodo": "bonifico",
+      "note": "1ª rata"
+    },
+    {
+      "id": "vemwtlyhildbk4",
+      "voce": "vomwtlyhilgr4u",
+      "persona": "pemwtlyhij1bbh",
+      "importo": 10,
+      "data": null,
+      "metodo": "altro",
+      "note": "foglio Minivolley"
+    },
+    {
+      "id": "vemwtlyhil0zme",
+      "voce": "vomwtlyhil4tsm",
+      "persona": "pemwtlyhij1bbh",
+      "importo": 140,
+      "data": null,
+      "metodo": "bonifico",
+      "note": "1ª rata"
+    },
+    {
+      "id": "vemwtlyhilooay",
+      "voce": "vomwtlyhilgr4u",
+      "persona": "pemwtlyhijrk6r",
+      "importo": 10,
+      "data": null,
+      "metodo": "altro",
+      "note": "foglio Minivolley"
+    },
+    {
+      "id": "vemwtlyhild64x",
+      "voce": "vomwtlyhil4tsm",
+      "persona": "pemwtlyhijrk6r",
+      "importo": 140,
+      "data": null,
+      "metodo": "bonifico",
+      "note": "1ª rata"
+    },
+    {
+      "id": "vemwtlyhilyuu2",
+      "voce": "vomwtlyhilgr4u",
+      "persona": "pemwtlyhij5oxd",
+      "importo": 10,
+      "data": null,
+      "metodo": "altro",
+      "note": "foglio Minivolley"
+    },
+    {
+      "id": "vemwtlyhim9q8p",
+      "voce": "vomwtlyhil4tsm",
+      "persona": "pemwtlyhij5oxd",
+      "importo": 140,
+      "data": null,
+      "metodo": "bonifico",
+      "note": "1ª rata"
+    },
+    {
+      "id": "vemwtlyhimkk6e",
+      "voce": "vomwtlyhilgr4u",
+      "persona": "pemwtlyhijrnaf",
+      "importo": 10,
+      "data": null,
+      "metodo": "altro",
+      "note": "foglio Minivolley"
+    },
+    {
+      "id": "vemwtlyhimzaca",
+      "voce": "vomwtlyhil4tsm",
+      "persona": "pemwtlyhijrnaf",
+      "importo": 140,
+      "data": null,
+      "metodo": "bonifico",
+      "note": "1ª rata"
+    },
+    {
+      "id": "vemwtlyhimsjsr",
+      "voce": "vomwtlyhil4tsm",
+      "persona": "pemwtlyhijuqda",
+      "importo": 280,
+      "data": null,
+      "metodo": "bonifico",
+      "note": "saldo"
+    },
+    {
+      "id": "vemwtlyhimq0fe",
+      "voce": "vomwtlyhil4tsm",
+      "persona": "pemwtlyhijtlpk",
+      "importo": 280,
+      "data": null,
+      "metodo": "bonifico",
+      "note": "saldo"
+    },
+    {
+      "id": "vemwtlyhim4b50",
+      "voce": "vomwtlyhilgr4u",
+      "persona": "pemwtlyhijfzkr",
+      "importo": 10,
+      "data": null,
+      "metodo": "altro",
+      "note": "foglio Minivolley"
+    },
+    {
+      "id": "vemwtlyhimlti0",
+      "voce": "vomwtlyhil4tsm",
+      "persona": "pemwtlyhijfzkr",
+      "importo": 140,
+      "data": null,
+      "metodo": "bonifico",
+      "note": "1ª rata"
+    },
+    {
+      "id": "vemwtlyhimpazm",
+      "voce": "vomwtlyhilgr4u",
+      "persona": "pemwtlyhijgbwf",
+      "importo": 10,
+      "data": null,
+      "metodo": "altro",
+      "note": "foglio Minivolley"
+    },
+    {
+      "id": "vemwtlyhim592t",
+      "voce": "vomwtlyhil4tsm",
+      "persona": "pemwtlyhijgbwf",
+      "importo": 280,
+      "data": null,
+      "metodo": "bonifico",
+      "note": "saldo"
+    },
+    {
+      "id": "vemwtlyhimz2xe",
+      "voce": "vomwtlyhilgr4u",
+      "persona": "pemwtlyhij41x2",
+      "importo": 10,
+      "data": null,
+      "metodo": "altro",
+      "note": "foglio Minivolley"
+    },
+    {
+      "id": "vemwtlyhim1sgm",
+      "voce": "vomwtlyhilgr4u",
+      "persona": "pemwtlyhijsews",
+      "importo": 10,
+      "data": null,
+      "metodo": "altro",
+      "note": "foglio Minivolley"
+    },
+    {
+      "id": "vemwtlyhimj74o",
+      "voce": "vomwtlyhil4tsm",
+      "persona": "pemwtlyhijsews",
+      "importo": 140,
+      "data": null,
+      "metodo": "bonifico",
+      "note": "1ª rata"
+    },
+    {
+      "id": "vemwtlyhim2ouc",
+      "voce": "vomwtlyhil4tsm",
+      "persona": "pemwtlyhij31by",
+      "importo": 140,
+      "data": null,
+      "metodo": "bonifico",
+      "note": "1ª rata"
+    },
+    {
+      "id": "vemwtlyhimxsna",
+      "voce": "vomwtlyhilgr4u",
+      "persona": "pemwtlyhij6402",
+      "importo": 10,
+      "data": null,
+      "metodo": "contanti",
+      "note": "foglio Minivolley",
+      "da_consegnare": true
+    },
+    {
+      "id": "vemwtlyhim549x",
+      "voce": "vomwtlyhil4tsm",
+      "persona": "pemwtlyhij6402",
+      "importo": 140,
+      "data": null,
+      "metodo": "bonifico",
+      "note": "1ª rata"
+    },
+    {
+      "id": "vemwtlyhimtlg7",
+      "voce": "vomwtlyhilgr4u",
+      "persona": "pemwtlyhikq732",
+      "importo": 10,
+      "data": null,
+      "metodo": "altro",
+      "note": "foglio Minivolley"
+    },
+    {
+      "id": "vemwtlyhim7qqr",
+      "voce": "vomwtlyhil4tsm",
+      "persona": "pemwtlyhikq732",
+      "importo": 140,
+      "data": null,
+      "metodo": "bonifico",
+      "note": "1ª rata"
+    },
+    {
+      "id": "vemwtlyhim8l7c",
+      "voce": "vomwtlyhilgr4u",
+      "persona": "pemwtlyhikyfxb",
+      "importo": 10,
+      "data": null,
+      "metodo": "altro",
+      "note": "foglio Minivolley"
+    },
+    {
+      "id": "vemwtlyhim5ile",
+      "voce": "vomwtlyhil4tsm",
+      "persona": "pemwtlyhikyfxb",
+      "importo": 280,
+      "data": null,
+      "metodo": "bonifico",
+      "note": "saldo"
+    },
+    {
+      "id": "vemwtlyhimivr1",
+      "voce": "vomwtlyhilgr4u",
+      "persona": "pemwtlyhikt0fd",
+      "importo": 10,
+      "data": null,
+      "metodo": "altro",
+      "note": "foglio Minivolley"
+    },
+    {
+      "id": "vemwtlyhimhvbq",
+      "voce": "vomwtlyhil4tsm",
+      "persona": "pemwtlyhikt0fd",
+      "importo": 140,
+      "data": null,
+      "metodo": "bonifico",
+      "note": "1ª rata"
+    },
+    {
+      "id": "vemwtlyhim58o4",
+      "voce": "vomwtlyhil4tsm",
+      "persona": "pemwtlyhik08n2",
+      "importo": 140,
+      "data": null,
+      "metodo": "bonifico",
+      "note": "1ª rata"
+    },
+    {
+      "id": "vemwtlyhimmzi1",
+      "voce": "vomwtlyhilgr4u",
+      "persona": "pemwtlyhik5l53",
+      "importo": 10,
+      "data": null,
+      "metodo": "altro",
+      "note": "foglio Minivolley"
+    },
+    {
+      "id": "vemwtlyhimwft7",
+      "voce": "vomwtlyhil4tsm",
+      "persona": "pemwtlyhik5l53",
+      "importo": 140,
+      "data": null,
+      "metodo": "bonifico",
+      "note": "1ª rata"
+    },
+    {
+      "id": "vemwtlyhimktpr",
+      "voce": "vomwtlyhil4tsm",
+      "persona": "pemwtlyhikkr4a",
+      "importo": 140,
+      "data": null,
+      "metodo": "bonifico",
+      "note": "1ª rata"
+    },
+    {
+      "id": "vemwtlyhimrrcw",
+      "voce": "vomwtlyhilgr4u",
+      "persona": "pemwtlyhik488v",
+      "importo": 10,
+      "data": null,
+      "metodo": "altro",
+      "note": "foglio Minivolley"
+    },
+    {
+      "id": "vemwtlyhimejuo",
+      "voce": "vomwtlyhil4tsm",
+      "persona": "pemwtlyhik488v",
+      "importo": 140,
+      "data": null,
+      "metodo": "bonifico",
+      "note": "1ª rata"
+    },
+    {
+      "id": "vemwtlyhiml26l",
+      "voce": "vomwtlyhilgr4u",
+      "persona": "pemwtlyhikey46",
+      "importo": 10,
+      "data": null,
+      "metodo": "altro",
+      "note": "foglio Minivolley"
+    },
+    {
+      "id": "vemwtlyhim6teh",
+      "voce": "vomwtlyhil4tsm",
+      "persona": "pemwtlyhikey46",
+      "importo": 140,
+      "data": null,
+      "metodo": "contanti",
+      "note": "1ª rata"
+    },
+    {
+      "id": "vemwtlyhim3kki",
+      "voce": "vomwtlyhilgr4u",
+      "persona": "pemwtlyhikblve",
+      "importo": 10,
+      "data": null,
+      "metodo": "altro",
+      "note": "foglio Minivolley"
+    },
+    {
+      "id": "vemwtlyhimtij2",
+      "voce": "vomwtlyhil4tsm",
+      "persona": "pemwtlyhikblve",
+      "importo": 280,
+      "data": null,
+      "metodo": "bonifico",
+      "note": "saldo"
+    },
+    {
+      "id": "vemwtlyhingdjx",
+      "voce": "vomwtlyhilgr4u",
+      "persona": "pemwtlyhik594n",
+      "importo": 10,
+      "data": null,
+      "metodo": "altro",
+      "note": "foglio Minivolley"
+    },
+    {
+      "id": "vemwtlyhinr0gf",
+      "voce": "vomwtlyhil4tsm",
+      "persona": "pemwtlyhik594n",
+      "importo": 140,
+      "data": null,
+      "metodo": "bonifico",
+      "note": "1ª rata"
+    },
+    {
+      "id": "vemwtlyhin1i6j",
+      "voce": "vomwtlyhilgr4u",
+      "persona": "pemwtlyhiknkn4",
+      "importo": 10,
+      "data": null,
+      "metodo": "altro",
+      "note": "foglio Minivolley"
+    },
+    {
+      "id": "vemwtlyhinjql7",
+      "voce": "vomwtlyhil4tsm",
+      "persona": "pemwtlyhiknkn4",
+      "importo": 280,
+      "data": null,
+      "metodo": "bonifico",
+      "note": "saldo"
+    },
+    {
+      "id": "vemwtlyhin7vuz",
+      "voce": "vomwtlyhilgr4u",
+      "persona": "pemwtlyhik3eur",
+      "importo": 10,
+      "data": null,
+      "metodo": "altro",
+      "note": "foglio Minivolley"
+    },
+    {
+      "id": "vemwtlyhingakk",
+      "voce": "vomwtlyhil4tsm",
+      "persona": "pemwtlyhik3eur",
+      "importo": 280,
+      "data": null,
+      "metodo": "bonifico",
+      "note": "saldo"
+    },
+    {
+      "id": "vemwtlyhin14pe",
+      "voce": "vomwtlyhilgr4u",
+      "persona": "pemwtlyhilf6ai",
+      "importo": 10,
+      "data": null,
+      "metodo": "altro",
+      "note": "foglio Minivolley"
+    },
+    {
+      "id": "vemwtlyhinuy42",
+      "voce": "vomwtlyhil4tsm",
+      "persona": "pemwtlyhilf6ai",
+      "importo": 140,
+      "data": null,
+      "metodo": "contanti",
+      "note": "1ª rata"
+    },
+    {
+      "id": "vemwtlyhinthe0",
+      "voce": "vomwtlyhilgr4u",
+      "persona": "pemwtlyhiltcu8",
+      "importo": 10,
+      "data": null,
+      "metodo": "altro",
+      "note": "foglio Minivolley"
+    },
+    {
+      "id": "vemwtlyhin1wgd",
+      "voce": "vomwtlyhil4tsm",
+      "persona": "pemwtlyhiltcu8",
+      "importo": 140,
+      "data": null,
+      "metodo": "contanti",
+      "note": "1ª rata"
+    },
+    {
+      "id": "vemwtlyhinbp37",
+      "voce": "vomwtlyhilgr4u",
+      "persona": "pemwtlyhiljzy2",
+      "importo": 10,
+      "data": null,
+      "metodo": "altro",
+      "note": "foglio Minivolley"
+    },
+    {
+      "id": "vemwtlyhingcjc",
+      "voce": "vomwtlyhil4tsm",
+      "persona": "pemwtlyhiljzy2",
+      "importo": 280,
+      "data": null,
+      "metodo": "bonifico",
+      "note": "saldo"
+    },
+    {
+      "id": "vemwtlyhinkxff",
+      "voce": "vomwtlyhilgr4u",
+      "persona": "pemwtlyhildvbi",
+      "importo": 10,
+      "data": null,
+      "metodo": "altro",
+      "note": "foglio Minivolley"
+    },
+    {
+      "id": "vemwtlyhio6zn6",
+      "voce": "vomwtlyhil4tsm",
+      "persona": "pemwtlyhildvbi",
+      "importo": 230,
+      "data": null,
+      "metodo": "bonifico",
+      "note": "saldo"
+    },
+    {
+      "id": "vemwtm6cktip3x",
+      "voce": "vomwtm6cktgbvo",
+      "persona": "pemwtm6cksae6r",
+      "importo": 200,
+      "data": null,
+      "metodo": "altro",
+      "note": "saldo"
+    },
+    {
+      "id": "vemwtm6cku60pw",
+      "voce": "vomwtm6cktgbvo",
+      "persona": "pemwtm6cksjyfe",
+      "importo": 100,
+      "data": null,
+      "metodo": "altro",
+      "note": "1ª rata"
+    },
+    {
+      "id": "vemwtm6ckupfny",
+      "voce": "vomwtm6cktgbvo",
+      "persona": "pemwtm6ckt8tgx",
+      "importo": 100,
+      "data": null,
+      "metodo": "altro",
+      "note": "1ª rata"
+    },
+    {
+      "id": "vemwtm6ckubtgk",
+      "voce": "vomwtm6cktgbvo",
+      "persona": "pemwtm6cktwga8",
+      "importo": 200,
+      "data": null,
+      "metodo": "altro",
+      "note": "saldo"
+    },
+    {
+      "id": "vemwtm6cku6zsn",
+      "voce": "vomwtm6cktgbvo",
+      "persona": "pemwtm6cktdk12",
+      "importo": 200,
+      "data": null,
+      "metodo": "altro",
+      "note": "saldo"
+    },
+    {
+      "id": "vemwtm6cku0g4z",
+      "voce": "vomwtm6ckt5i73",
+      "persona": "pemwtm6cktdk12",
+      "importo": 10,
+      "data": null,
+      "metodo": "contanti",
+      "note": "",
+      "da_consegnare": true
+    },
+    {
+      "id": "vemwtn3c929wt0",
+      "voce": "vomwtn2wkrs18k",
+      "persona": "pemwtkqp259uoy",
+      "importo": 15,
+      "data": "2026-11-23",
+      "metodo": "contanti",
+      "note": ""
+    },
+    {
+      "id": "vemwtn3fkhap46",
+      "voce": "vomwtn2wkrs18k",
+      "persona": "pemwtkqujup4gx",
+      "importo": 15,
+      "data": "2026-11-23",
+      "metodo": "contanti",
+      "note": ""
+    },
+    {
+      "id": "vemwtn3hfl3x15",
+      "voce": "vomwtn2wkrs18k",
+      "persona": "pemwtkqgxkazqc",
+      "importo": 15,
+      "data": "2026-11-23",
+      "metodo": "contanti",
+      "note": ""
+    },
+    {
+      "id": "vemwtn3iyp2uby",
+      "voce": "vomwtn2wkrs18k",
+      "persona": "pemwtkq599jgb6",
+      "importo": 15,
+      "data": "2026-11-23",
+      "metodo": "contanti",
+      "note": ""
+    },
+    {
+      "id": "vemwtn3kcpppdg",
+      "voce": "vomwtn2wkrs18k",
+      "persona": "pemwtkr2882bye",
+      "importo": 15,
+      "data": "2026-11-23",
+      "metodo": "contanti",
+      "note": ""
+    },
+    {
+      "id": "vemwtn3m1tvvzm",
+      "voce": "vomwtn2wkrs18k",
+      "persona": "pemwtkqxvsyxuh",
+      "importo": 15,
+      "data": "2026-11-23",
+      "metodo": "contanti",
+      "note": ""
+    },
+    {
+      "id": "vemwtn3nbneufp",
+      "voce": "vomwtn2wkrs18k",
+      "persona": "pemwtkq9dfhamm",
+      "importo": 15,
+      "data": "2026-11-23",
+      "metodo": "contanti",
+      "note": ""
+    },
+    {
+      "id": "vemwtngk19v358",
+      "voce": "vomwtmwoy89142",
+      "persona": "pemwtkzv2qc9ju",
+      "importo": 100,
+      "data": "2026-11-23",
+      "metodo": "bonifico",
+      "note": ""
+    },
+    {
+      "id": "vemwtngr05jvxy",
+      "voce": "vomwtmwoy89142",
+      "persona": "pemwtl04aaex70",
+      "importo": 100,
+      "data": "2026-11-23",
+      "metodo": "bonifico",
+      "note": ""
+    },
+    {
+      "id": "vemwtnjjzcs4em",
+      "voce": "vomwtmwoy89142",
+      "persona": "pemwtl0auraqli",
+      "importo": 100,
+      "data": "2026-11-23",
+      "metodo": "bonifico",
+      "note": ""
+    },
+    {
+      "id": "vemwtnjp5g4r95",
+      "voce": "vomwtmwoy89142",
+      "persona": "pemwtl0g446kqp",
+      "importo": 100,
+      "data": "2026-11-23",
+      "metodo": "bonifico",
+      "note": ""
+    },
+    {
+      "id": "vemwtnjtuw8b8g",
+      "voce": "vomwtmwoy89142",
+      "persona": "pemwtkpt2sunit",
+      "importo": 100,
+      "data": "2026-11-23",
+      "metodo": "bonifico",
+      "note": ""
+    },
+    {
+      "id": "vemwtnjzc422fq",
+      "voce": "vomwtmwoy89142",
+      "persona": "pemwtm7ujv8a1v",
+      "importo": 100,
+      "data": "2026-11-23",
+      "metodo": "bonifico",
+      "note": ""
+    },
+    {
+      "id": "vemwtnk7jhehnb",
+      "voce": "vomwtmwoy89142",
+      "persona": "pemwtm7pbh09c2",
+      "importo": 100,
+      "data": "2026-11-23",
+      "metodo": "bonifico",
+      "note": ""
+    },
+    {
+      "id": "vemwtnkfjgke6v",
+      "voce": "vomwtmwoy89142",
+      "persona": "pemwtm935wm01k",
+      "importo": 100,
+      "data": "2026-11-23",
+      "metodo": "bonifico",
+      "note": ""
+    },
+    {
+      "id": "vemwtnky9ik4aw",
+      "voce": "vomwtmwoy89142",
+      "persona": "pemwtm8yzfloky",
+      "importo": 100,
+      "data": "2026-11-23",
+      "metodo": "bonifico",
+      "note": ""
+    },
+    {
+      "id": "vemwtnl8jwvkmp",
+      "voce": "vomwtmwoy89142",
+      "persona": "pemwtm7ytkgns5",
+      "importo": 100,
+      "data": "2026-11-23",
+      "metodo": "bonifico",
+      "note": ""
+    },
+    {
+      "id": "vemwtnlidlbge4",
+      "voce": "vomwtmwoy89142",
+      "persona": "pemwtm8ermqibb",
+      "importo": 100,
+      "data": "2026-11-23",
+      "metodo": "bonifico",
+      "note": ""
+    },
+    {
+      "id": "vemwtnlucnt9eh",
+      "voce": "vomwtmwoy89142",
+      "persona": "pemwtm7ll80f7u",
+      "importo": 100,
+      "data": "2026-11-23",
+      "metodo": "bonifico",
+      "note": ""
+    },
+    {
+      "id": "vemwtnmjtapadk",
+      "voce": "vomwtmwoy89142",
+      "persona": "pemwtmaa4h1pls",
+      "importo": 100,
+      "data": "2026-11-23",
+      "metodo": "bonifico",
+      "note": ""
+    },
+    {
+      "id": "vemwtnmtykt3cq",
+      "voce": "vomwtmwoy89142",
+      "persona": "pemwtm8ibwt2zb",
+      "importo": 100,
+      "data": "2026-11-23",
+      "metodo": "bonifico",
+      "note": ""
+    },
+    {
+      "id": "vemwtnn34oj4fz",
+      "voce": "vomwtmwoy89142",
+      "persona": "pemwtkq599jgb6",
+      "importo": 100,
+      "data": "2026-11-23",
+      "metodo": "bonifico",
+      "note": ""
+    },
+    {
+      "id": "vemwtnniwprt17",
+      "voce": "vomwtmwoy89142",
+      "persona": "pemwtkqujup4gx",
+      "importo": 100,
+      "data": "2026-11-23",
+      "metodo": "bonifico",
+      "note": ""
+    },
+    {
+      "id": "vemwtnnwetcwgj",
+      "voce": "vomwtmwoy89142",
+      "persona": "pemwtkqp259uoy",
+      "importo": 100,
+      "data": "2026-11-23",
+      "metodo": "bonifico",
+      "note": ""
+    },
+    {
+      "id": "vemwtno1yub7dc",
+      "voce": "vomwtmwoy89142",
+      "persona": "pemwtma07kcvua",
+      "importo": 100,
+      "data": "2026-11-23",
+      "metodo": "bonifico",
+      "note": ""
+    },
+    {
+      "id": "vemwtnq1nu1i99",
+      "voce": "vomwtm6cktgbvo",
+      "persona": "pemwtm6cktfduj",
+      "importo": 100,
+      "data": "2026-11-23",
+      "metodo": "bonifico",
+      "note": ""
+    },
+    {
+      "id": "vemwtnq6f5aboe",
+      "voce": "vomwtm6cktgbvo",
+      "persona": "pemwtm6cktao06",
+      "importo": 100,
+      "data": "2026-11-23",
+      "metodo": "bonifico",
+      "note": ""
+    },
+    {
+      "id": "vemwtpvteuqn2m",
+      "voce": "vomwtmwoy89142",
+      "persona": "pemwtpt3k7id79",
+      "importo": 100,
+      "data": "2026-11-23",
+      "metodo": "contanti",
+      "note": ""
+    },
+    {
+      "id": "vemwtpw24q8e37",
+      "voce": "vomwtmwoy89142",
+      "persona": "pemwtpsesl4hym",
+      "importo": 100,
+      "data": "2026-11-23",
+      "metodo": "bonifico",
+      "note": ""
+    },
+    {
+      "id": "vemwtpwbx2p38r",
+      "voce": "vomwtmwoy89142",
+      "persona": "pemwtprzfsx05m",
+      "importo": 100,
+      "data": "2026-11-23",
+      "metodo": "bonifico",
+      "note": ""
+    },
+    {
+      "id": "vemwtpwuhkdvte",
+      "voce": "vomwtmwoy89142",
+      "persona": "pemwtpsae7a78u",
+      "importo": 100,
+      "data": "2026-11-23",
+      "metodo": "bonifico",
+      "note": ""
+    },
+    {
+      "id": "vemwtpx8c6ezyu",
+      "voce": "vomwtmwoy89142",
+      "persona": "pemwtprl6e8cb1",
+      "importo": 100,
+      "data": "2026-11-23",
+      "metodo": "bonifico",
+      "note": ""
+    },
+    {
+      "id": "vemwtpy4o1aq51",
+      "voce": "vomwtmwoy89142",
+      "persona": "pemwtprpsl8kd0",
+      "importo": 100,
+      "data": "2026-11-23",
+      "metodo": "bonifico",
+      "note": ""
+    },
+    {
+      "id": "vemwtpykb0dyl4",
+      "voce": "vomwtmwoy89142",
+      "persona": "pemwtpst58t8iy",
+      "importo": 100,
+      "data": "2026-11-23",
+      "metodo": "bonifico",
+      "note": ""
+    },
+    {
+      "id": "vemwtpyu025tty",
+      "voce": "vomwtmwoy89142",
+      "persona": "pemwtpsk8d7wqi",
+      "importo": 100,
+      "data": "2026-11-23",
+      "metodo": "bonifico",
+      "note": ""
+    },
+    {
+      "id": "vemwtpzfckndt7",
+      "voce": "vomwtmwoy89142",
+      "persona": "pemwtkq9dfhamm",
+      "importo": 100,
+      "data": "2026-11-23",
+      "metodo": "contanti",
+      "note": ""
+    },
+    {
+      "id": "vemwuzuvz3qm9c",
+      "voce": "vomwtm6cktgbvo",
+      "persona": "pemwuzu5g0hfci",
+      "importo": 100,
+      "data": "2026-11-24",
+      "metodo": "bonifico",
+      "note": ""
+    },
+    {
+      "id": "vemwuzuzhxfsqb",
+      "voce": "vomwtm6cktgbvo",
+      "persona": "pemwuzu5g0hfci",
+      "importo": 100,
+      "data": "2026-11-24",
+      "metodo": "bonifico",
+      "note": ""
+    }
+  ],
+  "articoli": [],
+  "ordini": [],
+  "progetti": [
+    {
+      "id": "pr-austria",
+      "nome": "Viaggio Austria – Sparkassencup",
+      "luogo": "Feldkirch",
+      "data_inizio": "2027-01-22",
+      "data_fine": "2027-01-24",
+      "note": "Hotel tramite Hans-Peter (in attesa di conferma tariffa).",
+      "partecipanti": [
+        {
+          "persona": "pemwtkpt2sunit",
+          "squadra": "sqmwtklmkq060z",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtkq599jgb6",
+          "squadra": "sqmwtklmkq060z",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtkq9dfhamm",
+          "squadra": "sqmwtklmkq060z",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtkqgxkazqc",
+          "squadra": "sqmwtklmkq060z",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtkqp259uoy",
+          "squadra": "sqmwtklmkq060z",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtkqujup4gx",
+          "squadra": "sqmwtklmkq060z",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtkqxvsyxuh",
+          "squadra": "sqmwtklmkq060z",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtkr2882bye",
+          "squadra": "sqmwtklmkq060z",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtky86v377m",
+          "squadra": "sqmwtklmkq060z",
+          "ruolo": "allenatore"
+        },
+        {
+          "persona": "pemwtkyjwlpqp4",
+          "squadra": "sqmwtklmkq060z",
+          "ruolo": "allenatore"
+        },
+        {
+          "persona": "pemwtkzv2qc9ju",
+          "squadra": "sqmwtklmkq060z",
+          "ruolo": "accompagnatore"
+        },
+        {
+          "persona": "pemwtl04aaex70",
+          "squadra": "sqmwtklmkq060z",
+          "ruolo": "accompagnatore"
+        },
+        {
+          "persona": "pemwtl0auraqli",
+          "squadra": "sqmwtklmkq060z",
+          "ruolo": "accompagnatore"
+        },
+        {
+          "persona": "pemwtl0g446kqp",
+          "squadra": "sqmwtklmkq060z",
+          "ruolo": "accompagnatore"
+        },
+        {
+          "persona": "pemwtl0mbp80wp",
+          "squadra": "sqmwtklmkq060z",
+          "ruolo": "accompagnatore"
+        },
+        {
+          "persona": "pemwtl0xch60ld",
+          "squadra": "sqmwtklmkq060z",
+          "ruolo": "accompagnatore"
+        },
+        {
+          "persona": "pemwtl14hw885f",
+          "squadra": "sqmwtklmkq060z",
+          "ruolo": "accompagnatore"
+        },
+        {
+          "persona": "pemwtm7ll80f7u",
+          "squadra": "sqmwtklxdnykr1",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtm7pbh09c2",
+          "squadra": "sqmwtklxdnykr1",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtm7ujv8a1v",
+          "squadra": "sqmwtklxdnykr1",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtm7ytkgns5",
+          "squadra": "sqmwtklxdnykr1",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtm8ermqibb",
+          "squadra": "sqmwtklxdnykr1",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtm8ibwt2zb",
+          "squadra": "sqmwtklxdnykr1",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtm8yzfloky",
+          "squadra": "sqmwtklxdnykr1",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtm935wm01k",
+          "squadra": "sqmwtklxdnykr1",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtma07kcvua",
+          "squadra": "sqmwtklxdnykr1",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtma5mwd3xn",
+          "squadra": "sqmwtklxdnykr1",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtmaa4h1pls",
+          "squadra": "sqmwtklxdnykr1",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtmag9bvxzd",
+          "squadra": "sqmwtklxdnykr1",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtprfbau6wh",
+          "squadra": "sqmwtklsh7m8uy",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtprl6e8cb1",
+          "squadra": "sqmwtklsh7m8uy",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtprpsl8kd0",
+          "squadra": "sqmwtklsh7m8uy",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtprui1vz11",
+          "squadra": "sqmwtklsh7m8uy",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtprzfsx05m",
+          "squadra": "sqmwtklsh7m8uy",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtps515gbqz",
+          "squadra": "sqmwtklsh7m8uy",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtpsae7a78u",
+          "squadra": "sqmwtklsh7m8uy",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtpsesl4hym",
+          "squadra": "sqmwtklsh7m8uy",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtpsk8d7wqi",
+          "squadra": "sqmwtklsh7m8uy",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtpsokxd8ma",
+          "squadra": "sqmwtklsh7m8uy",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtpst58t8iy",
+          "squadra": "sqmwtklsh7m8uy",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtpsx58pefb",
+          "squadra": "sqmwtklsh7m8uy",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtpt3k7id79",
+          "squadra": "sqmwtklsh7m8uy",
+          "ruolo": "accompagnatore"
+        },
+        {
+          "persona": "pemwtpu67u3t5c",
+          "squadra": "sqmwtklsh7m8uy",
+          "ruolo": "allenatore"
+        }
+      ]
+    },
+    {
+      "id": "prmwtn0pn0l9a4",
+      "nome": "Torneo Beneficienza Lainate",
+      "luogo": "Lainate",
+      "data_inizio": "2026-12-13",
+      "data_fine": "2026-12-13",
+      "note": "",
+      "partecipanti": [
+        {
+          "persona": "pemwtkpt2sunit",
+          "squadra": "sqmwtklmkq060z",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtkq599jgb6",
+          "squadra": "sqmwtklmkq060z",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtkq9dfhamm",
+          "squadra": "sqmwtklmkq060z",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtkqbydm30o",
+          "squadra": "sqmwtklmkq060z",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtkqgxkazqc",
+          "squadra": "sqmwtklmkq060z",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtkqp259uoy",
+          "squadra": "sqmwtklmkq060z",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtkqujup4gx",
+          "squadra": "sqmwtklmkq060z",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtkqxvsyxuh",
+          "squadra": "sqmwtklmkq060z",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtkr2882bye",
+          "squadra": "sqmwtklmkq060z",
+          "ruolo": "atleta"
+        },
+        {
+          "persona": "pemwtkyjwlpqp4",
+          "squadra": "sqmwtklmkq060z",
+          "ruolo": "dirigente"
+        },
+        {
+          "persona": "pemwtky86v377m",
+          "squadra": "sqmwtklmkq060z",
+          "ruolo": "allenatore"
+        }
+      ]
+    }
+  ],
+  "todo": [
+    {
+      "id": "td-1",
+      "testo": "Confermare i numeri esatti di atlete e accompagnatori per squadra",
+      "progetto": "pr-austria",
+      "fatto": true,
+      "fatto_il": "2026-11-23"
+    },
+    {
+      "id": "td-2",
+      "testo": "Mandare a Hans-Peter le iscrizioni compilate con i 200 €",
+      "progetto": "pr-austria",
+      "fatto": true,
+      "fatto_il": "2026-11-23"
+    },
+    {
+      "id": "td-3",
+      "testo": "Ricevere da Hans-Peter la conferma della tariffa dell'hotel",
+      "progetto": "pr-austria",
+      "fatto": true,
+      "fatto_il": "2026-11-23"
+    },
+    {
+      "id": "td-4",
+      "testo": "Organizzare la cena del sabato",
+      "progetto": "pr-austria",
+      "fatto": false
+    },
+    {
+      "id": "td-5",
+      "testo": "Invitare la società di Hans-Peter al torneo internazionale di Solaro",
+      "progetto": "pr-austria",
+      "fatto": true,
+      "fatto_il": "2026-11-23"
+    }
+  ]
+}
