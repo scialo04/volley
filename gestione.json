@@ -391,6 +391,9 @@
       "certificato_scadenza": "2027-09-08",
       "iscrizioni": {
         "sqmwtkm7mmxawd": "2026-11-23"
+      },
+      "valori": {
+        "cpmx86lhdryw8u": true
       }
     },
     {
@@ -480,6 +483,9 @@
       "certificato_scadenza": "2027-09-06",
       "iscrizioni": {
         "sqmwtkm7mmxawd": "2026-11-23"
+      },
+      "valori": {
+        "cpmx86lhdryw8u": true
       }
     },
     {
@@ -800,6 +806,9 @@
       "certificato_scadenza": "2027-10-09",
       "iscrizioni": {
         "sqmwtkm7mmxawd": "2026-11-23"
+      },
+      "valori": {
+        "cpmx86lhdryw8u": true
       }
     },
     {
@@ -814,6 +823,9 @@
       "certificato_scadenza": "2027-10-09",
       "iscrizioni": {
         "sqmwtkm7mmxawd": "2026-11-23"
+      },
+      "valori": {
+        "cpmx86lhdryw8u": true
       }
     },
     {
@@ -2783,5 +2795,214 @@
       "fatto": false
     }
   ],
-  "capi": []
+  "capi": [
+    {
+      "id": "camx98is0dh0je",
+      "nome": "Magli pre-gara",
+      "squadra": "sqmwtkm7mmxawd",
+      "prezzo": null,
+      "data": "2026-12-04",
+      "note": "",
+      "righe": [
+        {
+          "persona": "pemwtlyhiio0h4",
+          "taglia": "",
+          "pagato": false,
+          "consegnato": false
+        },
+        {
+          "persona": "pemwtlyhii4cq6",
+          "taglia": "",
+          "pagato": false,
+          "consegnato": false
+        },
+        {
+          "persona": "pemwtlyhijfehj",
+          "taglia": "",
+          "pagato": false,
+          "consegnato": false
+        },
+        {
+          "persona": "pemwtlyhijg32g",
+          "taglia": "",
+          "pagato": false,
+          "consegnato": false
+        },
+        {
+          "persona": "pemwtlyhijeqpb",
+          "taglia": "",
+          "pagato": false,
+          "consegnato": false
+        },
+        {
+          "persona": "pemwtlyhij1bbh",
+          "taglia": "",
+          "pagato": false,
+          "consegnato": false
+        },
+        {
+          "persona": "pemwtlyhijrk6r",
+          "taglia": "",
+          "pagato": false,
+          "consegnato": false
+        },
+        {
+          "persona": "pemwtlyhij5oxd",
+          "taglia": "",
+          "pagato": false,
+          "consegnato": false
+        },
+        {
+          "persona": "pemwtlyhijrnaf",
+          "taglia": "",
+          "pagato": false,
+          "consegnato": false
+        },
+        {
+          "persona": "pemwtlyhijuqda",
+          "taglia": "",
+          "pagato": false,
+          "consegnato": false
+        },
+        {
+          "persona": "pemwtlyhijtlpk",
+          "taglia": "",
+          "pagato": false,
+          "consegnato": false
+        },
+        {
+          "persona": "pemwtlyhijfzkr",
+          "taglia": "",
+          "pagato": false,
+          "consegnato": false
+        },
+        {
+          "persona": "pemwtlyhijgbwf",
+          "taglia": "",
+          "pagato": false,
+          "consegnato": false
+        },
+        {
+          "persona": "pemwtlyhij41x2",
+          "taglia": "",
+          "pagato": false,
+          "consegnato": false
+        },
+        {
+          "persona": "pemwtlyhijsews",
+          "taglia": "",
+          "pagato": false,
+          "consegnato": false
+        },
+        {
+          "persona": "pemwtlyhij31by",
+          "taglia": "",
+          "pagato": false,
+          "consegnato": false
+        },
+        {
+          "persona": "pemwtlyhij6402",
+          "taglia": "",
+          "pagato": false,
+          "consegnato": false
+        },
+        {
+          "persona": "pemwtlyhikq732",
+          "taglia": "",
+          "pagato": false,
+          "consegnato": false
+        },
+        {
+          "persona": "pemwtlyhikyfxb",
+          "taglia": "",
+          "pagato": false,
+          "consegnato": false
+        },
+        {
+          "persona": "pemwtlyhikt0fd",
+          "taglia": "",
+          "pagato": false,
+          "consegnato": false
+        },
+        {
+          "persona": "pemwtlyhik08n2",
+          "taglia": "",
+          "pagato": false,
+          "consegnato": false
+        },
+        {
+          "persona": "pemwtlyhik5l53",
+          "taglia": "",
+          "pagato": false,
+          "consegnato": false
+        },
+        {
+          "persona": "pemwtlyhikkr4a",
+          "taglia": "",
+          "pagato": false,
+          "consegnato": false
+        },
+        {
+          "persona": "pemwtlyhik488v",
+          "taglia": "",
+          "pagato": false,
+          "consegnato": false
+        },
+        {
+          "persona": "pemwtlyhikey46",
+          "taglia": "",
+          "pagato": false,
+          "consegnato": false
+        },
+        {
+          "persona": "pemwtlyhikblve",
+          "taglia": "",
+          "pagato": false,
+          "consegnato": false
+        },
+        {
+          "persona": "pemwtlyhik594n",
+          "taglia": "",
+          "pagato": false,
+          "consegnato": false
+        },
+        {
+          "persona": "pemwtlyhiknkn4",
+          "taglia": "",
+          "pagato": false,
+          "consegnato": false
+        },
+        {
+          "persona": "pemwtlyhik3eur",
+          "taglia": "",
+          "pagato": false,
+          "consegnato": false
+        },
+        {
+          "persona": "pemwtlyhiltcu8",
+          "taglia": "",
+          "pagato": false,
+          "consegnato": false
+        },
+        {
+          "persona": "pemwtlyhilf6ai",
+          "taglia": "",
+          "pagato": false,
+          "consegnato": false
+        },
+        {
+          "persona": "pemwtlyhiljzy2",
+          "taglia": "",
+          "pagato": false,
+          "consegnato": false
+        },
+        {
+          "persona": "pemwtlyhildvbi",
+          "taglia": "",
+          "pagato": false,
+          "consegnato": false
+        }
+      ]
+    }
+  ]
 }
