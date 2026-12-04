@@ -310,6 +310,9 @@
       "certificato_scadenza": "2027-10-13",
       "iscrizioni": {
         "sqmwtkm7mmxawd": "2026-11-23"
+      },
+      "valori": {
+        "cpmx86lhdryw8u": true
       }
     },
     {
@@ -325,7 +328,9 @@
       "iscrizioni": {
         "sqmwtkm7mmxawd": "2026-11-23"
       },
-      "valori": {}
+      "valori": {
+        "cpmx86lhdryw8u": true
+      }
     },
     {
       "id": "pemwtlyhijg32g",
@@ -340,7 +345,9 @@
       "iscrizioni": {
         "sqmwtkm7mmxawd": "2026-11-23"
       },
-      "valori": {}
+      "valori": {
+        "cpmx86lhdryw8u": true
+      }
     },
     {
       "id": "pemwtlyhijeqpb",
@@ -367,6 +374,9 @@
       "certificato_scadenza": "2027-11-09",
       "iscrizioni": {
         "sqmwtkm7mmxawd": "2026-11-23"
+      },
+      "valori": {
+        "cpmx86lhdryw8u": true
       }
     },
     {
@@ -497,7 +507,8 @@
       "documenti": [],
       "iscrizioni": {
         "sqmwtkm7mmxawd": "2026-11-23"
-      }
+      },
+      "certificato_scadenza": "2027-11-05"
     },
     {
       "id": "pemwtlyhijsews",
@@ -541,6 +552,9 @@
       "certificato_scadenza": "2027-09-26",
       "iscrizioni": {
         "sqmwtkm7mmxawd": "2026-11-23"
+      },
+      "valori": {
+        "cpmx86lhdryw8u": true
       }
     },
     {
@@ -589,6 +603,9 @@
       "certificato_scadenza": "2027-09-14",
       "iscrizioni": {
         "sqmwtkm7mmxawd": "2026-11-23"
+      },
+      "valori": {
+        "cpmx86lhdryw8u": true
       }
     },
     {
@@ -603,6 +620,9 @@
       "certificato_scadenza": "2027-09-28",
       "iscrizioni": {
         "sqmwtkm7mmxawd": "2026-11-23"
+      },
+      "valori": {
+        "cpmx86lhdryw8u": true
       }
     },
     {
@@ -647,6 +667,9 @@
       "documenti": [],
       "iscrizioni": {
         "sqmwtkm7mmxawd": "2026-11-23"
+      },
+      "valori": {
+        "cpmx86lhdryw8u": true
       }
     },
     {
@@ -661,6 +684,9 @@
       "certificato_scadenza": "2027-10-06",
       "iscrizioni": {
         "sqmwtkm7mmxawd": "2026-11-23"
+      },
+      "valori": {
+        "cpmx86lhdryw8u": true
       }
     },
     {
@@ -692,7 +718,8 @@
       "certificato_scadenza": "2027-09-25",
       "iscrizioni": {
         "sqmwtkm7mmxawd": "2026-11-23"
-      }
+      },
+      "valori": {}
     },
     {
       "id": "pemwtlyhiknkn4",
@@ -706,6 +733,9 @@
       "certificato_scadenza": "2027-08-31",
       "iscrizioni": {
         "sqmwtkm7mmxawd": "2026-11-23"
+      },
+      "valori": {
+        "cpmx86lhdryw8u": true
       }
     },
     {
@@ -2722,6 +2752,30 @@
       "progetto": "pr-austria",
       "fatto": true,
       "fatto_il": "2026-11-23"
+    },
+    {
+      "id": "tdmx8yl9ptxeun",
+      "testo": "Tesserare il minivolley",
+      "scadenza": "",
+      "responsabile": "",
+      "progetto": "",
+      "fatto": false
+    },
+    {
+      "id": "tdmx8yler5y6ko",
+      "testo": "Iscrivere squadra minivolley a PGS",
+      "scadenza": "",
+      "responsabile": "",
+      "progetto": "",
+      "fatto": false
+    },
+    {
+      "id": "tdmx8ylzq64x9d",
+      "testo": "Mandare squadre a Limbiate per torneo del 19/12",
+      "scadenza": "",
+      "responsabile": "",
+      "progetto": "",
+      "fatto": false
     }
   ]
 }

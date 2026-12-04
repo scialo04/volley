@@ -494,6 +494,9 @@
       "certificato_scadenza": "2027-04-24",
       "iscrizioni": {
         "sqmwtkm7mmxawd": "2026-11-23"
+      },
+      "valori": {
+        "cpmx86lhdryw8u": true
       }
     },
     {
@@ -719,7 +722,9 @@
       "iscrizioni": {
         "sqmwtkm7mmxawd": "2026-11-23"
       },
-      "valori": {}
+      "valori": {
+        "cpmx86lhdryw8u": true
+      }
     },
     {
       "id": "pemwtlyhiknkn4",
@@ -2777,5 +2782,6 @@
       "progetto": "",
       "fatto": false
     }
-  ]
+  ],
+  "capi": []
 }
