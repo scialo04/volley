@@ -1,0 +1,2826 @@
+{
+  "versione": 1,
+  "squadra": "U17 Polisportiva Solaro",
+  "atlete": [
+    {
+      "id": "ari",
+      "nome": "Ari",
+      "nome_completo": "Arianna Volpi",
+      "attiva": true,
+      "scadenza_certificato": null,
+      "categoria": "U15"
+    },
+    {
+      "id": "asia",
+      "nome": "Asia",
+      "nome_completo": "Asia Pilla",
+      "attiva": true,
+      "scadenza_certificato": null,
+      "categoria": "U15"
+    },
+    {
+      "id": "barba",
+      "nome": "Barba",
+      "nome_completo": "Sara Molino",
+      "attiva": true,
+      "scadenza_certificato": "2027-09-25",
+      "categoria": "U17"
+    },
+    {
+      "id": "chiara",
+      "nome": "Chiara",
+      "nome_completo": "Chiara Mungiardi",
+      "attiva": true,
+      "scadenza_certificato": "2027-10-02",
+      "categoria": "U17"
+    },
+    {
+      "id": "gaia",
+      "nome": "Gaia",
+      "nome_completo": "Gaia Ravizza",
+      "attiva": true,
+      "scadenza_certificato": "2027-10-02",
+      "categoria": "U17"
+    },
+    {
+      "id": "giada",
+      "nome": "Giada",
+      "nome_completo": "Giada Mollo",
+      "attiva": true,
+      "scadenza_certificato": "2027-09-17",
+      "categoria": "U17"
+    },
+    {
+      "id": "gio",
+      "nome": "Gio",
+      "nome_completo": "Giorgia Mantegazza",
+      "attiva": true,
+      "scadenza_certificato": null,
+      "categoria": "U17"
+    },
+    {
+      "id": "giulia",
+      "nome": "Giulia",
+      "nome_completo": "Giulia Pavesi",
+      "attiva": true,
+      "scadenza_certificato": null,
+      "categoria": "U17"
+    },
+    {
+      "id": "leuzzi",
+      "nome": "Leuzzi",
+      "nome_completo": "",
+      "attiva": true,
+      "scadenza_certificato": null,
+      "categoria": "U15"
+    },
+    {
+      "id": "linda",
+      "nome": "Linda",
+      "nome_completo": "",
+      "attiva": true,
+      "scadenza_certificato": null,
+      "categoria": "U15"
+    },
+    {
+      "id": "luana",
+      "nome": "Luana",
+      "nome_completo": "",
+      "attiva": true,
+      "scadenza_certificato": null,
+      "categoria": "U15"
+    },
+    {
+      "id": "marika",
+      "nome": "Marika",
+      "nome_completo": "Marika Canturio",
+      "attiva": true,
+      "scadenza_certificato": "2027-10-21",
+      "categoria": "U17"
+    },
+    {
+      "id": "mati",
+      "nome": "Mati",
+      "nome_completo": "",
+      "attiva": true,
+      "scadenza_certificato": null,
+      "categoria": "U15"
+    },
+    {
+      "id": "sofia-massari",
+      "nome": "Sofia",
+      "nome_completo": "Sofia Massari",
+      "attiva": true,
+      "scadenza_certificato": "2027-09-29",
+      "categoria": "U17"
+    },
+    {
+      "id": "stella",
+      "nome": "Stella",
+      "nome_completo": "Stella Basa",
+      "attiva": true,
+      "scadenza_certificato": "2027-09-17",
+      "categoria": "U17"
+    },
+    {
+      "id": "tonelli",
+      "nome": "Tonelli",
+      "nome_completo": "Sara Tonelli",
+      "attiva": true,
+      "scadenza_certificato": "2027-10-16",
+      "categoria": "U17"
+    },
+    {
+      "id": "gaia-milani",
+      "nome": "Gaia Milani",
+      "nome_completo": "Gaia Milani",
+      "attiva": true,
+      "categoria": "U15",
+      "scadenza_certificato": null
+    },
+    {
+      "id": "dile",
+      "nome": "Dile",
+      "nome_completo": "Giorgia Dilettoso",
+      "attiva": true,
+      "categoria": "U15",
+      "scadenza_certificato": null
+    }
+  ],
+  "partite": [
+    {
+      "id": "p1",
+      "stagione": "2026/27",
+      "data": "2026-10-17",
+      "giornata": "1",
+      "tipo": "campionato",
+      "avversario": "Net Volley Cinisello Rossa",
+      "casa": false,
+      "set_noi": 0,
+      "set_loro": 3,
+      "note": "",
+      "statistiche": {
+        "barba": {
+          "punti": {
+            "nd": 8
+          },
+          "errori": {
+            "battuta": 1,
+            "ricezione": 4,
+            "difesa": 3,
+            "attacco": 5,
+            "alzate": 1,
+            "muro": 3
+          }
+        },
+        "chiara": {
+          "punti": {},
+          "errori": {
+            "battuta": 3,
+            "difesa": 4,
+            "muro": 3
+          }
+        },
+        "gaia": {
+          "punti": {},
+          "errori": {
+            "ricezione": 3,
+            "difesa": 5
+          }
+        },
+        "giada": {
+          "punti": {
+            "nd": 1
+          },
+          "errori": {
+            "difesa": 3,
+            "attacco": 1,
+            "muro": 1
+          }
+        },
+        "gio": {
+          "punti": {
+            "nd": 8
+          },
+          "errori": {
+            "battuta": 4,
+            "difesa": 2,
+            "attacco": 1,
+            "muro": 3
+          }
+        },
+        "sofia-massari": {
+          "punti": {},
+          "errori": {
+            "battuta": 2,
+            "difesa": 1,
+            "attacco": 2,
+            "alzate": 1
+          }
+        },
+        "stella": {
+          "punti": {
+            "nd": 2
+          },
+          "errori": {
+            "battuta": 3,
+            "ricezione": 3,
+            "difesa": 1
+          }
+        },
+        "tonelli": {
+          "punti": {
+            "nd": 1
+          },
+          "errori": {
+            "altro": 1
+          }
+        },
+        "luana": {
+          "punti": {
+            "nd": 6
+          },
+          "errori": {
+            "battuta": 1,
+            "attacco": 2
+          }
+        },
+        "mati": {
+          "punti": {
+            "nd": 1
+          },
+          "errori": {
+            "battuta": 1,
+            "difesa": 1,
+            "alzate": 1,
+            "muro": 1
+          }
+        }
+      },
+      "nome_breve": "Cinisello",
+      "convocate": []
+    },
+    {
+      "id": "p2",
+      "stagione": "2026/27",
+      "data": "2026-10-22",
+      "giornata": "",
+      "tipo": "amichevole",
+      "avversario": "Meda",
+      "casa": false,
+      "set_noi": 3,
+      "set_loro": 1,
+      "note": "",
+      "statistiche": {
+        "barba": {
+          "punti": {
+            "battuta": 1,
+            "attacco": 1
+          },
+          "errori": {
+            "battuta": 2,
+            "ricezione": 3,
+            "attacco": 3
+          }
+        },
+        "chiara": {
+          "punti": {
+            "battuta": 8
+          },
+          "errori": {
+            "alzate": 3,
+            "muro": 2
+          }
+        },
+        "gaia": {
+          "punti": {},
+          "errori": {
+            "ricezione": 2
+          }
+        },
+        "giada": {
+          "punti": {
+            "battuta": 1,
+            "attacco": 2
+          },
+          "errori": {
+            "battuta": 1,
+            "ricezione": 1,
+            "difesa": 3,
+            "attacco": 4
+          }
+        },
+        "gio": {
+          "punti": {
+            "battuta": 2,
+            "attacco": 11
+          },
+          "errori": {
+            "battuta": 1,
+            "attacco": 2,
+            "muro": 2
+          }
+        },
+        "giulia": {
+          "punti": {},
+          "errori": {
+            "difesa": 1
+          }
+        },
+        "marika": {
+          "punti": {},
+          "errori": {
+            "ricezione": 4,
+            "difesa": 1
+          }
+        },
+        "stella": {
+          "punti": {
+            "attacco": 5
+          },
+          "errori": {
+            "battuta": 1,
+            "ricezione": 2,
+            "difesa": 3,
+            "attacco": 1
+          }
+        },
+        "tonelli": {
+          "punti": {
+            "attacco": 3
+          },
+          "errori": {
+            "battuta": 1,
+            "difesa": 3,
+            "attacco": 3
+          }
+        },
+        "linda": {
+          "punti": {
+            "battuta": 5,
+            "attacco": 5
+          },
+          "errori": {
+            "battuta": 2,
+            "attacco": 1,
+            "muro": 4
+          }
+        }
+      },
+      "nome_breve": "Meda",
+      "convocate": []
+    },
+    {
+      "id": "p3",
+      "stagione": "2026/27",
+      "data": "2026-10-24",
+      "giornata": "2",
+      "tipo": "campionato",
+      "avversario": "Emmeci3 Lissone Volley Team",
+      "casa": true,
+      "set_noi": 3,
+      "set_loro": 0,
+      "note": "",
+      "statistiche": {
+        "barba": {
+          "punti": {
+            "battuta": 1,
+            "attacco": 7
+          },
+          "errori": {
+            "battuta": 2,
+            "difesa": 5,
+            "attacco": 4
+          }
+        },
+        "chiara": {
+          "punti": {
+            "battuta": 3
+          },
+          "errori": {
+            "battuta": 1,
+            "difesa": 3,
+            "alzate": 1
+          }
+        },
+        "gaia": {
+          "punti": {},
+          "errori": {
+            "ricezione": 3
+          }
+        },
+        "gio": {
+          "punti": {
+            "battuta": 1,
+            "attacco": 6,
+            "muro": 1
+          },
+          "errori": {
+            "battuta": 4,
+            "difesa": 2,
+            "attacco": 2,
+            "muro": 2
+          }
+        },
+        "stella": {
+          "punti": {
+            "battuta": 2,
+            "attacco": 3
+          },
+          "errori": {
+            "battuta": 4,
+            "ricezione": 3,
+            "difesa": 4
+          }
+        },
+        "luana": {
+          "punti": {
+            "battuta": 4,
+            "attacco": 12
+          },
+          "errori": {
+            "battuta": 1,
+            "ricezione": 1,
+            "difesa": 1,
+            "attacco": 1,
+            "alzate": 1,
+            "muro": 1
+          }
+        },
+        "mati": {
+          "punti": {
+            "battuta": 2,
+            "attacco": 2,
+            "muro": 1
+          },
+          "errori": {
+            "battuta": 1,
+            "muro": 2
+          }
+        }
+      },
+      "nome_breve": "Lissone",
+      "convocate": []
+    },
+    {
+      "id": "p4",
+      "stagione": "2026/27",
+      "data": "2026-10-31",
+      "giornata": "3",
+      "tipo": "campionato",
+      "avversario": "Pallavolo Rondò Muggiò",
+      "casa": true,
+      "set_noi": 3,
+      "set_loro": 0,
+      "note": "",
+      "statistiche": {
+        "barba": {
+          "punti": {
+            "battuta": 3,
+            "attacco": 6
+          },
+          "errori": {
+            "battuta": 4,
+            "ricezione": 1,
+            "difesa": 2,
+            "attacco": 3
+          }
+        },
+        "chiara": {
+          "punti": {
+            "battuta": 7
+          },
+          "errori": {
+            "battuta": 5,
+            "difesa": 2
+          }
+        },
+        "gaia": {
+          "punti": {
+            "altro": 1
+          },
+          "errori": {
+            "ricezione": 2,
+            "difesa": 2
+          }
+        },
+        "sofia-massari": {
+          "punti": {
+            "battuta": 3,
+            "attacco": 5
+          },
+          "errori": {
+            "battuta": 4,
+            "attacco": 3,
+            "alzate": 1,
+            "muro": 1
+          }
+        },
+        "stella": {
+          "punti": {
+            "battuta": 6,
+            "attacco": 1
+          },
+          "errori": {
+            "battuta": 1,
+            "ricezione": 2,
+            "attacco": 1,
+            "muro": 1,
+            "copertura": 1
+          }
+        },
+        "tonelli": {
+          "punti": {
+            "battuta": 4,
+            "attacco": 6
+          },
+          "errori": {
+            "battuta": 1,
+            "attacco": 7,
+            "copertura": 1
+          }
+        },
+        "asia": {
+          "punti": {
+            "attacco": 1
+          },
+          "errori": {
+            "battuta": 1
+          }
+        },
+        "mati": {
+          "punti": {
+            "battuta": 1,
+            "attacco": 8,
+            "muro": 1
+          },
+          "errori": {
+            "battuta": 2,
+            "muro": 1
+          }
+        }
+      },
+      "nome_breve": "Muggiò",
+      "convocate": []
+    },
+    {
+      "id": "p5",
+      "stagione": "2026/27",
+      "data": "2026-11-08",
+      "giornata": "4",
+      "tipo": "campionato",
+      "avversario": "Hiraki MV Seregno",
+      "casa": false,
+      "set_noi": 2,
+      "set_loro": 3,
+      "note": "",
+      "statistiche": {
+        "barba": {
+          "punti": {
+            "nd": 4
+          },
+          "errori": {
+            "battuta": 3,
+            "ricezione": 4,
+            "difesa": 3,
+            "attacco": 1
+          }
+        },
+        "chiara": {
+          "punti": {},
+          "errori": {
+            "muro": 1
+          }
+        },
+        "gaia": {
+          "punti": {},
+          "errori": {
+            "ricezione": 1,
+            "difesa": 3
+          }
+        },
+        "giada": {
+          "punti": {},
+          "errori": {
+            "battuta": 1,
+            "ricezione": 2,
+            "attacco": 1
+          }
+        },
+        "gio": {
+          "punti": {
+            "nd": 11
+          },
+          "errori": {
+            "battuta": 3,
+            "difesa": 3,
+            "attacco": 5,
+            "alzate": 1
+          }
+        },
+        "marika": {
+          "punti": {},
+          "errori": {
+            "ricezione": 2
+          }
+        },
+        "sofia-massari": {
+          "punti": {
+            "nd": 10
+          },
+          "errori": {
+            "battuta": 4,
+            "attacco": 3,
+            "alzate": 1
+          }
+        },
+        "stella": {
+          "punti": {
+            "nd": 6
+          },
+          "errori": {
+            "battuta": 2,
+            "ricezione": 5,
+            "difesa": 7,
+            "attacco": 3
+          }
+        },
+        "tonelli": {
+          "punti": {
+            "nd": 3
+          },
+          "errori": {
+            "battuta": 1,
+            "difesa": 3,
+            "attacco": 6,
+            "alzate": 1
+          }
+        },
+        "ari": {
+          "punti": {
+            "nd": 4
+          },
+          "errori": {
+            "difesa": 1,
+            "attacco": 1
+          }
+        },
+        "leuzzi": {
+          "punti": {
+            "nd": 7
+          },
+          "errori": {
+            "battuta": 3,
+            "ricezione": 4,
+            "difesa": 3,
+            "attacco": 9
+          }
+        },
+        "linda": {
+          "punti": {},
+          "errori": {
+            "battuta": 1
+          }
+        },
+        "mati": {
+          "punti": {
+            "nd": 9
+          },
+          "errori": {
+            "battuta": 1,
+            "difesa": 1,
+            "attacco": 4,
+            "muro": 3
+          }
+        }
+      },
+      "nome_breve": "Seregno",
+      "convocate": []
+    },
+    {
+      "id": "p6",
+      "stagione": "2026/27",
+      "data": "2026-11-14",
+      "giornata": "5",
+      "tipo": "campionato",
+      "avversario": "Billa Volley Milano Gialla",
+      "casa": true,
+      "set_noi": 2,
+      "set_loro": 3,
+      "note": "",
+      "statistiche": {
+        "barba": {
+          "punti": {
+            "attacco": 1
+          },
+          "errori": {
+            "ricezione": 2,
+            "attacco": 4
+          }
+        },
+        "chiara": {
+          "punti": {
+            "battuta": 7
+          },
+          "errori": {
+            "battuta": 2,
+            "difesa": 5,
+            "alzate": 2,
+            "muro": 1,
+            "copertura": 1
+          }
+        },
+        "gaia": {
+          "punti": {},
+          "errori": {
+            "ricezione": 2,
+            "difesa": 2
+          }
+        },
+        "giada": {
+          "punti": {
+            "battuta": 3,
+            "attacco": 4
+          },
+          "errori": {
+            "battuta": 2,
+            "ricezione": 5,
+            "difesa": 3,
+            "attacco": 4
+          }
+        },
+        "gio": {
+          "punti": {
+            "battuta": 2,
+            "attacco": 1
+          },
+          "errori": {
+            "battuta": 2,
+            "difesa": 2,
+            "attacco": 2
+          }
+        },
+        "marika": {
+          "punti": {
+            "altro": 1
+          },
+          "errori": {}
+        },
+        "sofia-massari": {
+          "punti": {
+            "attacco": 1
+          },
+          "errori": {
+            "battuta": 1,
+            "ricezione": 1,
+            "difesa": 1,
+            "muro": 3
+          }
+        },
+        "stella": {
+          "punti": {
+            "battuta": 1,
+            "attacco": 5
+          },
+          "errori": {
+            "battuta": 5,
+            "ricezione": 4,
+            "difesa": 3,
+            "attacco": 3
+          }
+        },
+        "tonelli": {
+          "punti": {
+            "battuta": 2,
+            "attacco": 7
+          },
+          "errori": {
+            "battuta": 1,
+            "difesa": 5,
+            "attacco": 6
+          }
+        },
+        "ari": {
+          "punti": {},
+          "errori": {
+            "alzate": 1
+          }
+        },
+        "leuzzi": {
+          "punti": {},
+          "errori": {
+            "battuta": 1,
+            "difesa": 1,
+            "attacco": 1
+          }
+        },
+        "luana": {
+          "punti": {
+            "battuta": 5,
+            "attacco": 8,
+            "muro": 1
+          },
+          "errori": {
+            "battuta": 1,
+            "attacco": 3
+          }
+        },
+        "mati": {
+          "punti": {
+            "attacco": 8
+          },
+          "errori": {
+            "battuta": 2,
+            "attacco": 3,
+            "alzate": 1,
+            "muro": 3
+          }
+        }
+      },
+      "nome_breve": "Billa",
+      "convocate": []
+    },
+    {
+      "id": "pmwppjky8c5er",
+      "stagione": "2026/27",
+      "data": "2026-11-22",
+      "giornata": "6",
+      "tipo": "campionato",
+      "avversario": "Monza Volley A.S.D.",
+      "nome_breve": "",
+      "casa": false,
+      "set_noi": 3,
+      "set_loro": 0,
+      "note": "Parziali (Monza-Solaro): 16-25, 15-25, 12-25",
+      "statistiche": {
+        "chiara": {
+          "punti": {
+            "battuta": 2,
+            "attacco": 1
+          },
+          "errori": {
+            "alzate": 1,
+            "difesa": 1
+          }
+        },
+        "gaia": {
+          "punti": {},
+          "errori": {
+            "ricezione": 1,
+            "difesa": 1,
+            "attacco": 1
+          }
+        },
+        "giada": {
+          "punti": {
+            "battuta": 2
+          },
+          "errori": {
+            "battuta": 1,
+            "attacco": 1,
+            "alzate": 1
+          }
+        },
+        "gio": {
+          "punti": {
+            "attacco": 6,
+            "battuta": 1
+          },
+          "errori": {
+            "attacco": 4,
+            "battuta": 2,
+            "muro": 1,
+            "alzate": 1
+          }
+        },
+        "marika": {
+          "punti": {},
+          "errori": {
+            "difesa": 1,
+            "ricezione": 1
+          }
+        },
+        "sofia-massari": {
+          "punti": {
+            "attacco": 4,
+            "battuta": 2,
+            "muro": 1
+          },
+          "errori": {
+            "battuta": 1,
+            "attacco": 2,
+            "muro": 1,
+            "difesa": 1
+          }
+        },
+        "stella": {
+          "punti": {
+            "battuta": 4,
+            "attacco": 4
+          },
+          "errori": {
+            "difesa": 4,
+            "ricezione": 1
+          }
+        },
+        "tonelli": {
+          "punti": {
+            "attacco": 3
+          },
+          "errori": {
+            "battuta": 1,
+            "difesa": 1,
+            "attacco": 4,
+            "muro": 1
+          }
+        },
+        "mati": {
+          "punti": {
+            "battuta": 2,
+            "attacco": 5,
+            "muro": 1
+          },
+          "errori": {
+            "difesa": 1,
+            "attacco": 2
+          }
+        },
+        "ari": {
+          "punti": {
+            "battuta": 5
+          },
+          "errori": {}
+        },
+        "giulia": {
+          "punti": {},
+          "errori": {}
+        },
+        "gaia-milani": {
+          "punti": {
+            "battuta": 1,
+            "attacco": 3
+          },
+          "errori": {
+            "battuta": 1,
+            "difesa": 1
+          }
+        },
+        "luana": {
+          "punti": {
+            "attacco": 1
+          },
+          "errori": {
+            "battuta": 1,
+            "attacco": 1
+          }
+        }
+      },
+      "convocate": [
+        "chiara",
+        "gaia",
+        "giada",
+        "gio",
+        "giulia",
+        "marika",
+        "sofia-massari",
+        "stella",
+        "tonelli",
+        "ari",
+        "gaia-milani",
+        "leuzzi",
+        "luana",
+        "mati"
+      ],
+      "set": [
+        {
+          "noi": 25,
+          "loro": 16,
+          "statistiche": {
+            "chiara": {
+              "punti": {
+                "battuta": 2,
+                "attacco": 1
+              },
+              "errori": {
+                "alzate": 1
+              }
+            },
+            "gaia": {
+              "punti": {},
+              "errori": {
+                "ricezione": 1,
+                "difesa": 1,
+                "attacco": 1
+              }
+            },
+            "giada": {
+              "punti": {},
+              "errori": {}
+            },
+            "gio": {
+              "punti": {
+                "attacco": 1
+              },
+              "errori": {
+                "attacco": 1
+              }
+            },
+            "marika": {
+              "punti": {},
+              "errori": {
+                "difesa": 1
+              }
+            },
+            "sofia-massari": {
+              "punti": {
+                "attacco": 1
+              },
+              "errori": {
+                "battuta": 1,
+                "attacco": 1
+              }
+            },
+            "stella": {
+              "punti": {
+                "battuta": 1,
+                "attacco": 1
+              },
+              "errori": {}
+            },
+            "tonelli": {
+              "punti": {
+                "attacco": 3
+              },
+              "errori": {
+                "battuta": 1,
+                "difesa": 1,
+                "attacco": 4,
+                "muro": 1
+              }
+            },
+            "mati": {
+              "punti": {
+                "battuta": 2,
+                "attacco": 4
+              },
+              "errori": {
+                "difesa": 1
+              }
+            }
+          }
+        },
+        {
+          "noi": 25,
+          "loro": 15,
+          "statistiche": {
+            "chiara": {
+              "punti": {},
+              "errori": {
+                "difesa": 1
+              }
+            },
+            "giada": {
+              "punti": {
+                "battuta": 2
+              },
+              "errori": {
+                "battuta": 1,
+                "attacco": 1,
+                "alzate": 1
+              }
+            },
+            "gio": {
+              "punti": {
+                "battuta": 1,
+                "attacco": 2
+              },
+              "errori": {
+                "battuta": 1,
+                "attacco": 2,
+                "muro": 1
+              }
+            },
+            "marika": {
+              "punti": {},
+              "errori": {
+                "ricezione": 1
+              }
+            },
+            "sofia-massari": {
+              "punti": {
+                "battuta": 1,
+                "attacco": 1,
+                "muro": 1
+              },
+              "errori": {
+                "attacco": 1,
+                "muro": 1
+              }
+            },
+            "stella": {
+              "punti": {
+                "battuta": 2,
+                "attacco": 2
+              },
+              "errori": {
+                "difesa": 2
+              }
+            },
+            "ari": {
+              "punti": {
+                "battuta": 2
+              },
+              "errori": {}
+            },
+            "mati": {
+              "punti": {
+                "attacco": 1,
+                "muro": 1
+              },
+              "errori": {
+                "attacco": 2
+              }
+            }
+          }
+        },
+        {
+          "noi": 25,
+          "loro": 12,
+          "statistiche": {
+            "gio": {
+              "punti": {
+                "attacco": 3
+              },
+              "errori": {
+                "battuta": 1,
+                "attacco": 1,
+                "alzate": 1
+              }
+            },
+            "giulia": {
+              "punti": {},
+              "errori": {}
+            },
+            "marika": {
+              "punti": {},
+              "errori": {}
+            },
+            "sofia-massari": {
+              "punti": {
+                "battuta": 1,
+                "attacco": 2
+              },
+              "errori": {
+                "difesa": 1
+              }
+            },
+            "stella": {
+              "punti": {
+                "battuta": 1,
+                "attacco": 1
+              },
+              "errori": {
+                "ricezione": 1,
+                "difesa": 2
+              }
+            },
+            "ari": {
+              "punti": {
+                "battuta": 3
+              },
+              "errori": {}
+            },
+            "gaia-milani": {
+              "punti": {
+                "battuta": 1,
+                "attacco": 3
+              },
+              "errori": {
+                "battuta": 1,
+                "difesa": 1
+              }
+            },
+            "luana": {
+              "punti": {
+                "attacco": 1
+              },
+              "errori": {
+                "battuta": 1,
+                "attacco": 1
+              }
+            }
+          }
+        }
+      ],
+      "note_allenamento": "Chiara palle troppo staccate, Stella pallette senza guardare, Tonelli palloni da gestire e più energia, Giada palle da gestire  e rincorsa, Sofia tempo del muro da palla staccata"
+    },
+    {
+      "id": "pmwwbfinvengz",
+      "stagione": "2026/27",
+      "data": "2026-11-25",
+      "giornata": "",
+      "tipo": "amichevole",
+      "avversario": "U15 Bianca Solaro",
+      "nome_breve": "",
+      "casa": true,
+      "set_noi": 3,
+      "set_loro": 2,
+      "note": "Parziali: 12-25, 25-12, 25-23, 23-25, 15-11",
+      "statistiche": {
+        "chiara": {
+          "punti": {
+            "battuta": 1
+          },
+          "errori": {
+            "difesa": 3,
+            "attacco": 1,
+            "battuta": 3,
+            "ricezione": 1,
+            "alzate": 1
+          }
+        },
+        "gaia": {
+          "punti": {},
+          "errori": {
+            "ricezione": 1
+          }
+        },
+        "giada": {
+          "punti": {
+            "battuta": 1,
+            "attacco": 2
+          },
+          "errori": {
+            "battuta": 3,
+            "attacco": 4,
+            "alzate": 1,
+            "difesa": 1
+          }
+        },
+        "gio": {
+          "punti": {
+            "battuta": 1,
+            "attacco": 2
+          },
+          "errori": {
+            "battuta": 2,
+            "difesa": 2,
+            "attacco": 9,
+            "muro": 1
+          }
+        },
+        "sofia-massari": {
+          "punti": {
+            "battuta": 8,
+            "attacco": 2
+          },
+          "errori": {
+            "difesa": 2,
+            "attacco": 3,
+            "muro": 3,
+            "alzate": 1,
+            "battuta": 1
+          }
+        },
+        "stella": {
+          "punti": {
+            "attacco": 4,
+            "battuta": 7
+          },
+          "errori": {
+            "ricezione": 2,
+            "attacco": 1,
+            "battuta": 1
+          }
+        },
+        "barba": {
+          "punti": {
+            "attacco": 6,
+            "battuta": 4
+          },
+          "errori": {
+            "difesa": 3,
+            "attacco": 5,
+            "battuta": 1,
+            "ricezione": 6
+          }
+        },
+        "marika": {
+          "punti": {},
+          "errori": {
+            "ricezione": 3
+          }
+        },
+        "tonelli": {
+          "punti": {
+            "attacco": 8,
+            "battuta": 2
+          },
+          "errori": {
+            "difesa": 3,
+            "attacco": 6,
+            "battuta": 1,
+            "alzate": 1
+          }
+        },
+        "giulia": {
+          "punti": {},
+          "errori": {}
+        }
+      },
+      "convocate": [
+        "barba",
+        "chiara",
+        "gaia",
+        "giada",
+        "gio",
+        "giulia",
+        "marika",
+        "sofia-massari",
+        "stella",
+        "tonelli"
+      ],
+      "set": [
+        {
+          "noi": 12,
+          "loro": 25,
+          "statistiche": {
+            "chiara": {
+              "punti": {},
+              "errori": {
+                "difesa": 1,
+                "attacco": 1
+              }
+            },
+            "gaia": {
+              "punti": {},
+              "errori": {
+                "ricezione": 1
+              }
+            },
+            "giada": {
+              "punti": {
+                "battuta": 1,
+                "attacco": 1
+              },
+              "errori": {
+                "battuta": 1,
+                "attacco": 2,
+                "alzate": 1
+              }
+            },
+            "gio": {
+              "punti": {
+                "battuta": 1
+              },
+              "errori": {
+                "battuta": 1,
+                "difesa": 2,
+                "attacco": 4,
+                "muro": 1
+              }
+            },
+            "sofia-massari": {
+              "punti": {},
+              "errori": {
+                "difesa": 1,
+                "attacco": 2,
+                "muro": 1
+              }
+            },
+            "stella": {
+              "punti": {
+                "attacco": 2
+              },
+              "errori": {
+                "ricezione": 1
+              }
+            }
+          }
+        },
+        {
+          "noi": 25,
+          "loro": 12,
+          "statistiche": {
+            "barba": {
+              "punti": {
+                "attacco": 5
+              },
+              "errori": {
+                "difesa": 2,
+                "attacco": 3
+              }
+            },
+            "chiara": {
+              "punti": {
+                "battuta": 1
+              },
+              "errori": {
+                "battuta": 2,
+                "difesa": 1
+              }
+            },
+            "marika": {
+              "punti": {},
+              "errori": {}
+            },
+            "sofia-massari": {
+              "punti": {
+                "battuta": 3
+              },
+              "errori": {
+                "muro": 1
+              }
+            },
+            "stella": {
+              "punti": {
+                "battuta": 4,
+                "attacco": 1
+              },
+              "errori": {}
+            },
+            "tonelli": {
+              "punti": {
+                "attacco": 1
+              },
+              "errori": {
+                "difesa": 1,
+                "attacco": 1
+              }
+            }
+          }
+        },
+        {
+          "noi": 25,
+          "loro": 23,
+          "statistiche": {
+            "barba": {
+              "punti": {
+                "battuta": 3
+              },
+              "errori": {
+                "battuta": 1,
+                "ricezione": 5
+              }
+            },
+            "chiara": {
+              "punti": {},
+              "errori": {
+                "ricezione": 1,
+                "alzate": 1
+              }
+            },
+            "giada": {
+              "punti": {
+                "attacco": 1
+              },
+              "errori": {
+                "battuta": 2,
+                "difesa": 1,
+                "attacco": 2
+              }
+            },
+            "giulia": {
+              "punti": {},
+              "errori": {}
+            },
+            "sofia-massari": {
+              "punti": {
+                "battuta": 3
+              },
+              "errori": {
+                "difesa": 1,
+                "alzate": 1
+              }
+            },
+            "stella": {
+              "punti": {},
+              "errori": {
+                "ricezione": 1
+              }
+            },
+            "tonelli": {
+              "punti": {
+                "battuta": 1,
+                "attacco": 4
+              },
+              "errori": {
+                "battuta": 1,
+                "attacco": 2,
+                "alzate": 1
+              }
+            }
+          }
+        },
+        {
+          "noi": 23,
+          "loro": 25,
+          "statistiche": {
+            "barba": {
+              "punti": {
+                "battuta": 1,
+                "attacco": 1
+              },
+              "errori": {
+                "ricezione": 1,
+                "attacco": 1
+              }
+            },
+            "chiara": {
+              "punti": {},
+              "errori": {
+                "battuta": 1
+              }
+            },
+            "gio": {
+              "punti": {
+                "attacco": 2
+              },
+              "errori": {
+                "battuta": 1,
+                "attacco": 5
+              }
+            },
+            "giulia": {
+              "punti": {},
+              "errori": {}
+            },
+            "marika": {
+              "punti": {},
+              "errori": {
+                "ricezione": 3
+              }
+            },
+            "sofia-massari": {
+              "punti": {
+                "battuta": 2,
+                "attacco": 1
+              },
+              "errori": {
+                "battuta": 1,
+                "attacco": 1,
+                "muro": 1
+              }
+            },
+            "stella": {
+              "punti": {
+                "battuta": 1,
+                "attacco": 1
+              },
+              "errori": {
+                "attacco": 1
+              }
+            },
+            "tonelli": {
+              "punti": {
+                "battuta": 1,
+                "attacco": 2
+              },
+              "errori": {
+                "difesa": 1,
+                "attacco": 2
+              }
+            }
+          }
+        },
+        {
+          "noi": 15,
+          "loro": 11,
+          "statistiche": {
+            "barba": {
+              "punti": {},
+              "errori": {
+                "difesa": 1,
+                "attacco": 1
+              }
+            },
+            "chiara": {
+              "punti": {},
+              "errori": {
+                "difesa": 1
+              }
+            },
+            "gaia": {
+              "punti": {},
+              "errori": {}
+            },
+            "sofia-massari": {
+              "punti": {
+                "attacco": 1
+              },
+              "errori": {}
+            },
+            "stella": {
+              "punti": {
+                "battuta": 2
+              },
+              "errori": {
+                "battuta": 1
+              }
+            },
+            "tonelli": {
+              "punti": {
+                "attacco": 1
+              },
+              "errori": {
+                "difesa": 1,
+                "attacco": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pmwzbv3l97u2c",
+      "stagione": "2026/27",
+      "data": "2026-11-27",
+      "giornata": "",
+      "tipo": "amichevole",
+      "avversario": "Solaro Prima Divisione",
+      "nome_breve": "",
+      "casa": true,
+      "set_noi": 2,
+      "set_loro": 1,
+      "note": "Parziali: 25-15, 23-25, 25-23",
+      "statistiche": {
+        "barba": {
+          "punti": {
+            "attacco": 5
+          },
+          "errori": {
+            "ricezione": 2,
+            "battuta": 2,
+            "difesa": 1,
+            "attacco": 2
+          }
+        },
+        "chiara": {
+          "punti": {
+            "battuta": 2,
+            "attacco": 2
+          },
+          "errori": {
+            "battuta": 3,
+            "difesa": 3,
+            "alzate": 1
+          }
+        },
+        "gaia": {
+          "punti": {},
+          "errori": {}
+        },
+        "marika": {
+          "punti": {},
+          "errori": {
+            "ricezione": 2,
+            "difesa": 3
+          }
+        },
+        "sofia-massari": {
+          "punti": {
+            "attacco": 5,
+            "battuta": 2
+          },
+          "errori": {
+            "attacco": 3,
+            "battuta": 1,
+            "muro": 2
+          }
+        },
+        "stella": {
+          "punti": {
+            "battuta": 4,
+            "attacco": 1
+          },
+          "errori": {
+            "battuta": 1,
+            "difesa": 1,
+            "attacco": 3
+          }
+        },
+        "tonelli": {
+          "punti": {
+            "battuta": 3,
+            "attacco": 6
+          },
+          "errori": {
+            "difesa": 3,
+            "attacco": 2,
+            "battuta": 1
+          }
+        },
+        "luana": {
+          "punti": {
+            "battuta": 2,
+            "attacco": 4,
+            "muro": 1
+          },
+          "errori": {
+            "difesa": 2
+          }
+        },
+        "giada": {
+          "punti": {
+            "battuta": 1
+          },
+          "errori": {
+            "battuta": 2,
+            "ricezione": 1,
+            "difesa": 2,
+            "attacco": 3
+          }
+        },
+        "gio": {
+          "punti": {
+            "battuta": 1,
+            "attacco": 4
+          },
+          "errori": {
+            "battuta": 2,
+            "difesa": 1,
+            "attacco": 4
+          }
+        },
+        "giulia": {
+          "punti": {},
+          "errori": {
+            "ricezione": 3,
+            "difesa": 4
+          }
+        }
+      },
+      "convocate": [
+        "barba",
+        "chiara",
+        "gaia",
+        "giada",
+        "gio",
+        "giulia",
+        "marika",
+        "sofia-massari",
+        "stella",
+        "tonelli",
+        "luana"
+      ],
+      "set": [
+        {
+          "noi": 25,
+          "loro": 15,
+          "statistiche": {
+            "barba": {
+              "punti": {
+                "attacco": 3
+              },
+              "errori": {
+                "ricezione": 1
+              }
+            },
+            "chiara": {
+              "punti": {
+                "battuta": 1
+              },
+              "errori": {
+                "battuta": 1,
+                "difesa": 1
+              }
+            },
+            "gaia": {
+              "punti": {},
+              "errori": {}
+            },
+            "marika": {
+              "punti": {},
+              "errori": {
+                "ricezione": 1,
+                "difesa": 3
+              }
+            },
+            "sofia-massari": {
+              "punti": {
+                "attacco": 2
+              },
+              "errori": {
+                "attacco": 1
+              }
+            },
+            "stella": {
+              "punti": {
+                "battuta": 2
+              },
+              "errori": {
+                "battuta": 1,
+                "difesa": 1,
+                "attacco": 1
+              }
+            },
+            "tonelli": {
+              "punti": {
+                "battuta": 3,
+                "attacco": 3
+              },
+              "errori": {
+                "difesa": 1,
+                "attacco": 1
+              }
+            },
+            "luana": {
+              "punti": {
+                "battuta": 1,
+                "attacco": 2
+              },
+              "errori": {
+                "difesa": 1
+              }
+            }
+          }
+        },
+        {
+          "noi": 23,
+          "loro": 25,
+          "statistiche": {
+            "barba": {
+              "punti": {
+                "attacco": 1
+              },
+              "errori": {
+                "battuta": 1,
+                "difesa": 1,
+                "attacco": 2
+              }
+            },
+            "chiara": {
+              "punti": {
+                "battuta": 1,
+                "attacco": 2
+              },
+              "errori": {
+                "battuta": 1
+              }
+            },
+            "giada": {
+              "punti": {
+                "battuta": 1
+              },
+              "errori": {
+                "battuta": 2,
+                "ricezione": 1,
+                "difesa": 2,
+                "attacco": 1
+              }
+            },
+            "gio": {
+              "punti": {
+                "battuta": 1,
+                "attacco": 3
+              },
+              "errori": {
+                "battuta": 1,
+                "difesa": 1,
+                "attacco": 4
+              }
+            },
+            "giulia": {
+              "punti": {},
+              "errori": {
+                "ricezione": 3,
+                "difesa": 2
+              }
+            },
+            "sofia-massari": {
+              "punti": {
+                "battuta": 1
+              },
+              "errori": {
+                "attacco": 1
+              }
+            },
+            "luana": {
+              "punti": {
+                "attacco": 1,
+                "muro": 1
+              },
+              "errori": {}
+            }
+          }
+        },
+        {
+          "noi": 25,
+          "loro": 23,
+          "statistiche": {
+            "barba": {
+              "punti": {
+                "attacco": 1
+              },
+              "errori": {
+                "battuta": 1,
+                "ricezione": 1
+              }
+            },
+            "chiara": {
+              "punti": {},
+              "errori": {
+                "battuta": 1,
+                "difesa": 2,
+                "alzate": 1
+              }
+            },
+            "giada": {
+              "punti": {},
+              "errori": {
+                "attacco": 2
+              }
+            },
+            "gio": {
+              "punti": {
+                "attacco": 1
+              },
+              "errori": {
+                "battuta": 1
+              }
+            },
+            "giulia": {
+              "punti": {},
+              "errori": {
+                "difesa": 2
+              }
+            },
+            "marika": {
+              "punti": {},
+              "errori": {
+                "ricezione": 1
+              }
+            },
+            "sofia-massari": {
+              "punti": {
+                "battuta": 1,
+                "attacco": 3
+              },
+              "errori": {
+                "battuta": 1,
+                "attacco": 1,
+                "muro": 2
+              }
+            },
+            "stella": {
+              "punti": {
+                "battuta": 2,
+                "attacco": 1
+              },
+              "errori": {
+                "attacco": 2
+              }
+            },
+            "tonelli": {
+              "punti": {
+                "attacco": 3
+              },
+              "errori": {
+                "battuta": 1,
+                "difesa": 2,
+                "attacco": 1
+              }
+            },
+            "luana": {
+              "punti": {
+                "battuta": 1,
+                "attacco": 1
+              },
+              "errori": {
+                "difesa": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pmx0fzsrmhhl4",
+      "stagione": "2026/27",
+      "data": "2026-11-28",
+      "giornata": "7",
+      "tipo": "campionato",
+      "avversario": "Lovvey Team Black",
+      "nome_breve": "",
+      "casa": true,
+      "set_noi": 3,
+      "set_loro": 1,
+      "note": "Parziali: 25-20, 22-25, 25-14, 25-23",
+      "statistiche": {
+        "barba": {
+          "punti": {
+            "battuta": 1,
+            "attacco": 2
+          },
+          "errori": {
+            "battuta": 3,
+            "attacco": 1,
+            "ricezione": 3,
+            "difesa": 2
+          }
+        },
+        "chiara": {
+          "punti": {
+            "battuta": 2,
+            "attacco": 1
+          },
+          "errori": {
+            "battuta": 1,
+            "muro": 1
+          }
+        },
+        "gaia": {
+          "punti": {
+            "attacco": 1
+          },
+          "errori": {
+            "ricezione": 5,
+            "difesa": 3
+          }
+        },
+        "sofia-massari": {
+          "punti": {
+            "battuta": 1,
+            "attacco": 2
+          },
+          "errori": {
+            "battuta": 3,
+            "difesa": 1,
+            "attacco": 1,
+            "muro": 3
+          }
+        },
+        "stella": {
+          "punti": {
+            "battuta": 7,
+            "attacco": 4
+          },
+          "errori": {
+            "battuta": 3,
+            "ricezione": 4,
+            "difesa": 3,
+            "attacco": 2
+          }
+        },
+        "tonelli": {
+          "punti": {
+            "attacco": 4,
+            "battuta": 1
+          },
+          "errori": {
+            "battuta": 3,
+            "attacco": 1,
+            "difesa": 2,
+            "alzate": 1
+          }
+        },
+        "luana": {
+          "punti": {
+            "battuta": 1,
+            "attacco": 7
+          },
+          "errori": {
+            "battuta": 4,
+            "muro": 1,
+            "attacco": 3,
+            "difesa": 1
+          }
+        },
+        "ari": {
+          "punti": {
+            "battuta": 2,
+            "attacco": 2
+          },
+          "errori": {
+            "battuta": 3,
+            "difesa": 3,
+            "muro": 1
+          }
+        },
+        "leuzzi": {
+          "punti": {
+            "battuta": 6,
+            "attacco": 6
+          },
+          "errori": {
+            "battuta": 4,
+            "ricezione": 2,
+            "attacco": 3
+          }
+        },
+        "mati": {
+          "punti": {
+            "attacco": 6,
+            "muro": 1
+          },
+          "errori": {
+            "battuta": 3,
+            "muro": 1,
+            "attacco": 1
+          }
+        }
+      },
+      "convocate": [
+        "barba",
+        "chiara",
+        "gaia",
+        "giada",
+        "gio",
+        "giulia",
+        "sofia-massari",
+        "stella",
+        "tonelli",
+        "ari",
+        "dile",
+        "leuzzi",
+        "luana",
+        "mati"
+      ],
+      "set": [
+        {
+          "noi": 25,
+          "loro": 20,
+          "statistiche": {
+            "barba": {
+              "punti": {},
+              "errori": {
+                "battuta": 1,
+                "attacco": 1
+              }
+            },
+            "chiara": {
+              "punti": {
+                "battuta": 2,
+                "attacco": 1
+              },
+              "errori": {
+                "battuta": 1
+              }
+            },
+            "gaia": {
+              "punti": {},
+              "errori": {
+                "ricezione": 1,
+                "difesa": 1
+              }
+            },
+            "sofia-massari": {
+              "punti": {
+                "battuta": 1,
+                "attacco": 1
+              },
+              "errori": {
+                "battuta": 2,
+                "difesa": 1,
+                "attacco": 1,
+                "muro": 2
+              }
+            },
+            "stella": {
+              "punti": {
+                "battuta": 2,
+                "attacco": 3
+              },
+              "errori": {
+                "battuta": 1,
+                "ricezione": 2
+              }
+            },
+            "tonelli": {
+              "punti": {
+                "attacco": 2
+              },
+              "errori": {
+                "battuta": 1,
+                "attacco": 1
+              }
+            },
+            "luana": {
+              "punti": {
+                "battuta": 1
+              },
+              "errori": {
+                "battuta": 1,
+                "muro": 1
+              }
+            }
+          }
+        },
+        {
+          "noi": 22,
+          "loro": 25,
+          "statistiche": {
+            "barba": {
+              "punti": {
+                "battuta": 1,
+                "attacco": 2
+              },
+              "errori": {
+                "battuta": 2,
+                "ricezione": 3,
+                "difesa": 2
+              }
+            },
+            "chiara": {
+              "punti": {},
+              "errori": {
+                "muro": 1
+              }
+            },
+            "gaia": {
+              "punti": {},
+              "errori": {
+                "ricezione": 2,
+                "difesa": 1
+              }
+            },
+            "sofia-massari": {
+              "punti": {
+                "attacco": 1
+              },
+              "errori": {
+                "battuta": 1,
+                "muro": 1
+              }
+            },
+            "stella": {
+              "punti": {
+                "battuta": 1
+              },
+              "errori": {
+                "battuta": 1,
+                "ricezione": 2,
+                "difesa": 1
+              }
+            },
+            "tonelli": {
+              "punti": {
+                "battuta": 1,
+                "attacco": 1
+              },
+              "errori": {
+                "difesa": 2,
+                "alzate": 1
+              }
+            },
+            "ari": {
+              "punti": {},
+              "errori": {}
+            },
+            "leuzzi": {
+              "punti": {},
+              "errori": {
+                "battuta": 1
+              }
+            },
+            "luana": {
+              "punti": {
+                "attacco": 3
+              },
+              "errori": {
+                "battuta": 1,
+                "attacco": 1
+              }
+            },
+            "mati": {
+              "punti": {
+                "attacco": 3,
+                "muro": 1
+              },
+              "errori": {
+                "battuta": 1,
+                "muro": 1
+              }
+            }
+          }
+        },
+        {
+          "noi": 25,
+          "loro": 14,
+          "statistiche": {
+            "gaia": {
+              "punti": {
+                "attacco": 1
+              },
+              "errori": {
+                "ricezione": 1
+              }
+            },
+            "stella": {
+              "punti": {
+                "battuta": 3,
+                "attacco": 1
+              },
+              "errori": {
+                "battuta": 1,
+                "difesa": 1
+              }
+            },
+            "tonelli": {
+              "punti": {
+                "attacco": 1
+              },
+              "errori": {
+                "battuta": 1
+              }
+            },
+            "ari": {
+              "punti": {
+                "battuta": 2
+              },
+              "errori": {
+                "battuta": 2,
+                "difesa": 1
+              }
+            },
+            "leuzzi": {
+              "punti": {
+                "battuta": 3,
+                "attacco": 2
+              },
+              "errori": {
+                "battuta": 1,
+                "ricezione": 1,
+                "attacco": 1
+              }
+            },
+            "luana": {
+              "punti": {
+                "attacco": 3
+              },
+              "errori": {
+                "difesa": 1
+              }
+            },
+            "mati": {
+              "punti": {
+                "attacco": 2
+              },
+              "errori": {
+                "battuta": 1,
+                "attacco": 1
+              }
+            }
+          }
+        },
+        {
+          "noi": 25,
+          "loro": 23,
+          "statistiche": {
+            "gaia": {
+              "punti": {},
+              "errori": {
+                "ricezione": 1,
+                "difesa": 1
+              }
+            },
+            "stella": {
+              "punti": {
+                "battuta": 1
+              },
+              "errori": {
+                "difesa": 1,
+                "attacco": 2
+              }
+            },
+            "tonelli": {
+              "punti": {},
+              "errori": {
+                "battuta": 1
+              }
+            },
+            "ari": {
+              "punti": {
+                "attacco": 2
+              },
+              "errori": {
+                "battuta": 1,
+                "difesa": 2,
+                "muro": 1
+              }
+            },
+            "leuzzi": {
+              "punti": {
+                "battuta": 3,
+                "attacco": 4
+              },
+              "errori": {
+                "battuta": 2,
+                "ricezione": 1,
+                "attacco": 2
+              }
+            },
+            "luana": {
+              "punti": {
+                "attacco": 1
+              },
+              "errori": {
+                "battuta": 2,
+                "attacco": 2
+              }
+            },
+            "mati": {
+              "punti": {
+                "attacco": 1
+              },
+              "errori": {
+                "battuta": 1
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "allenamenti": [
+    {
+      "id": "a1",
+      "data": "2026-09-01",
+      "note": "",
+      "presenze": {
+        "stella": "presente",
+        "marika": "presente",
+        "gio": "presente",
+        "sofia-massari": "presente",
+        "barba": "presente",
+        "giada": "presente",
+        "chiara": "presente",
+        "gaia": "presente",
+        "tonelli": "assente"
+      }
+    },
+    {
+      "id": "a2",
+      "data": "2026-09-02",
+      "note": "",
+      "presenze": {
+        "stella": "presente",
+        "marika": "presente",
+        "gio": "presente",
+        "sofia-massari": "presente",
+        "barba": "presente",
+        "giada": "presente",
+        "chiara": "presente",
+        "gaia": "presente",
+        "tonelli": "assente"
+      }
+    },
+    {
+      "id": "a3",
+      "data": "2026-09-04",
+      "note": "- Gaia e Giada fermate per stanchezza",
+      "presenze": {
+        "stella": "presente",
+        "marika": "presente",
+        "gio": "presente",
+        "sofia-massari": "presente",
+        "barba": "presente",
+        "giada": "presente",
+        "chiara": "presente",
+        "gaia": "presente",
+        "tonelli": "assente",
+        "giulia": "presente"
+      }
+    },
+    {
+      "id": "a4",
+      "data": "2026-09-08",
+      "note": "- SaraBarba indolenzimento alla spalla post attacchi\n- Sofia Centro lamenta dolore al dorso della mano\n- Giada e Marika fermate per stanchezza",
+      "presenze": {
+        "stella": "presente",
+        "marika": "presente",
+        "gio": "presente",
+        "sofia-massari": "presente",
+        "barba": "presente",
+        "giada": "presente",
+        "chiara": "presente",
+        "gaia": "presente",
+        "tonelli": "assente",
+        "giulia": "presente"
+      }
+    },
+    {
+      "id": "a5",
+      "data": "2026-09-09",
+      "note": "",
+      "presenze": {
+        "stella": "presente",
+        "marika": "presente",
+        "gio": "presente",
+        "sofia-massari": "presente",
+        "barba": "presente",
+        "giada": "presente",
+        "chiara": "presente",
+        "gaia": "presente",
+        "tonelli": "presente",
+        "giulia": "presente"
+      }
+    },
+    {
+      "id": "a6",
+      "data": "2026-09-11",
+      "note": "",
+      "presenze": {
+        "stella": "presente",
+        "marika": "presente",
+        "gio": "presente",
+        "sofia-massari": "presente",
+        "barba": "presente",
+        "giada": "presente",
+        "chiara": "presente",
+        "gaia": "presente",
+        "tonelli": "presente",
+        "giulia": "presente"
+      }
+    },
+    {
+      "id": "a7",
+      "data": "2026-09-15",
+      "note": "",
+      "presenze": {
+        "stella": "presente",
+        "marika": "presente",
+        "gio": "presente",
+        "sofia-massari": "presente",
+        "barba": "presente",
+        "giada": "presente",
+        "chiara": "presente",
+        "gaia": "presente",
+        "tonelli": "presente",
+        "giulia": "presente"
+      }
+    },
+    {
+      "id": "a8",
+      "data": "2026-09-16",
+      "note": "",
+      "presenze": {
+        "stella": "presente",
+        "marika": "presente",
+        "gio": "presente",
+        "sofia-massari": "presente",
+        "barba": "presente",
+        "giada": "infortunio",
+        "chiara": "presente",
+        "gaia": "presente",
+        "tonelli": "presente",
+        "giulia": "presente"
+      }
+    },
+    {
+      "id": "a9",
+      "data": "2026-09-18",
+      "note": "",
+      "presenze": {
+        "stella": "presente",
+        "marika": "presente",
+        "gio": "presente",
+        "sofia-massari": "presente",
+        "barba": "presente",
+        "giada": "infortunio",
+        "chiara": "presente",
+        "gaia": "presente",
+        "tonelli": "assente",
+        "giulia": "presente"
+      }
+    },
+    {
+      "id": "a10",
+      "data": "2026-09-22",
+      "note": "",
+      "presenze": {
+        "stella": "presente",
+        "marika": "infortunio",
+        "gio": "presente",
+        "sofia-massari": "presente",
+        "barba": "presente",
+        "giada": "presente",
+        "chiara": "presente",
+        "gaia": "presente",
+        "tonelli": "presente",
+        "giulia": "assente"
+      }
+    },
+    {
+      "id": "a11",
+      "data": "2026-09-23",
+      "note": "",
+      "presenze": {
+        "stella": "presente",
+        "marika": "infortunio",
+        "gio": "presente",
+        "sofia-massari": "presente",
+        "barba": "presente",
+        "giada": "presente",
+        "chiara": "presente",
+        "gaia": "presente",
+        "tonelli": "presente",
+        "giulia": "assente"
+      }
+    },
+    {
+      "id": "a12",
+      "data": "2026-09-25",
+      "note": "",
+      "presenze": {
+        "stella": "presente",
+        "marika": "infortunio",
+        "gio": "presente",
+        "sofia-massari": "assente",
+        "barba": "presente",
+        "giada": "presente",
+        "chiara": "presente",
+        "gaia": "assente",
+        "tonelli": "presente",
+        "giulia": "presente"
+      }
+    },
+    {
+      "id": "a13",
+      "data": "2026-09-25",
+      "note": "",
+      "presenze": {
+        "stella": "presente",
+        "marika": "presente",
+        "gio": "presente",
+        "sofia-massari": "presente",
+        "barba": "assente",
+        "giada": "presente",
+        "chiara": "presente",
+        "gaia": "presente",
+        "tonelli": "presente",
+        "giulia": "presente"
+      }
+    },
+    {
+      "id": "a14",
+      "data": "2026-09-29",
+      "note": "",
+      "presenze": {
+        "stella": "presente",
+        "marika": "presente",
+        "gio": "presente",
+        "sofia-massari": "presente",
+        "barba": "assente",
+        "giada": "presente",
+        "chiara": "ritardo",
+        "gaia": "presente",
+        "tonelli": "presente",
+        "giulia": "presente"
+      }
+    },
+    {
+      "id": "a15",
+      "data": "2026-09-30",
+      "note": "",
+      "presenze": {
+        "stella": "presente",
+        "marika": "infortunio",
+        "gio": "presente",
+        "sofia-massari": "presente",
+        "barba": "assente",
+        "giada": "presente",
+        "chiara": "presente",
+        "gaia": "presente",
+        "tonelli": "presente",
+        "giulia": "presente"
+      }
+    },
+    {
+      "id": "a16",
+      "data": "2026-10-06",
+      "note": "",
+      "presenze": {
+        "stella": "presente",
+        "marika": "infortunio",
+        "gio": "presente",
+        "sofia-massari": "presente",
+        "barba": "presente",
+        "giada": "presente",
+        "chiara": "presente",
+        "gaia": "presente",
+        "tonelli": "presente",
+        "giulia": "presente"
+      }
+    },
+    {
+      "id": "a17",
+      "data": "2026-10-07",
+      "note": "",
+      "presenze": {
+        "stella": "presente",
+        "marika": "infortunio",
+        "gio": "presente",
+        "sofia-massari": "presente",
+        "barba": "presente",
+        "giada": "presente",
+        "chiara": "ritardo",
+        "gaia": "presente",
+        "tonelli": "presente",
+        "giulia": "presente"
+      }
+    },
+    {
+      "id": "a18",
+      "data": "2026-10-09",
+      "note": "",
+      "presenze": {
+        "stella": "presente",
+        "marika": "infortunio",
+        "gio": "presente",
+        "sofia-massari": "presente",
+        "barba": "presente",
+        "giada": "presente",
+        "chiara": "presente",
+        "gaia": "presente",
+        "tonelli": "presente",
+        "giulia": "presente"
+      }
+    },
+    {
+      "id": "a19",
+      "data": "2026-10-13",
+      "note": "",
+      "presenze": {
+        "stella": "presente",
+        "marika": "presente",
+        "gio": "presente",
+        "sofia-massari": "presente",
+        "barba": "presente",
+        "giada": "presente",
+        "chiara": "presente",
+        "gaia": "presente",
+        "tonelli": "presente",
+        "giulia": "presente"
+      }
+    },
+    {
+      "id": "tmwpplu0qtdf3",
+      "data": "2026-11-20",
+      "note": "Attacchi per ruolo, battute e rice, gioco",
+      "presenze": {
+        "barba": "assente",
+        "chiara": "presente",
+        "gaia": "presente",
+        "giada": "presente",
+        "gio": "presente",
+        "giulia": "presente",
+        "marika": "ritardo",
+        "sofia-massari": "presente",
+        "stella": "presente",
+        "tonelli": "presente"
+      }
+    },
+    {
+      "id": "tmww8aqy549xe",
+      "data": "2026-11-24",
+      "note": "Battuta e rice classica + battuta e rice con punteggio, difese, didattica di attacco con rincorsa fuori dal campo, didattica sul muro. \nNotato il fatto che quando scialo urlava la sua squadra ha preso fiducia mentre l'altra è andata sotto tono. \nChiacchiera con Gaia per discorso Chiara.",
+      "presenze": {
+        "barba": "presente",
+        "chiara": "presente",
+        "gaia": "presente",
+        "giada": "presente",
+        "gio": "presente",
+        "giulia": "presente",
+        "marika": "presente",
+        "sofia-massari": "presente",
+        "stella": "presente",
+        "tonelli": "assente"
+      }
+    },
+    {
+      "id": "tmx86j08ko8yn",
+      "data": "2026-12-01",
+      "note": "Emerso \"disagio\" Sofia",
+      "presenze": {
+        "barba": "presente",
+        "chiara": "presente",
+        "gaia": "presente",
+        "giada": "presente",
+        "gio": "presente",
+        "giulia": "presente",
+        "marika": "presente",
+        "sofia-massari": "assente",
+        "stella": "presente",
+        "tonelli": "presente"
+      }
+    },
+    {
+      "id": "tmx86jo1ko5uf",
+      "data": "2026-12-02",
+      "note": "Barba si è fatta male, lamenta dolore al tendine d'achille. Cap ha ancora male al gomito ma resiste. Brutto allenamento, tante battute ancora sbagliate e poco impegno.",
+      "presenze": {
+        "barba": "presente",
+        "chiara": "presente",
+        "gaia": "presente",
+        "giada": "presente",
+        "gio": "presente",
+        "giulia": "presente",
+        "marika": "presente",
+        "sofia-massari": "presente",
+        "stella": "presente",
+        "tonelli": "presente"
+      }
+    }
+  ]
+}

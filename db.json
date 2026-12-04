@@ -5,7 +5,7 @@
     {
       "id": "ari",
       "nome": "Ari",
-      "nome_completo": "",
+      "nome_completo": "Arianna Volpi",
       "attiva": true,
       "scadenza_certificato": null,
       "categoria": "U15"
@@ -13,7 +13,7 @@
     {
       "id": "asia",
       "nome": "Asia",
-      "nome_completo": "",
+      "nome_completo": "Asia Pilla",
       "attiva": true,
       "scadenza_certificato": null,
       "categoria": "U15"
@@ -69,7 +69,7 @@
     {
       "id": "leuzzi",
       "nome": "Leuzzi",
-      "nome_completo": "",
+      "nome_completo": "Giorgia Leuzzi",
       "attiva": true,
       "scadenza_certificato": null,
       "categoria": "U15"
@@ -85,7 +85,7 @@
     {
       "id": "luana",
       "nome": "Luana",
-      "nome_completo": "",
+      "nome_completo": "Luana De Caro",
       "attiva": true,
       "scadenza_certificato": null,
       "categoria": "U15"
@@ -101,7 +101,7 @@
     {
       "id": "mati",
       "nome": "Mati",
-      "nome_completo": "",
+      "nome_completo": "Matilde Gallina",
       "attiva": true,
       "scadenza_certificato": null,
       "categoria": "U15"

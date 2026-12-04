@@ -60,7 +60,7 @@ document.addEventListener('visibilitychange', () => { if (!document.hidden) cont
 function toast(msg, err) {
   const t = $('#toast');
   t.textContent = msg; t.className = 'show' + (err ? ' err' : '');
-  clearTimeout(toast._t); toast._t = setTimeout(() => (t.className = ''), 2600);
+  clearTimeout(toast._t); toast._t = setTimeout(() => (t.className = ''), msg === '✓ Salvato' ? 1200 : 2600);
 }
 const uid = p => p + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
 const slug = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -160,6 +160,7 @@ const routes = [
   [/^#\/schede$/, viewSchede],
 ];
 let lastHash = location.hash;
+let RESTA_QUI = null;  /* posizione da mantenere dopo un salvataggio */
 function render() {
   document.getElementById('page-style')?.remove();
   const h = location.hash || '#/partite';
@@ -171,7 +172,11 @@ function render() {
       $$('.aree a').forEach(a => a.classList.toggle('on', a.dataset.area === (g ? 'g' : 's')));
       if (g) $$('.nav-g a').forEach(a => { const k = a.dataset.gnav; a.classList.toggle('on', k ? h.startsWith('#/g/' + k) : (h === '#/g' || h === '#/g/')); });
       $$('.nav-s a').forEach(a => a.classList.toggle('on', h.startsWith('#/' + a.dataset.nav) || (a.dataset.nav === 'partite' && h.startsWith('#/partita')) || (a.dataset.nav === 'atlete' && h.startsWith('#/atleta')) || (a.dataset.nav === 'allenamenti' && h.startsWith('#/allenamento')) || (a.dataset.nav === 'importa' && h.startsWith('#/modelli')) || (a.dataset.nav === 'partite' && (h.startsWith('#/convoca') || h.startsWith('#/foglio'))) || (a.dataset.nav === 'atlete' && h.startsWith('#/scheda/')) || (a.dataset.nav === 'report' && h.startsWith('#/schede'))));
-      fn(m[1]); window.scrollTo(0, 0); return;
+      const y = RESTA_QUI; RESTA_QUI = null;
+      const r = fn(m[1]);
+      if (y === null) window.scrollTo(0, 0);
+      else Promise.resolve(r).then(() => window.scrollTo(0, y));
+      return;
     }
   }
   location.hash = '#/partite';
@@ -193,7 +198,8 @@ function fillSeasons() {
 }
 
 /* ---------- componenti ---------- */
-const kpi = (l, v, c = '') => `<div class="kpi"><div class="l">${l}</div><div class="v ${c}">${v}</div></div>`;
+
+const kpi = (l, v, c = '', s = '') => `<div class="kpi"><div class="l">${l}</div><div><div class="v ${c}">${v}</div>${s ? `<div class="s" title="${s}">${s}</div>` : ''}</div></div>`;
 const risultato = p => giocata(p) ? `<span class="pill ${vinta(p) ? 'win' : 'loss'}">${vinta(p) ? 'Vinta' : 'Persa'} ${p.set_noi}-${p.set_loro}</span>` : '<span class="pill tag">Da giocare</span>';
 const legenda = items => `<div class="legend">${items.map(([c, l, t]) => `<span><i class="${t || ''}" style="${t === 'hatch' ? '' : 'background:' + c}"></i>${l}</span>`).join('')}</div>`;
 function sortable(table, rows, cols, rowHtml, initial) {
@@ -670,23 +676,33 @@ function viewAtlete() {
   <div class="card"><div class="bar" style="margin-bottom:12px"><input id="n-nome" placeholder="Nome (come nei grafici)"><input id="n-full" placeholder="Nome e cognome"><select id="n-cat">${CATEGORIE.map(c => `<option>${c}</option>`).join('')}</select><button class="primary" id="n-add">+ Aggiungi</button></div>
   <div class="tablewrap"><table><thead><tr><th class="name">Nome nei grafici</th><th class="name">Nome e cognome</th><th>Categoria</th><th>Scadenza certificato</th><th>Giorni mancanti</th><th>Attiva</th><th>Presenze ${esc(SEASON)}</th><th>Convocazioni</th><th>In campo</th><th>+/- ${esc(SEASON)}</th><th></th></tr></thead><tbody>
   ${list.map(a => { const s = A[a.id], pr = P[a.id]; return `<tr data-id="${a.id}" class="${a.attiva ? '' : 'off'}">
-    <td class="name"><input class="f-nome" value="${esc(a.nome)}" style="width:110px"></td><td class="name"><input class="f-full" value="${esc(a.nome_completo || '')}" style="width:160px"></td>
+    <td class="name at-nome"><a href="#/atleta/${a.id}">${esc(a.nome)}</a></td><td class="name">${esc(a.nome_completo || '')}</td>
     <td><select class="f-cat">${CATEGORIE.map(c => `<option ${catOf(a) === c ? 'selected' : ''}>${c}</option>`).join('')}</select></td>
-    <td><input type="date" class="f-cert" value="${esc(a.scadenza_certificato || '')}" ${isU17(a) ? '' : 'hidden'}><span class="muted f-nocert" ${isU17(a) ? 'hidden' : ''}>non gestito</span></td><td class="f-giorni">${isU17(a) ? certBadge(a.scadenza_certificato) : ''}</td>
+    <td>${isU17(a) ? `<input type="date" class="f-cert" value="${esc(a.scadenza_certificato || '')}">` : '<span class="muted">non gestito</span>'}</td><td>${isU17(a) ? certBadge(a.scadenza_certificato) : ''}</td>
     <td><input type="checkbox" class="f-att" ${a.attiva ? 'checked' : ''}></td><td>${isU17(a) && pr ? pr.perc + '%' : '—'}</td><td>${CV[a.id]?.conv || 0}</td><td>${CV[a.id]?.campo || 0}</td><td class="${s ? cls(s.pm) : ''}">${s ? sgn(s.pm) : '—'}</td>
-    <td><a href="#/atleta/${a.id}">Statistiche</a> · <a href="#/scheda/${a.id}">Scheda</a> · <button class="small danger f-del">Elimina</button></td></tr>`; }).join('')}
+    <td><a href="#/atleta/${a.id}">Statistiche</a> · <a href="#/scheda/${a.id}">Scheda</a> · <button class="lnk f-mod">Modifica</button> · <button class="lnk-del f-del">Elimina</button></td></tr>`; }).join('')}
   </tbody></table></div>
-  <div class="sticky-actions"><button class="primary" id="salva">Salva modifiche</button></div></div>`;
-  $('table', app).addEventListener('input', e => {
-    dirty = true;
-    const tr = e.target.closest('tr');
-    if (e.target.classList.contains('f-cert')) $('.f-giorni', tr).innerHTML = certBadge(e.target.value);
-  });
-  $('table', app).addEventListener('change', e => {
-    if (!e.target.classList.contains('f-cat')) return;
-    const tr = e.target.closest('tr'), u17 = e.target.value === 'U17';
-    $('.f-cert', tr).hidden = !u17; $('.f-nocert', tr).hidden = u17;
-    $('.f-giorni', tr).innerHTML = u17 ? certBadge($('.f-cert', tr).value) : '';
+  <div class="muted" style="font-size:12px;margin-top:10px">Categoria, certificato e "Attiva" si salvano appena li cambi. Per cambiare il nome premi "Modifica" sulla riga.</div></div>`;
+  /* salva subito e ridisegna senza tornare in cima */
+  const sdo = async (fn, msg) => { fn(); const ok = await save(); if (ok) toast(msg || '✓ Salvato'); RESTA_QUI = window.scrollY; render(); };
+  const A0 = tr => DB.atlete.find(x => x.id === tr.dataset.id);
+  $$('.f-cat').forEach(s => s.onchange = () => sdo(() => { const a = A0(s.closest('tr')); a.categoria = s.value; if (s.value !== 'U17') a.scadenza_certificato = null; }));
+  $$('.f-cert').forEach(i => i.onchange = () => sdo(() => { A0(i.closest('tr')).scadenza_certificato = i.value || null; }));
+  $$('.f-att').forEach(c => c.onchange = () => sdo(() => { A0(c.closest('tr')).attiva = c.checked; }));
+  $$('.f-mod').forEach(b => b.onclick = () => {
+    const tr = b.closest('tr'), a = A0(tr), [c1, c2] = $$('td', tr);
+    c1.innerHTML = `<input class="e-nome" value="${esc(a.nome)}" placeholder="Nome nei grafici" style="width:120px">`;
+    c2.innerHTML = `<span class="inl" style="gap:6px"><input class="e-full" value="${esc(a.nome_completo || '')}" placeholder="Nome e cognome" style="width:170px"><button class="small primary e-ok">Salva</button><button class="small e-no">Annulla</button></span>`;
+    dirty = true; $('.e-nome', tr).focus();
+    const conferma = () => {
+      const nome = $('.e-nome', tr).value.trim();
+      if (!nome) { toast('Il nome non può essere vuoto', true); return; }
+      if (DB.atlete.some(x => x.id !== a.id && x.nome.toLowerCase() === nome.toLowerCase())) { toast('Esiste già un\'atleta con questo nome', true); return; }
+      dirty = false; sdo(() => { a.nome = nome; a.nome_completo = $('.e-full', tr).value.trim(); }, 'Nome salvato');
+    };
+    $('.e-ok', tr).onclick = conferma;
+    $$('input', tr).forEach(i => i.onkeydown = e => { if (e.key === 'Enter') conferma(); if (e.key === 'Escape') { dirty = false; RESTA_QUI = window.scrollY; render(); } });
+    $('.e-no', tr).onclick = () => { dirty = false; RESTA_QUI = window.scrollY; render(); };
   });
   $('#n-add').onclick = async () => {
     const nome = $('#n-nome').value.trim();
@@ -704,18 +720,8 @@ function viewAtlete() {
     DB.atlete = DB.atlete.filter(a => a.id !== id);
     DB.partite.forEach(p => { if (p.statistiche) delete p.statistiche[id]; if (p.convocate) p.convocate = p.convocate.filter(x => x !== id); });
     (DB.allenamenti || []).forEach(t => { if (t.presenze) delete t.presenze[id]; });
-    if (await save()) { dirty = false; toast(nome + ' eliminata'); render(); }
+    if (await save()) { dirty = false; toast(nome + ' eliminata'); RESTA_QUI = window.scrollY; render(); }
   });
-  $('#salva').onclick = async () => {
-    for (const tr of $$('tbody tr[data-id]')) {
-      const a = DB.atlete.find(x => x.id === tr.dataset.id), nome = $('.f-nome', tr).value.trim();
-      if (!nome) { toast('Il nome non può essere vuoto', true); return; }
-      a.nome = nome; a.nome_completo = $('.f-full', tr).value.trim(); a.attiva = $('.f-att', tr).checked;
-      a.categoria = $('.f-cat', tr).value;
-      a.scadenza_certificato = a.categoria === 'U17' ? ($('.f-cert', tr).value || null) : null;
-    }
-    if (await save()) { dirty = false; toast('Modifiche salvate'); render(); }
-  };
 }
 
 /* ---------- Certificati medici ---------- */
@@ -1350,3 +1356,33 @@ function viewSchede() {
   if (!location.hash) location.hash = '#/partite'; else render();
   lastHash = location.hash;
 })();
+
+/* ---------- Tabelle a schermo intero ----------
+   Ogni riquadro con una tabella ha il pulsante "Schermo intero": il riquadro occupa tutta la finestra
+   e resta così anche dopo i salvataggi (la pagina viene ridisegnata), finché non premi Esc o "Chiudi". */
+let FULL = null;
+function decoraTabelle() {
+  const cards = $$('#app .card').filter(c => $('.tablewrap', c) && !c.closest('.print-only') && !$('.fs-bar', c));
+  cards.forEach((c, i) => {
+    $('.tablewrap', c).insertAdjacentHTML('beforebegin', `<div class="fs-bar noprint"><button class="small fs-btn" title="Mostra la tabella a tutto schermo (Esc per uscire)">⤢ Schermo intero</button></div>`);
+    $('.fs-btn', c).onclick = () => FULL ? esciFull() : entraFull(c, i);
+  });
+  if (FULL && FULL.hash === location.hash && cards[FULL.idx]) {
+    const c = cards[FULL.idx];
+    attivaFull(c);
+    c.scrollTop = FULL.top; $('.tablewrap', c).scrollLeft = FULL.left;
+  } else if (FULL) { FULL = null; document.body.classList.remove('has-full'); }
+}
+function attivaFull(c) {
+  c.classList.add('full'); document.body.classList.add('has-full');
+  $('.fs-btn', c).textContent = '✕ Chiudi schermo intero';
+  c.onscroll = () => { if (FULL) FULL.top = c.scrollTop; };
+  $('.tablewrap', c).onscroll = e => { if (FULL) FULL.left = e.target.scrollLeft; };
+}
+function entraFull(c, i) { FULL = { hash: location.hash, idx: i, top: 0, left: 0 }; attivaFull(c); }
+function esciFull() {
+  FULL = null; document.body.classList.remove('has-full');
+  $$('#app .card.full').forEach(c => { c.classList.remove('full'); c.onscroll = null; const b = $('.fs-btn', c); if (b) b.textContent = '⤢ Schermo intero'; });
+}
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && FULL && !document.querySelector('dialog[open]')) esciFull(); });
+new MutationObserver(() => decoraTabelle()).observe(document.getElementById('app'), { childList: true });

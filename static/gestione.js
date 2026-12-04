@@ -43,7 +43,8 @@ async function gsave() {
 async function gdo(fn, msg) {
   fn();
   const ok = await gsave();
-  if (ok && msg) toast(typeof msg === 'function' ? msg() : msg);
+  if (ok) toast(msg ? (typeof msg === 'function' ? msg() : msg) : '✓ Salvato');
+  RESTA_QUI = window.scrollY;   /* ridisegna la pagina senza tornare in cima */
   render();
   return ok;
 }
@@ -207,7 +208,7 @@ function viewG() {
   let daIncassare = 0, scadute = [];
   for (const v of GDB.voci) for (const p of personeVoce(v)) { const st = statoQuota(v, p.id); daIncassare += st.residuo; if (st.prossima?.scaduta) scadute.push([v, p, st]); }
   const todo = GDB.todo.filter(t => !t.fatto).sort((a, b) => (a.scadenza || '9').localeCompare(b.scadenza || '9'));
-  const ordAperti = GDB.ordini.filter(o => o.stato !== 'consegnato');
+  const daDare = GDB.capi.reduce((t, c) => t + (c.righe || []).filter(r => !r.consegnato).length, 0);
   const dc = daConsegnare();
   app.innerHTML = `
   <div class="head"><div class="grow"><h1>Gestione società</h1><div class="muted">Squadre, persone, certificati, pagamenti, abbigliamento e progetti come le trasferte. I dati stanno in <code>gestione.json</code>, separati dalle statistiche.</div></div>
@@ -215,7 +216,7 @@ function viewG() {
     <a class="btn" href="/api/gestione" download="gestione_${oggi()}.json">Scarica i dati</a></div>
   <div id="agg-box"></div>
   <div class="kpis">${kpi('Squadre', GDB.squadre.length)}${kpi('Persone', GDB.persone.length)}${kpi('Certificati da sistemare', scad.length, scad.length ? 'neg' : '')}
-    ${kpi('Da incassare', euro(daIncassare))}${kpi('Rate scadute', scadute.length, scadute.length ? 'neg' : '')}${kpi('To do aperti', todo.length)}${kpi('Ordini aperti', ordAperti.length)}${dc.length ? kpi('Contanti da consegnare', euro(dc.reduce((t, x) => t + x.importo, 0)), 'neg') : ''}</div>
+    ${kpi('Da incassare', euro(daIncassare))}${kpi('Rate scadute', scadute.length, scadute.length ? 'neg' : '')}${kpi('To do aperti', todo.length)}${kpi('Capi da consegnare', daDare)}${dc.length ? kpi('Contanti da consegnare', euro(dc.reduce((t, x) => t + x.importo, 0)), 'neg') : ''}</div>
   ${dc.length ? `<div class="card"><div class="bar"><h2 style="margin:0;flex:1">Da consegnare in amministrazione</h2><button class="small" id="dc-tutti">Segna tutti consegnati</button></div>
     ${dc.map(x => { const p = P(x.persona), v = GDB.voci.find(y => y.id === x.voce); return `<div class="todo"><span class="t">${p ? `<a href="#/g/persona/${p.id}">${esc(nomeP(p))}</a>` : '?'}<div class="meta">${v ? `<a href="#/g/quota/${v.id}">${esc(v.nome)}</a>` : ''} · ${esc(x.metodo || '')}${x.data ? ' · ' + dataBreve(x.data) : ''}</div></span><b class="euro">${euro(x.importo)}</b> <a href="#" class="vc small" data-v="${x.id}">consegnato</a></div>`; }).join('')}</div>` : ''}
   <div class="g-grid">
@@ -365,15 +366,15 @@ function viewGSquadra(id) {
   const s = SQ(id); if (!s) { app.innerHTML = '<div class="empty">Squadra non trovata.</div>'; return; }
   const M = membri(id);
   const voci = GDB.voci.filter(v => v.applica?.tipo === 'squadra' && v.applica.id === id);
-  const ordini = GDB.ordini.filter(o => o.squadra === id);
+  const capi = GDB.capi.filter(c => c.squadra === id);
   const trasf = GDB.progetti.filter(pr => pr.partecipanti.some(x => x.squadra === id));
   const iscr = M.filter(p => p.iscrizioni?.[id]).length;
   const C = s.campi || [];
   app.innerHTML = `
   <div class="head"><div class="grow"><div class="muted"><a href="#/g/squadre">Squadre</a></div><h1>${esc(s.nome)}</h1><div class="muted">${esc(s.stagione || '')}</div></div>
-    <button id="n-quota">+ Quota / iscrizione</button><button id="n-ord">+ Ordine abbigliamento</button><button id="n-tr">+ Trasferta</button><button class="danger" id="sq-del">Elimina squadra</button></div>
+    <button id="n-quota">+ Quota / iscrizione</button><a class="btn" href="#/g/abbigliamento/${id}">+ Capo da consegnare</a><button id="n-tr">+ Trasferta</button><button class="danger" id="sq-del">Elimina squadra</button></div>
   <div class="kpis">${kpi('Persone', M.length)}${kpi('Iscritte', `${iscr} su ${M.filter(p => p.ruolo === 'atleta').length}`)}${kpi('Certificati da sistemare', M.filter(p => p.ruolo === 'atleta' && (giorniAl(p.certificato_scadenza) ?? -1) <= 30).length)}
-    ${voci.map(v => { const L = personeVoce(v).map(p => statoQuota(v, p.id)); return kpi(esc(v.nome) + ' · da incassare', euro(L.reduce((x, st) => x + st.residuo, 0))); }).join('')}</div>
+    ${voci.map(v => { const L = personeVoce(v).map(p => statoQuota(v, p.id)); return kpi('Da incassare', euro(L.reduce((x, st) => x + st.residuo, 0)), '', esc(v.nome)); }).join('')}</div>
   <div id="qf"></div>
   <div class="card"><h2>Iscrizioni</h2><div class="tablewrap"><table class="isc"><thead><tr><th class="name">Cognome</th><th class="name">Nome</th><th>Ruolo</th><th>Nascita</th><th>Telefono</th><th>Certificato</th><th></th><th>Iscritta</th>${C.map(c => `<th>${esc(c.nome)}</th>`).join('')}
     ${voci.map(v => `<th class="name"><a href="#/g/quota/${v.id}">${esc(v.nome)}</a></th>`).join('')}<th></th></tr></thead><tbody>
@@ -394,7 +395,7 @@ function viewGSquadra(id) {
       <textarea id="paste" rows="4" style="width:100%;font-family:ui-monospace,Menlo,monospace;font-size:12px"></textarea><div class="bar" style="margin-top:8px"><button id="paste-go">Importa elenco</button><span id="paste-info" class="muted" style="font-size:12px"></span></div></div>
   </div><div style="height:18px"></div>
   <div class="g-grid">
-    <div class="card"><h3>Ordini abbigliamento</h3>${ordini.map(o => `<div class="todo"><span class="t"><a href="#/g/ordine/${o.id}">${esc(o.nome)}</a><div class="meta">${dataBreve(o.data)} · ${o.articoli.length} articoli</div></span><span class="pill tag">${esc(o.stato)}</span></div>`).join('') || '<div class="muted">Nessun ordine.</div>'}</div>
+    <div class="card"><h3>Abbigliamento</h3>${capi.map(c => { const st = statoCapo(c); return `<div class="todo"><span class="t"><a href="#/g/capo/${c.id}">${esc(c.nome)}</a><div class="meta">${c.data ? dataBreve(c.data) : ''} · ${st.n} persone${st.prezzo ? ` · pagati ${st.pag}` : ''}</div></span><span class="pill ${st.cons === st.n ? 'win' : 'warn'}">consegnati ${st.cons} su ${st.n}</span></div>`; }).join('') || '<div class="muted">Nessun capo.</div>'}</div>
     <div class="card"><h3>Trasferte ed eventi</h3>${trasf.map(pr => `<div class="todo"><span class="t"><a href="#/g/progetto/${pr.id}">${esc(pr.nome)}</a><div class="meta">${pr.data_inizio ? dataBreve(pr.data_inizio) : ''}${pr.luogo ? ' · ' + esc(pr.luogo) : ''}</div></span><span class="pill tag">${pr.partecipanti.filter(x => x.squadra === id).length} della squadra</span></div>`).join('') || '<div class="muted">Nessuna trasferta.</div>'}</div>
   </div><div style="height:18px"></div>
   ${pannelloExport('sq-' + id, s.nome, [{ id: 'iscrizioni', nome: 'Iscrizioni', colonne: colonneIscrizioni(id, voci, C), righe: () => M.map(p => rigaIscrizione(p, id, voci, C, p.valori)) }])}`;
@@ -423,7 +424,6 @@ function viewGSquadra(id) {
     }), `${r.righe.length} persone importate`);
   };
   $('#n-quota').onclick = () => { $('#qf').innerHTML = formQuota({ nome: 'Iscrizione ' + (s.stagione || ''), dest: 'squadra:' + id }); bindFormQuota(); };
-  $('#n-ord').onclick = () => { const oid = uid('od'); gdo(() => GDB.ordini.push({ id: oid, nome: `Abbigliamento ${s.nome}`, squadra: id, articoli: [], stato: 'aperto', data: oggi(), righe: {}, persone: {}, extra: [] })); location.hash = '#/g/ordine/' + oid; };
   $('#n-tr').onclick = () => { const pid = uid('pr'); gdo(() => GDB.progetti.push({ id: pid, nome: `Trasferta ${s.nome}`, luogo: '', data_inizio: '', data_fine: '', note: '', partecipanti: M.map(p => ({ persona: p.id, squadra: id, ruolo: p.ruolo })) })); location.hash = '#/g/progetto/' + pid; };
   bindExport();
   $('#sq-del').onclick = () => { if (!confirm(`Eliminare la squadra ${s.nome}? Le persone restano in anagrafica.`)) return; gdo(() => { GDB.squadre = GDB.squadre.filter(x => x.id !== id); GDB.persone.forEach(p => p.squadre = (p.squadre || []).filter(x => x !== id)); }); location.hash = '#/g/squadre'; };
@@ -524,7 +524,7 @@ function viewGPersone() {
 function viewGPersona(id) {
   const p = P(id); if (!p) { app.innerHTML = '<div class="empty">Persona non trovata.</div>'; return; }
   const voci = GDB.voci.filter(v => personeVoce(v).includes(p));
-  const ord = GDB.ordini.filter(o => o.righe?.[id]);
+  const capiP = GDB.capi.map(c => [c, (c.righe || []).find(r => r.persona === id)]).filter(([, r]) => r);
   const prog = GDB.progetti.filter(pr => pr.partecipanti.some(x => x.persona === id));
   app.innerHTML = `
   <div class="head"><div class="grow"><div class="muted"><a href="#/g/persone">Persone</a></div><h1>${esc(nomeP(p))}</h1><div class="muted">${esc(p.ruolo)} · ${(p.squadre || []).map(s => SQ(s)?.nome).filter(Boolean).map(esc).join(', ') || 'nessuna squadra'}</div></div>
@@ -547,7 +547,7 @@ function viewGPersona(id) {
   </div><div style="height:18px"></div>
   <div class="g-grid">
     <div class="card"><h2>Pagamenti</h2>${voci.map(v => { const st = statoQuota(v, id); return `<div class="todo"><span class="t"><a href="#/g/quota/${v.id}">${esc(v.nome)}</a><div class="meta">Versati ${euro(st.versato)} su ${euro(st.dovuto)}${st.vers.length ? ' · ' + st.vers.map(x => `${x.data ? dataBreve(x.data) + ' ' : ''}${euro(x.importo)} (${esc(x.metodo)})${x.da_consegnare ? ' da consegnare' : ''}`).join(', ') : ''}</div></span>${pillQuota(st)}</div>`; }).join('') || '<div class="muted">Nessuna quota.</div>'}</div>
-    <div class="card"><h2>Abbigliamento</h2>${ord.map(o => `<div class="todo"><span class="t"><a href="#/g/ordine/${o.id}">${esc(o.nome)}</a><div class="meta">${Object.entries(o.righe[id] || {}).map(([a, r]) => `${esc(ART(a)?.nome || '?')} ${esc(r.taglia)}${(+r.qta || 1) > 1 ? ' x' + r.qta : ''}`).join(', ') || 'nessun articolo'}</div></span><span class="pill ${o.stato === 'consegnato' ? 'win' : 'tag'}">${esc(o.stato)}</span>${o.persone?.[id]?.pagato ? '<span class="pill win">pagato</span>' : ''}</div>`).join('') || '<div class="muted">Nessun ordine.</div>'}</div>
+    <div class="card"><h2>Abbigliamento</h2>${capiP.map(([c, r]) => `<div class="todo"><span class="t"><a href="#/g/capo/${c.id}">${esc(c.nome)}</a><div class="meta">${esc(SQ(c.squadra)?.nome || '')}${r.taglia ? ' · taglia ' + esc(r.taglia) : ''}</div></span><span class="pill ${r.consegnato ? 'win' : 'warn'}">${r.consegnato ? 'consegnato' : 'da consegnare'}</span>${+c.prezzo ? `<span class="pill ${r.pagato ? 'win' : 'warn'}">${r.pagato ? 'pagato' : 'da pagare ' + euro(c.prezzo)}</span>` : ''}</div>`).join('') || '<div class="muted">Nessun capo.</div>'}</div>
     <div class="card"><h2>Progetti</h2>${prog.map(pr => `<div class="todo"><span class="t"><a href="#/g/progetto/${pr.id}">${esc(pr.nome)}</a><div class="meta">${esc(pr.partecipanti.find(x => x.persona === id).ruolo)}</div></span></div>`).join('') || '<div class="muted">Nessun progetto.</div>'}</div>
   </div>`;
   $$('.sqc').forEach(c => c.onchange = () => c.closest('.chip').classList.toggle('on', c.checked));
@@ -559,7 +559,7 @@ function viewGPersona(id) {
   $('#p-del').onclick = () => {
     const nv = GDB.versamenti.filter(x => x.persona === id).length;
     if (!confirm(`Eliminare ${nomeP(p)}?${nv ? `\n\nVerranno eliminati anche ${nv} pagamenti registrati.` : ''} I documenti restano nella cartella documenti.`)) return;
-    gdo(() => { GDB.persone = GDB.persone.filter(x => x.id !== id); GDB.versamenti = GDB.versamenti.filter(x => x.persona !== id); GDB.ordini.forEach(o => { delete o.righe?.[id]; delete o.persone?.[id]; o.extra = (o.extra || []).filter(x => x !== id); }); GDB.progetti.forEach(pr => pr.partecipanti = pr.partecipanti.filter(x => x.persona !== id)); GDB.voci.forEach(v => { if (v.applica?.ids) v.applica.ids = v.applica.ids.filter(x => x !== id); }); });
+    gdo(() => { GDB.persone = GDB.persone.filter(x => x.id !== id); GDB.versamenti = GDB.versamenti.filter(x => x.persona !== id); GDB.ordini.forEach(o => { delete o.righe?.[id]; delete o.persone?.[id]; o.extra = (o.extra || []).filter(x => x !== id); }); GDB.capi.forEach(c => c.righe = (c.righe || []).filter(r => r.persona !== id)); GDB.progetti.forEach(pr => pr.partecipanti = pr.partecipanti.filter(x => x.persona !== id)); GDB.voci.forEach(v => { if (v.applica?.ids) v.applica.ids = v.applica.ids.filter(x => x !== id); }); });
     location.hash = '#/g/persone';
   };
 }
@@ -694,112 +694,107 @@ function bindEditorRate(v) {
   };
 }
 
-/* ---------- Abbigliamento ---------- */
-const ART_BASE = ['Maglia gara', 'Pantaloncini gara', 'Tuta', 'Pantaloni tuta', 'Felpa', 'T-shirt allenamento', 'Borsa'];
-const TAGLIE_STD = 'XXS,XS,S,M,L,XL,XXL';
-const taglie = a => (a?.taglie || TAGLIE_STD).split(',').map(x => x.trim()).filter(Boolean);
-const ART = id => GDB.articoli.find(a => a.id === id);
-function viewGOrdini() {
-  app.innerHTML = `
-  <div class="head"><div class="grow"><h1>Abbigliamento</h1><div class="muted">Un ordine per squadra: scegli gli articoli, segna taglie e personalizzazioni per ogni persona, poi esporta il dettaglio per il fornitore.</div></div></div>
-  <div class="g-grid">
-    <div class="card"><h2>Ordini</h2>
-      <div class="inl" id="no-form" style="margin-bottom:10px"><label style="flex:1">Nome<input name="nome" placeholder="Es. Kit gara U17 2026/27"></label><label>Squadra<select name="squadra">${optSquadre('', 'Scegli…')}</select></label><button class="primary" id="no-add">Crea ordine</button></div>
-      ${GDB.ordini.map(o => { const n = Object.values(o.righe || {}).reduce((s, r) => s + Object.values(r).reduce((t, x) => t + (x.taglia ? +x.qta || 1 : 0), 0), 0);
-        return `<div class="todo"><span class="t"><a href="#/g/ordine/${o.id}">${esc(o.nome)}</a><div class="meta">${esc(SQ(o.squadra)?.nome || '')} · ${dataBreve(o.data)} · ${n} pezzi</div></span><span class="pill ${o.stato === 'consegnato' ? 'win' : o.stato === 'inviato' ? 'warn' : 'tag'}">${esc(o.stato)}</span></div>`; }).join('') || '<div class="muted">Nessun ordine.</div>'}</div>
-    <div class="card"><h2>Catalogo articoli</h2><div class="muted" style="font-size:12px;margin:-6px 0 8px">Taglie separate da virgola (per il minivolley ad es. 6A,8A,10A,12A).</div>
-      <table><thead><tr><th class="name">Articolo</th><th>Prezzo €</th><th class="name">Taglie</th><th></th></tr></thead><tbody>
-      ${GDB.articoli.map(a => `<tr data-id="${a.id}"><td class="name"><input class="a-n" value="${esc(a.nome)}" style="width:150px"></td><td><input type="number" step="0.01" min="0" class="a-p" value="${a.prezzo || ''}" style="width:80px"></td><td class="name"><input class="a-t" value="${esc(a.taglie || TAGLIE_STD)}" style="width:190px"></td><td><button class="small danger a-del">✕</button></td></tr>`).join('')}
-      <tr id="a-form"><td class="name"><input name="nome" placeholder="Nuovo articolo" style="width:150px"></td><td><input type="number" name="prezzo" step="0.01" min="0" style="width:80px"></td><td class="name"><input name="taglie" value="${TAGLIE_STD}" style="width:190px"></td><td><button id="a-add">+</button></td></tr></tbody></table>
-      <div class="bar" style="margin-top:10px">${GDB.articoli.length ? '<button id="a-save">Salva modifiche</button>' : ''}${ART_BASE.some(n => !GDB.articoli.some(a => a.nome === n)) ? '<button id="a-base">Aggiungi articoli di base</button>' : ''}</div></div>
-  </div>`;
-  $('#no-add').onclick = () => { const d = form($('#no-form')); if (!d.squadra) { toast('Scegli la squadra', true); return; } const id = uid('od');
-    gdo(() => GDB.ordini.push({ id, nome: d.nome || `Abbigliamento ${SQ(d.squadra).nome}`, squadra: d.squadra, articoli: [], stato: 'aperto', data: oggi(), righe: {}, persone: {}, extra: [] })); location.hash = '#/g/ordine/' + id; };
-  $('#a-add').onclick = () => { const d = form($('#a-form')); if (!d.nome) { toast('Scrivi il nome dell\'articolo', true); return; } gdo(() => GDB.articoli.push({ id: uid('ar'), nome: d.nome, prezzo: parseFloat(d.prezzo) || 0, taglie: d.taglie || TAGLIE_STD })); };
-  if ($('#a-save')) $('#a-save').onclick = () => gdo(() => $$('tr[data-id]').forEach(tr => { const a = ART(tr.dataset.id); a.nome = $('.a-n', tr).value.trim() || a.nome; a.prezzo = parseFloat($('.a-p', tr).value) || 0; a.taglie = $('.a-t', tr).value.trim(); }), 'Catalogo salvato');
-  if ($('#a-base')) $('#a-base').onclick = () => gdo(() => ART_BASE.filter(n => !GDB.articoli.some(a => a.nome === n)).forEach(n => GDB.articoli.push({ id: uid('ar'), nome: n, prezzo: 0, taglie: n === 'Borsa' ? 'Unica' : TAGLIE_STD })));
-  $$('.a-del').forEach(b => b.onclick = () => { const id = b.closest('tr').dataset.id; if (GDB.ordini.some(o => o.articoli.includes(id))) { toast('Articolo usato in un ordine: toglilo prima dall\'ordine', true); return; } gdo(() => GDB.articoli = GDB.articoli.filter(a => a.id !== id)); });
-}
-function personeOrdine(o) {
-  const ids = [...new Set([...membri(o.squadra).map(p => p.id), ...(o.extra || [])])];
-  return ids.map(P).filter(Boolean).sort((a, b) => RUOLI.indexOf(a.ruolo) - RUOLI.indexOf(b.ruolo) || ordP(a, b));
-}
-function viewGOrdine(id) {
-  const o0 = GDB.ordini.find(x => x.id === id); if (!o0) { app.innerHTML = '<div class="empty">Ordine non trovato.</div>'; return; }
-  const o = JSON.parse(JSON.stringify(o0));
-  o.righe ||= {}; o.persone ||= {}; o.extra ||= [];
-  const L = personeOrdine(o), A = o.articoli.map(ART).filter(Boolean);
-  const imp = pid => A.reduce((s, a) => { const r = o.righe[pid]?.[a.id]; return s + (r?.taglia ? (a.prezzo || 0) * (+r.qta || 1) : 0); }, 0);
-  app.innerHTML = `
-  <div class="head"><div class="grow"><div class="muted"><a href="#/g/ordini">Abbigliamento</a> · <a href="#/g/squadra/${o.squadra}">${esc(SQ(o.squadra)?.nome || '')}</a></div><h1>${esc(o.nome)}</h1></div>
-    <label class="check">Stato <select id="o-stato">${['aperto', 'inviato', 'consegnato'].map(x => `<option ${o.stato === x ? 'selected' : ''}>${x}</option>`).join('')}</select></label><button class="danger" id="o-del">Elimina ordine</button></div>
-  <div class="card"><h3>Articoli di questo ordine</h3><div class="chips">${GDB.articoli.map(a => `<label class="chip ${o.articoli.includes(a.id) ? 'on' : ''}"><input type="checkbox" class="o-art" value="${a.id}" ${o.articoli.includes(a.id) ? 'checked' : ''}>${esc(a.nome)}${a.prezzo ? ' · ' + euro(a.prezzo) : ''}</label>`).join('') || '<span class="muted">Catalogo vuoto: <a href="#/g/ordini">aggiungi gli articoli</a>.</span>'}</div></div>
-  <div class="card"><div class="bar" style="margin-bottom:10px"><h2 style="margin:0;flex:1">Taglie per persona</h2>
-    <select id="o-add-p">${optPersone('', p => !L.includes(p))}</select><button id="o-add">Aggiungi persona</button></div>
-    ${A.length ? `<div class="tablewrap"><table class="ord"><thead><tr><th class="name">Persona</th>${A.map(a => `<th>${esc(a.nome)}</th>`).join('')}<th class="name">Nome da stampare</th><th>Numero</th><th>Importo</th><th>Pagato</th></tr></thead><tbody>
-      ${L.map(p => `<tr data-id="${p.id}"><td class="name">${esc(nomeP(p))} <span class="muted">${p.ruolo !== 'atleta' ? esc(p.ruolo) : ''}</span></td>
-        ${A.map(a => { const r = o.righe[p.id]?.[a.id] || {}; return `<td class="oc" data-a="${a.id}"><select class="t">${['', ...taglie(a)].map(t => `<option ${r.taglia === t ? 'selected' : ''} value="${esc(t)}">${t || '—'}</option>`).join('')}</select><input type="number" class="q" min="1" value="${r.qta || 1}" title="Quantità" ${r.taglia ? '' : 'hidden'}></td>`; }).join('')}
-        <td class="name"><input class="st" value="${esc(o.persone[p.id]?.stampa ?? '')}" style="width:120px"></td><td><input class="nu" value="${esc(o.persone[p.id]?.numero ?? p.numero ?? '')}" style="width:50px"></td>
-        <td class="euro imp">${euro(imp(p.id))}</td><td><input type="checkbox" class="pg" ${o.persone[p.id]?.pagato ? 'checked' : ''}></td></tr>`).join('')}
-    </tbody></table></div>` : '<div class="muted">Scegli prima gli articoli qui sopra.</div>'}
-    <div class="sticky-actions"><span class="muted" id="o-tot" style="margin-right:auto"></span><button class="primary" id="o-save">Salva ordine</button></div></div>
-  <div class="g-grid"><div class="card"><h2>Riepilogo per il fornitore</h2><div id="pivot"></div></div></div><div style="height:18px"></div>
-  ${pannelloExport('ord', o.nome, vistaOrdine(o, L, A))}`;
-  const leggi = () => {
-    o.righe = {}; o.persone = {};
-    $$('table.ord tbody tr').forEach(tr => {
-      const pid = tr.dataset.id;
-      $$('.oc', tr).forEach(td => { const t = $('.t', td).value; if (t) (o.righe[pid] ||= {})[td.dataset.a] = { taglia: t, qta: Math.max(1, parseInt($('.q', td).value, 10) || 1) }; });
-      const st = $('.st', tr).value.trim(), nu = $('.nu', tr).value.trim(), pg = $('.pg', tr).checked;
-      if (st || nu || pg) o.persone[pid] = { stampa: st, numero: nu, pagato: pg };
-    });
-  };
-  const aggiorna = () => {
-    leggi();
-    $$('table.ord tbody tr').forEach(tr => $('.imp', tr).textContent = euro(imp(tr.dataset.id)));
-    const tot = L.reduce((s, p) => s + imp(p.id), 0), pag = L.filter(p => o.persone[p.id]?.pagato).reduce((s, p) => s + imp(p.id), 0);
-    $('#o-tot').textContent = `Totale ${euro(tot)} · incassato ${euro(pag)} · da incassare ${euro(tot - pag)}`;
-    $('#pivot').innerHTML = pivotHtml(o, A);
-  };
-  const tab = $('table.ord');
-  if (tab) {
-    tab.addEventListener('change', e => { if (e.target.classList.contains('t')) $('.q', e.target.closest('td')).hidden = !e.target.value; dirty = true; aggiorna(); });
-    tab.addEventListener('input', () => { dirty = true; aggiorna(); });
+/* ---------- Abbigliamento: capi da consegnare ----------
+   Un capo (es. "Felpa") per una squadra, dato a tutte o ad alcune persone; per ognuna taglia, pagato e consegnato.
+   I vecchi "ordini" restano nel file così com'erano ma non vengono più mostrati. */
+const CAPO = id => GDB.capi.find(c => c.id === id);
+const statoCapo = c => {
+  const R = c.righe || [], prezzo = +c.prezzo || 0;
+  const cons = R.filter(r => r.consegnato).length, pag = R.filter(r => r.pagato).length;
+  return { n: R.length, cons, pag, prezzo, incassato: pag * prezzo, daIncassare: (R.length - pag) * prezzo };
+};
+/* colonna della squadra con la taglia (es. "Maglia" o "Taglia"), per proporla in automatico */
+const campoTaglia = sq => (SQ(sq)?.campi || []).find(k => /taglia|maglia/.test(norm(k.nome)));
+const sceltaPersone = (sq, escludi = []) => {
+  const M = membri(sq).filter(p => !escludi.includes(p.id));
+  if (!M.length) return '<div class="muted">Nessuna persona da aggiungere in questa squadra.</div>';
+  return `<div class="bar" style="margin:4px 0 8px;gap:6px"><button type="button" class="small sp-tutte">Tutte le atlete</button><button type="button" class="small sp-tutti">Tutti</button><button type="button" class="small sp-nessuno">Nessuno</button><span class="muted sp-n" style="font-size:12px"></span></div>
+    <div class="chips">${M.map(p => `<label class="chip"><input type="checkbox" class="sp" value="${p.id}" data-ruolo="${esc(p.ruolo)}">${esc(nomeP(p))}${p.ruolo !== 'atleta' ? ` <span class="muted">${esc(p.ruolo)}</span>` : ''}</label>`).join('')}</div>`;
+};
+function bindScelta(box) {
+  const conta = () => { $$('.sp', box).forEach(c => c.closest('.chip').classList.toggle('on', c.checked)); const n = $$('.sp', box).filter(c => c.checked).length; if ($('.sp-n', box)) $('.sp-n', box).textContent = n ? `${n} selezionate` : ''; };
+  $$('.sp', box).forEach(c => c.onchange = conta);
+  if ($('.sp-tutte', box)) {
+    $('.sp-tutte', box).onclick = () => { $$('.sp', box).forEach(c => c.checked = c.dataset.ruolo === 'atleta'); conta(); };
+    $('.sp-tutti', box).onclick = () => { $$('.sp', box).forEach(c => c.checked = true); conta(); };
+    $('.sp-nessuno', box).onclick = () => { $$('.sp', box).forEach(c => c.checked = false); conta(); };
   }
-  aggiorna();
-  const salva = async extra => { if (tab) leggi(); const prima = JSON.stringify(GDB); Object.assign(o0, o, extra || {}); if (await gsave()) { dirty = false; toast('Ordine salvato'); render(); } else render(); };
-  $('#o-save').onclick = () => salva();
-  $('#o-stato').onchange = e => salva({ stato: e.target.value });
-  $$('.o-art').forEach(c => c.onchange = () => { if (tab) leggi(); o.articoli = $$('.o-art').filter(x => x.checked).map(x => x.value); salva(); });
-  $('#o-add').onclick = () => { const pid = $('#o-add-p').value; if (!pid) return; if (tab) leggi(); o.extra = [...o.extra, pid]; salva(); };
-  $('#o-del').onclick = () => { if (!confirm(`Eliminare l'ordine ${o.nome}?`)) return; gdo(() => GDB.ordini = GDB.ordini.filter(x => x.id !== id)); location.hash = '#/g/ordini'; };
+  return () => $$('.sp', box).filter(c => c.checked).map(c => c.value);
+}
+const rigaNuova = (sq, pid) => { const k = campoTaglia(sq); return { persona: pid, taglia: (k && P(pid)?.valori?.[k.id]) || '', pagato: false, consegnato: false }; };
+
+function viewGCapi(filtro) {
+  filtro = filtro && SQ(filtro) ? filtro : '';
+  const L = GDB.capi.filter(c => !filtro || c.squadra === filtro).sort((a, b) => (b.data || '').localeCompare(a.data || ''));
+  const sqNuovo = filtro || store.get('capo-sq', '') || GDB.squadre[0]?.id || '';
+  app.innerHTML = `
+  <div class="head"><div class="grow"><h1>Abbigliamento</h1><div class="muted">Scegli la squadra e le persone, scrivi il capo da consegnare (ed eventualmente il prezzo): poi per ognuna segni taglia, pagato e consegnato.</div></div></div>
+  ${GDB.squadre.length ? `<div class="card" id="capo-new"><h2>Nuovo capo da consegnare</h2>
+    <div class="inl"><label>Squadra<select id="c-sq">${GDB.squadre.map(s => `<option value="${s.id}" ${s.id === sqNuovo ? 'selected' : ''}>${esc(s.nome)}</option>`).join('')}</select></label>
+      <label>Capo<input id="c-nome" placeholder="Es. Felpa, Maglia gara, Borraccia" style="width:220px"></label>
+      <label>Prezzo € <span class="muted">(se si paga)</span><input id="c-prezzo" type="number" min="0" step="0.01" placeholder="—" style="width:110px"></label>
+      <label>Data<input id="c-data" type="date" value="${oggi()}"></label></div>
+    <h3 style="margin:14px 0 4px">A chi va</h3><div id="c-persone">${sceltaPersone(sqNuovo)}</div>
+    <div class="bar" style="margin-top:12px"><button class="primary" id="c-crea">Crea</button></div></div>` : '<div class="card empty">Crea prima una squadra.</div>'}
+  <div class="card"><div class="bar" style="margin-bottom:10px"><h2 style="margin:0;flex:1">Capi</h2><label class="check">Squadra<select id="c-filtro"><option value="">Tutte</option>${GDB.squadre.map(s => `<option value="${s.id}" ${s.id === filtro ? 'selected' : ''}>${esc(s.nome)}</option>`).join('')}</select></label></div>
+    ${L.length ? `<div class="tablewrap"><table><thead><tr><th class="name">Capo</th><th class="name">Squadra</th><th>Data</th><th>Persone</th><th>Consegnati</th><th>Pagati</th><th>Da incassare</th></tr></thead><tbody>
+    ${L.map(c => { const st = statoCapo(c); return `<tr><td class="name"><a href="#/g/capo/${c.id}">${esc(c.nome)}</a></td><td class="name">${esc(SQ(c.squadra)?.nome || '')}</td><td>${c.data ? dataBreve(c.data) : ''}</td><td>${st.n}</td>
+      <td><span class="pill ${st.cons === st.n && st.n ? 'win' : 'warn'}">${st.cons} su ${st.n}</span></td><td>${st.prezzo ? `<span class="pill ${st.pag === st.n && st.n ? 'win' : 'warn'}">${st.pag} su ${st.n}</span>` : '<span class="muted">—</span>'}</td><td>${st.prezzo ? euro(st.daIncassare) : ''}</td></tr>`; }).join('')}
+    </tbody></table></div>` : '<div class="muted">Nessun capo ancora.</div>'}</div>`;
+  $('#c-filtro').onchange = e => { location.hash = '#/g/abbigliamento' + (e.target.value ? '/' + e.target.value : ''); };
+  if (!$('#capo-new')) return;
+  let scelte = bindScelta($('#c-persone'));
+  $('#c-sq').onchange = e => { store.set('capo-sq', e.target.value); $('#c-persone').innerHTML = sceltaPersone(e.target.value); scelte = bindScelta($('#c-persone')); };
+  $('#c-crea').onclick = () => {
+    const sq = $('#c-sq').value, nome = $('#c-nome').value.trim(), ids = scelte(), prezzo = parseFloat($('#c-prezzo').value);
+    if (!nome) { toast('Scrivi il capo da consegnare', true); return; }
+    if (!ids.length) { toast('Scegli almeno una persona', true); return; }
+    const id = uid('ca');
+    gdo(() => GDB.capi.push({ id, nome, squadra: sq, prezzo: prezzo > 0 ? prezzo : null, data: $('#c-data').value || oggi(), note: '', righe: ids.map(pid => rigaNuova(sq, pid)) }), `${nome}: ${ids.length} persone`)
+      .then(ok => { if (ok) location.hash = '#/g/capo/' + id; });
+  };
+}
+
+function viewGCapo(id) {
+  const c = CAPO(id); if (!c) { app.innerHTML = '<div class="empty">Capo non trovato. <a href="#/g/abbigliamento">Torna all\'abbigliamento</a></div>'; return; }
+  const st = statoCapo(c), conPrezzo = st.prezzo > 0;
+  const R = [...(c.righe || [])].filter(r => P(r.persona)).sort((a, b) => ordP(P(a.persona), P(b.persona)));
+  const qui = R.map(r => r.persona);
+  app.innerHTML = `
+  <div class="head"><div class="grow"><div class="muted"><a href="#/g/abbigliamento">Abbigliamento</a> · <a href="#/g/squadra/${c.squadra}">${esc(SQ(c.squadra)?.nome || '')}</a></div><h1>${esc(c.nome)}</h1>
+    <div class="muted">${c.data ? dataBreve(c.data) : ''}${conPrezzo ? ' · ' + euro(st.prezzo) + ' a persona' : ' · senza pagamento'}</div></div>
+    <button class="danger" id="c-del">Elimina capo</button></div>
+  <div class="kpis">${kpi('Persone', st.n)}${kpi('Consegnati', `${st.cons} su ${st.n}`, st.cons < st.n ? 'neg' : '')}${conPrezzo ? kpi('Pagati', `${st.pag} su ${st.n}`, st.pag < st.n ? 'neg' : '') + kpi('Incassato', euro(st.incassato)) + kpi('Da incassare', euro(st.daIncassare)) : ''}</div>
+  <div class="card"><h2>Persone</h2>
+    <div class="bar" style="margin:-4px 0 10px;gap:6px"><button class="small" id="c-tutti-cons">Segna tutti consegnati</button>${conPrezzo ? '<button class="small" id="c-tutti-pag">Segna tutti pagati</button>' : ''}</div>
+    <div class="tablewrap"><table><thead><tr><th class="name">Persona</th><th>Ruolo</th><th>Taglia</th>${conPrezzo ? '<th>Pagato</th>' : ''}<th>Consegnato</th><th></th></tr></thead><tbody>
+    ${R.map(r => { const p = P(r.persona); return `<tr data-id="${p.id}" class="${r.consegnato && (!conPrezzo || r.pagato) ? 'fatto' : ''}"><td class="name"><a href="#/g/persona/${p.id}">${esc(nomeP(p))}</a></td><td class="muted">${esc(p.ruolo)}</td>
+      <td><input class="r-tg" value="${esc(r.taglia || '')}" placeholder="—" style="width:80px;text-align:center"></td>
+      ${conPrezzo ? `<td><input type="checkbox" class="r-pag" ${r.pagato ? 'checked' : ''}></td>` : ''}<td><input type="checkbox" class="r-cons" ${r.consegnato ? 'checked' : ''}></td>
+      <td><button class="small r-via">Togli</button></td></tr>`; }).join('') || `<tr><td colspan="${conPrezzo ? 6 : 5}" class="muted">Nessuna persona.</td></tr>`}
+    </tbody></table></div>
+    <details style="margin-top:14px"><summary style="cursor:pointer;font-weight:600;font-size:13px">Aggiungi persone della squadra</summary><div id="c-agg" style="margin-top:8px">${sceltaPersone(c.squadra, qui)}</div>
+      ${membri(c.squadra).some(p => !qui.includes(p.id)) ? '<button class="primary small" id="c-agg-ok" style="margin-top:8px">Aggiungi</button>' : ''}</details></div>
+  <div class="card"><h2>Dati del capo</h2><div class="inl"><label>Capo<input id="d-nome" value="${esc(c.nome)}" style="width:220px"></label>
+    <label>Prezzo €<input id="d-prezzo" type="number" min="0" step="0.01" value="${c.prezzo ?? ''}" placeholder="—" style="width:110px"></label>
+    <label>Data<input id="d-data" type="date" value="${esc(c.data || '')}"></label><label style="flex:1">Note<input id="d-note" value="${esc(c.note || '')}" placeholder="Es. fornitore, data di arrivo"></label>
+    <button id="d-save">Salva</button></div></div>
+  ${pannelloExport('capo', `${c.nome} ${SQ(c.squadra)?.nome || ''}`.trim(), [{ id: 'capo', nome: c.nome, colonne: [['cognome', 'Cognome'], ['nome', 'Nome'], ['ruolo', 'Ruolo'], ['taglia', 'Taglia'], ...(conPrezzo ? [['prezzo', 'Prezzo'], ['pagato', 'Pagato']] : []), ['consegnato', 'Consegnato']],
+    righe: () => R.map(r => { const p = P(r.persona); return { cognome: p.cognome || '', nome: p.nome, ruolo: p.ruolo, taglia: r.taglia || '', prezzo: conPrezzo ? euro(st.prezzo) : '', pagato: r.pagato ? 'SI' : 'NO', consegnato: r.consegnato ? 'SI' : 'NO' }; }) }])}`;
+  const riga = tr => c.righe.find(r => r.persona === tr.dataset.id);
+  $$('.r-tg').forEach(i => i.onchange = () => gdo(() => { riga(i.closest('tr')).taglia = i.value.trim(); }));
+  $$('.r-pag').forEach(i => i.onchange = () => gdo(() => { riga(i.closest('tr')).pagato = i.checked; }));
+  $$('.r-cons').forEach(i => i.onchange = () => gdo(() => { riga(i.closest('tr')).consegnato = i.checked; }));
+  $$('.r-via').forEach(b => b.onclick = () => { const p = P(b.closest('tr').dataset.id); if (confirm(`Togliere ${nomeP(p)} da ${c.nome}?`)) gdo(() => { c.righe = c.righe.filter(r => r.persona !== p.id); }, 'Tolta'); });
+  $('#c-tutti-cons').onclick = () => gdo(() => c.righe.forEach(r => r.consegnato = true), 'Tutti consegnati');
+  if ($('#c-tutti-pag')) $('#c-tutti-pag').onclick = () => gdo(() => c.righe.forEach(r => r.pagato = true), 'Tutti pagati');
+  const scelte = bindScelta($('#c-agg'));
+  if ($('#c-agg-ok')) $('#c-agg-ok').onclick = () => { const ids = scelte(); if (!ids.length) { toast('Scegli almeno una persona', true); return; } gdo(() => ids.forEach(pid => c.righe.push(rigaNuova(c.squadra, pid))), `Aggiunte ${ids.length} persone`); };
+  $('#d-save').onclick = () => { const nome = $('#d-nome').value.trim(); if (!nome) { toast('Il nome del capo non può essere vuoto', true); return; }
+    const pr = parseFloat($('#d-prezzo').value);
+    gdo(() => { c.nome = nome; c.prezzo = pr > 0 ? pr : null; c.data = $('#d-data').value || null; c.note = $('#d-note').value.trim(); }, 'Capo salvato'); };
+  $('#c-del').onclick = () => { if (!confirm(`Eliminare ${c.nome} con tutte le sue righe (taglie, pagato, consegnato)?`)) return; gdo(() => { GDB.capi = GDB.capi.filter(x => x.id !== id); }, 'Capo eliminato').then(() => location.hash = '#/g/abbigliamento/' + c.squadra); };
   bindExport();
-}
-function contaPivot(o, A) {
-  const C = {};
-  for (const r of Object.values(o.righe || {})) for (const a of A) { const x = r[a.id]; if (x?.taglia) { (C[a.id] ||= {})[x.taglia] = (C[a.id][x.taglia] || 0) + (+x.qta || 1); } }
-  return C;
-}
-function pivotHtml(o, A) {
-  const C = contaPivot(o, A);
-  const T = [...new Set(A.flatMap(a => taglie(a)))].filter(t => A.some(a => C[a.id]?.[t]));
-  if (!T.length) return '<div class="muted">Ancora nessuna taglia segnata.</div>';
-  return `<div class="tablewrap"><table><thead><tr><th class="name">Articolo</th>${T.map(t => `<th>${esc(t)}</th>`).join('')}<th>Totale</th></tr></thead><tbody>
-    ${A.filter(a => C[a.id]).map(a => `<tr><td class="name">${esc(a.nome)}</td>${T.map(t => `<td>${C[a.id][t] || ''}</td>`).join('')}<td><b>${Object.values(C[a.id]).reduce((s, n) => s + n, 0)}</b></td></tr>`).join('')}</tbody></table></div>`;
-}
-function vistaOrdine(o, L, A) {
-  const C = () => contaPivot(o, A);
-  const T = () => [...new Set(A.flatMap(a => taglie(a)))].filter(t => A.some(a => C()[a.id]?.[t]));
-  const prezzo = a => a.prezzo || 0;
-  return [
-    { id: 'pivot', nome: 'Riepilogo articolo × taglia', colonne: [['articolo', 'Articolo'], ...T().map(t => ['t_' + t, t]), ['tot', 'Totale'], ['prezzo', 'Prezzo'], ['importo', 'Importo']],
-      righe: () => { const c = C(); return A.filter(a => c[a.id]).map(a => { const n = Object.values(c[a.id]).reduce((s, x) => s + x, 0); return { articolo: a.nome, ...Object.fromEntries(Object.entries(c[a.id]).map(([t, x]) => ['t_' + t, x])), tot: n, prezzo: prezzo(a), importo: n * prezzo(a) }; }); } },
-    { id: 'persona', nome: 'Per persona', colonne: [['cognome', 'Cognome'], ['nome', 'Nome'], ['ruolo', 'Ruolo'], ...A.map(a => ['a_' + a.id, a.nome]), ['stampa', 'Nome da stampare'], ['numero', 'Numero'], ['importo', 'Importo'], ['pagato', 'Pagato']],
-      righe: () => L.filter(p => o.righe[p.id]).map(p => ({ cognome: p.cognome || '', nome: p.nome, ruolo: p.ruolo, ...Object.fromEntries(A.map(a => { const r = o.righe[p.id][a.id]; return ['a_' + a.id, r ? `${r.taglia}${(+r.qta || 1) > 1 ? ' x' + r.qta : ''}` : '']; })),
-        stampa: o.persone[p.id]?.stampa || '', numero: o.persone[p.id]?.numero || '', importo: A.reduce((s, a) => { const r = o.righe[p.id][a.id]; return s + (r ? prezzo(a) * (+r.qta || 1) : 0); }, 0), pagato: o.persone[p.id]?.pagato ? 'SI' : 'NO' })) },
-    { id: 'righe', nome: 'Elenco righe', on: false, colonne: [['cognome', 'Cognome'], ['nome', 'Nome'], ['articolo', 'Articolo'], ['taglia', 'Taglia'], ['qta', 'Quantità'], ['stampa', 'Nome da stampare'], ['numero', 'Numero'], ['prezzo', 'Prezzo'], ['importo', 'Importo'], ['pagato', 'Pagato']],
-      righe: () => L.flatMap(p => A.filter(a => o.righe[p.id]?.[a.id]).map(a => { const r = o.righe[p.id][a.id]; return { cognome: p.cognome || '', nome: p.nome, articolo: a.nome, taglia: r.taglia, qta: +r.qta || 1, stampa: o.persone[p.id]?.stampa || '', numero: o.persone[p.id]?.numero || '', prezzo: prezzo(a), importo: prezzo(a) * (+r.qta || 1), pagato: o.persone[p.id]?.pagato ? 'SI' : 'NO' }; })) },
-  ];
 }
 
 /* ---------- Progetti (trasferte, tornei, eventi) ---------- */
@@ -879,8 +874,9 @@ routes.push(
   [/^#\/g\/certificati$/, gview(viewGCertificati)],
   [/^#\/g\/pagamenti$/, gview(viewGPagamenti)],
   [/^#\/g\/quota\/([^/]+)$/, gview(viewGQuota)],
-  [/^#\/g\/ordini$/, gview(viewGOrdini)],
-  [/^#\/g\/ordine\/([^/]+)$/, gview(viewGOrdine)],
+  [/^#\/g\/abbigliamento(?:\/([^/]+))?$/, gview(viewGCapi)],
+  [/^#\/g\/capo\/([^/]+)$/, gview(viewGCapo)],
+  [/^#\/g\/ordin[ie](?:\/.*)?$/, () => { location.hash = '#/g/abbigliamento'; }],
   [/^#\/g\/progetti$/, gview(viewGProgetti)],
   [/^#\/g\/progetto\/([^/]+)$/, gview(viewGProgetto)],
 );

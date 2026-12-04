@@ -13,30 +13,18 @@ const valoriCampi = (C, V) => (C || []).filter(c => c.tipo === 'sino' || (V?.[c.
 const rPill = (cls, txt) => `<span class="p ${cls}">${esc(txt)}</span>`;
 const rTel = t => t ? ` <a href="tel:${esc(String(t).replace(/[^\d+]/g, ''))}">${esc(t)}</a>` : '';
 
-function rOrdini() {
-  if (!GDB.ordini.length) return '<p class="m">Nessun ordine.</p>';
-  const peso = { aperto: 0, inviato: 1, consegnato: 2 };
-  return [...GDB.ordini].sort((a, b) => (peso[a.stato] ?? 0) - (peso[b.stato] ?? 0) || (b.data || '').localeCompare(a.data || '')).map(o => {
-    const A = (o.articoli || []).map(ART).filter(Boolean), L = personeOrdine(o), righe = o.righe || {}, pers = o.persone || {};
-    const C = contaPivot(o, A);
-    const T = [...new Set(A.flatMap(a => taglie(a)))].filter(t => A.some(a => C[a.id]?.[t]));
-    const pezzi = Object.values(C).reduce((s, x) => s + Object.values(x).reduce((t, n) => t + n, 0), 0);
-    const imp = pid => A.reduce((s, a) => { const r = righe[pid]?.[a.id]; return s + (r?.taglia ? (a.prezzo || 0) * (+r.qta || 1) : 0); }, 0);
-    const con = L.filter(p => righe[p.id] && Object.keys(righe[p.id]).length), senza = L.filter(p => !con.includes(p));
-    const tot = con.reduce((s, p) => s + imp(p.id), 0), inc = con.filter(p => pers[p.id]?.pagato).reduce((s, p) => s + imp(p.id), 0);
-    const pivot = T.length ? `<div class="tw"><table><tr><th></th>${T.map(t => `<th>${esc(t)}</th>`).join('')}<th>Tot</th></tr>
-      ${A.filter(a => C[a.id]).map(a => `<tr><td class="n">${esc(a.nome)}</td>${T.map(t => `<td>${C[a.id][t] || ''}</td>`).join('')}<td><b>${Object.values(C[a.id]).reduce((s, n) => s + n, 0)}</b></td></tr>`).join('')}</table></div>` : '<p class="m">Ancora nessuna taglia segnata.</p>';
-    const persone = con.map(p => {
-      const cosa = A.filter(a => righe[p.id][a.id]?.taglia).map(a => { const r = righe[p.id][a.id]; return `${esc(a.nome)} <b>${esc(r.taglia)}</b>${(+r.qta || 1) > 1 ? ' ×' + r.qta : ''}`; }).join(' · ');
-      const st = pers[p.id] || {}, extra = [st.stampa && `“${esc(st.stampa)}”`, st.numero && `n. ${esc(st.numero)}`].filter(Boolean).join(' ');
-      const pag = imp(p.id) || st.pagato ? (st.pagato ? rPill('win', 'pagato') : rPill('warn', 'da pagare' + (imp(p.id) ? ' ' + euro(imp(p.id)) : ''))) : '';
-      return `<li><div class="r"><b>${esc(nomeP(p))}</b>${pag}</div><div class="s">${cosa}${extra ? ' · ' + extra : ''}</div></li>`;
-    }).join('');
-    return `<details class="blk" ${o.stato === 'consegnato' ? '' : 'open'}><summary><span class="t">${esc(o.nome)}</span>${rPill(o.stato === 'consegnato' ? 'win' : o.stato === 'inviato' ? 'warn' : 'tag', o.stato || 'aperto')}
-      <div class="m">${esc(SQ(o.squadra)?.nome || '')}${o.data ? ' · ' + dataBreve(o.data) : ''} · ${pezzi} ${pezzi === 1 ? 'pezzo' : 'pezzi'}${tot ? ` · ${euro(tot)}, incassati ${euro(inc)}` : ''}</div></summary>
-      <h4>Quantità per taglia</h4>${pivot}
-      ${con.length ? `<h4>Per persona (${con.length})</h4><ul>${persone}</ul>` : ''}
-      ${senza.length ? `<h4>Taglie non ancora date (${senza.length})</h4><p class="s">${senza.map(p => esc(nomeP(p))).join(', ')}</p>` : ''}</details>`;
+function rCapi() {
+  const L = [...GDB.capi].sort((a, b) => (b.data || '').localeCompare(a.data || ''));
+  if (!L.length) return '<p class="m">Nessun capo.</p>';
+  return L.map(c => {
+    const st = statoCapo(c), R = (c.righe || []).filter(r => P(r.persona)).sort((a, b) => ordP(P(a.persona), P(b.persona)));
+    const aperti = R.filter(r => !r.consegnato || (st.prezzo && !r.pagato)), chiusi = R.filter(r => !aperti.includes(r));
+    const taglie = {}; R.forEach(r => { if (r.taglia) taglie[r.taglia] = (taglie[r.taglia] || 0) + 1; });
+    return `<details class="blk" ${aperti.length ? 'open' : ''}><summary><span class="t">${esc(c.nome)}</span>${rPill(st.cons === st.n ? 'win' : 'warn', `consegnati ${st.cons}/${st.n}`)}${st.prezzo ? ' ' + rPill(st.pag === st.n ? 'win' : 'warn', `pagati ${st.pag}/${st.n}`) : ''}
+      <div class="m">${esc(SQ(c.squadra)?.nome || '')}${c.data ? ' · ' + dataBreve(c.data) : ''}${st.prezzo ? ` · ${euro(st.prezzo)} a testa, mancano ${euro(st.daIncassare)}` : ''}</div></summary>
+      ${Object.keys(taglie).length ? `<p class="s">Taglie: ${Object.entries(taglie).map(([t, n]) => `<b>${esc(t)}</b> ${n}`).join(' · ')}</p>` : ''}
+      ${aperti.length ? `<h4>Da sistemare (${aperti.length})</h4><ul>${aperti.map(r => `<li><div class="r"><b>${esc(nomeP(P(r.persona)))}</b><span>${r.consegnato ? '' : rPill('warn', 'da consegnare')} ${st.prezzo && !r.pagato ? rPill('loss', 'da pagare') : ''}</span></div>${r.taglia ? `<div class="s">taglia ${esc(r.taglia)}</div>` : ''}</li>`).join('')}</ul>` : ''}
+      ${chiusi.length ? `<h4>Tutto a posto (${chiusi.length})</h4><p class="s">${chiusi.map(r => esc(nomeP(P(r.persona)))).join(', ')}</p>` : ''}</details>`;
   }).join('');
 }
 
@@ -100,7 +88,7 @@ function rSquadre() {
 
 function riepilogoHtml() {
   const ora = new Date().toLocaleString('it-IT', { day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' });
-  const sez = [['ordini', 'Abbigliamento', rOrdini], ['pagamenti', 'Pagamenti', rPagamenti], ['certificati', 'Certificati', rCertificati], ['todo', 'Cose da fare', rTodo], ['progetti', 'Trasferte e progetti', rProgetti], ['squadre', 'Squadre', rSquadre]];
+  const sez = [['abbigliamento', 'Abbigliamento', rCapi], ['pagamenti', 'Pagamenti', rPagamenti], ['certificati', 'Certificati', rCertificati], ['todo', 'Cose da fare', rTodo], ['progetti', 'Trasferte e progetti', rProgetti], ['squadre', 'Squadre', rSquadre]];
   return `<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
 <title>Riepilogo Polisportiva Solaro</title><style>
 :root{--bg:#f6f7f9;--card:#fff;--tx:#1b1f24;--mu:#68707a;--ln:#e3e6ea;--ac:#1d5fd1;--win:#1e7a3c;--winb:#e3f4e8;--warn:#8a5a00;--warnb:#fff2d6;--loss:#b3261e;--lossb:#fde5e3;--tag:#4a515a;--tagb:#eceef1}
@@ -147,7 +135,7 @@ async function boxRiepilogo(el) {
   const imp = await (await fetch('/api/impostazioni')).json();
   const stato = RIEP && !RIEP.ok ? `<span class="pill loss">${esc(RIEP.errore)}</span>` : imp.riepilogo_esiste ? `<span class="muted">Ultimo aggiornamento: ${esc(RIEP?.data || imp.riepilogo_data || '')}</span>` : '<span class="muted">Non ancora creato.</span>';
   el.innerHTML = `<div class="bar"><h2 style="margin:0;flex:1">Riepilogo per il telefono</h2><a class="btn small" href="/riepilogo" target="_blank" rel="noopener">Apri</a></div>
-    <div class="muted" style="margin:4px 0 10px">Una pagina con ordini, pagamenti, certificati, cose da fare e trasferte, riscritta a ogni salvataggio. Mettila in iCloud Drive e la apri dall'app File del telefono, anche senza il PC acceso.</div>
+    <div class="muted" style="margin:4px 0 10px">Una pagina con abbigliamento, pagamenti, certificati, cose da fare e trasferte, riscritta a ogni salvataggio. Mettila in iCloud Drive e la apri dall'app File del telefono, anche senza il PC acceso.</div>
     <div class="inl"><label style="flex:1">File del riepilogo<input id="rp-path" value="${esc(imp.riepilogo)}"></label><button id="rp-save">Salva percorso</button><button class="primary" id="rp-now">Aggiorna ora</button></div>
     <div style="margin-top:8px;font-size:12px">${stato}${imp.riepilogo_file && imp.riepilogo_file !== imp.riepilogo ? `<div class="muted">${esc(imp.riepilogo_file)}</div>` : ''}</div>`;
   $('#rp-save', el).onclick = async () => {

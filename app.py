@@ -207,7 +207,7 @@ def salva(db_path: Path, db):
         os.replace(tmp, db_path)
 
 
-GESTIONE_LISTE = ["squadre", "persone", "voci", "versamenti", "articoli", "ordini", "progetti", "todo"]
+GESTIONE_LISTE = ["squadre", "persone", "voci", "versamenti", "articoli", "ordini", "capi", "progetti", "todo"]
 MAX_DOC = 25 * 1024 * 1024
 
 
